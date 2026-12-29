@@ -2,6 +2,8 @@
 
 Start with the [paper reporting guide](../revised-paper/README.md) to regenerate the published tables and plots. This directory contains the training, inference, solver configuration, and timing code for the revised 10-second and 60-second Policy C study.
 
+Use the [artifact downloads](../../docs/reproduction-artifacts.md) to run the released pretrained models. The [fresh-compute guide](../../docs/fresh-solver-runs.md) covers solver setup, tuning, label collection, and training on a Linux host you control.
+
 ## Code map
 
 | Workflow | Entry points |
@@ -28,7 +30,7 @@ python3 -B score_policy_c_total_budget.py --help
 
 ## Use the locked inputs
 
-The scripts check hashes for the protocol, geometries, selected models, and solver evidence. Work from a separate copy and supply the exact artifacts listed below. GitHub contains the protocol and saved reporting records in the [reporting package](../revised-paper/README.md). The geometry and model bundles, development label collections, full solver workspace, and raw solver evidence must be obtained separately.
+The scripts check hashes for the protocol, geometries, selected models, and solver evidence. Work from a separate copy and supply the artifacts for your workflow. The [artifact downloads](../../docs/reproduction-artifacts.md) provide the frozen models, the public input assembly commands, and the original solver file indexes. Replaying the original raw runs requires the original solver workspace and evidence.
 
 Run these commands from the repository root to prepare a working copy with the protocol in the location the scripts expect.
 
@@ -70,7 +72,7 @@ experiment-code/
 
 The recorded model environment used Python 3.10.18, PyTorch 2.5.1 with CUDA 12.1, PyTorch Geometric 2.6.1, NumPy 2.0.1, scikit-learn 1.7.1, and joblib 1.5.1. Use the PyTorch 2.5.1 build for your platform and install the [remaining inference dependencies](requirements-inference.txt) in the same environment. CPU inference uses the cached RF features in each public input bundle. Fresh RF feature extraction uses R 4.5.1 and `salesperson` 1.0.0.
 
-Extract `public_eval_10s_inputs.tar.gz` and `public_eval_60s_inputs.tar.gz` into the working directory. Each bundle supplies `selection.json`, `public_data/`, and `rf_features.json`. Obtain the four selected model files with the hashes recorded in their respective input bundle's `selection.json`. Then run from the working directory.
+Follow the [artifact guide](../../docs/reproduction-artifacts.md) to assemble `public_eval_10s_inputs/` and `public_eval_60s_inputs/` under your working directory. Each directory supplies `selection.json`, `public_data/`, and `rf_features.json`. Verify the four selected model files and place them at the paths shown above. Then run from the working directory.
 
 The benchmark maintainers provide the source instances and generation information. The frozen bundles also pin the exact cleaned file bytes and feature cache. [TNM dataset](https://bonndata.uni-bonn.de/dataset.xhtml?persistentId=doi:10.60507/FK2/ESZ1QZ) · [TNM instances and generator](https://www.or.uni-bonn.de/~hougardy/HardTSPInstances.html) · [TSPLIB](https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/) · [VLSI](https://www.math.uwaterloo.ca/tsp/vlsi/)
 
