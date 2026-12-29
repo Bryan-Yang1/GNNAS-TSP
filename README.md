@@ -9,6 +9,8 @@ Graph neural network–based algorithm selection for the Traveling Salesman Prob
 | Read the revised 10 s and 60 s results | [Public evaluation tables](reproducibility/revised-paper/reference_reports/PUBLIC_RESULTS_TABLES.md) |
 | Inspect the paired comparisons and model rankings | [Table 5 CSV](reproducibility/revised-paper/reference_reports/table_5_paired_comparisons.csv) · [Table A.7 CSV](reproducibility/revised-paper/reference_reports/table_A7_validation_rankings.csv) |
 | Regenerate the paper tables and plots | [Reporting guide](reproducibility/revised-paper/README.md) · [Paper figures](reproducibility/revised-paper/manuscript/figures/) |
+| Download the inputs and reproduce predictions | [Artifact downloads and verification](docs/reproduction-artifacts.md) |
+| Configure solvers and train on your own Linux host | [Fresh-compute guide](docs/fresh-solver-runs.md) |
 | Inspect training, prediction, and solver evaluation code | [Revised experiment code and runbook](reproducibility/experiment-code/README.md) |
 | Run the original experiments | [Original setup and commands](docs/original-experiments.md) · [Data](data/README.md) · [Analysis notebooks](results_analysis/README.md) |
 
@@ -25,7 +27,7 @@ python3 scripts/build_final_tables.py --data-root . \
   --output-dir rebuilt
 ```
 
-The [reporting guide](reproducibility/revised-paper/README.md) includes checksum and output comparisons, figure commands, and a map from manuscript tables to their inputs. Fresh predictions and independent training or solver runs require the separately listed inputs, model weights, and solver artifacts in the [experiment runbook](reproducibility/experiment-code/README.md).
+The [reporting guide](reproducibility/revised-paper/README.md) includes checksum and output comparisons, figure commands, and a map from manuscript tables to their inputs. The [artifact guide](docs/reproduction-artifacts.md) has download, input assembly, and inference commands for the frozen models.
 
 ## Acknowledgements and license
 
