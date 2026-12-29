@@ -244,3 +244,7 @@ loss_curve.png
 
 # Large local archives
 *.zip
+
+# Rebuilt reports and local experiment artifacts
+/reproducibility/revised-paper/rebuilt/
+/reproducibility/experiment-code/rebuilt/

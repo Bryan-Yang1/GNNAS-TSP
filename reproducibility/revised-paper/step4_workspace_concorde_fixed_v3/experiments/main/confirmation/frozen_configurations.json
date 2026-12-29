@@ -1,0 +1,3890 @@
+{
+  "clustering_model": {
+    "attempts": [
+      {
+        "accepted": false,
+        "counts": [
+          1154,
+          176,
+          70
+        ],
+        "k": 3
+      },
+      {
+        "accepted": true,
+        "counts": [
+          1155,
+          245
+        ],
+        "k": 2
+      }
+    ],
+    "centroids": [
+      [
+        -0.969644569340074,
+        1.202831217312034,
+        -1.8546606200365798,
+        1.6843571580015948,
+        1.6064350332314197,
+        -1.8792698231759153,
+        0.6550999807409736
+      ],
+      [
+        0.20568218137508032,
+        -0.25514601579346297,
+        0.3934128587956314,
+        -0.3572878820003402,
+        -0.34075894644303023,
+        0.3986329927948942,
+        -0.13896060197535778
+      ]
+    ],
+    "feature_names": [
+      "log_node_count",
+      "log_covariance_aspect_ratio",
+      "scaled_nn_mean",
+      "nn_coefficient_of_variation",
+      "nn_p90_median_ratio",
+      "scaled_mst_length",
+      "zero_nn_fraction"
+    ],
+    "fitting_versions": {
+      "numpy": "2.2.6",
+      "scikit_learn": "1.6.1"
+    },
+    "global_only": false,
+    "k": 2,
+    "maximum_training_distance": 20.397409469916315,
+    "mean": [
+      6.686448675353176,
+      0.2386737573473846,
+      0.2945683279180632,
+      0.6433477738768549,
+      2.0332994310861734,
+      0.3896236130981521,
+      0.0006393587016621303
+    ],
+    "n_init": 20,
+    "ood_distance_threshold": 30.596114204874475,
+    "ood_multiplier": 1.5,
+    "scale": [
+      0.37570595633924075,
+      0.5382345444538817,
+      0.09878437314048635,
+      0.2992297950972336,
+      0.5358550523998513,
+      0.11731017876191299,
+      0.004601006994597706
+    ],
+    "schema_version": "srs_frozen_clusters_v1",
+    "seed": 20261105,
+    "training_cluster_counts": {
+      "0": 245,
+      "1": 1155
+    },
+    "training_count": 1400
+  },
+  "confirmation_artifact_sha256": {
+    "CLK_10s_all_0625f602c55dd6f2ecd95e7713a73f999b9df4a5049484063ffd906c99d3d285.json": "ea8c0e0b72da11f7d2fe760d7ae4e6bbdbc79f5644778f71ad006661dcf22251",
+    "CLK_10s_all_8f53e6330ac49fcdb0ac082aa773de9b8f6e157f77acfd8ba71aa5026f679cfa.json": "1d7a8fa03e0a9ffeb0dedfd14c411608cdd87e34918c286ba97910756a1694c5",
+    "CLK_10s_all_e8e893b31e7cceda546886d9c075334ccbcfcdb0ed049704701aec5d4f57fa21.json": "4533a4da903183b656bc77b16e029e2a8f13208aac9d6527c38d46c86469455a",
+    "CLK_10s_cluster0_0625f602c55dd6f2ecd95e7713a73f999b9df4a5049484063ffd906c99d3d285.json": "6ce9e454d29562f3d5a50d58460019fee9abff76529b4c23dde876681693cf7a",
+    "CLK_10s_cluster0_435343e27a39421f39dc35cff3d4fff4420a01d63cba2368c763d037259c4c38.json": "7df73c311df99ed57e3b1f17709d47f78e19bd8772786af250cf95a91092069d",
+    "CLK_10s_cluster0_e8e893b31e7cceda546886d9c075334ccbcfcdb0ed049704701aec5d4f57fa21.json": "85e30c8d6fe41deaa6c71640ac038c91fa1c1b6bc704bde2c56299ba03cf0eaf",
+    "CLK_10s_cluster1_0625f602c55dd6f2ecd95e7713a73f999b9df4a5049484063ffd906c99d3d285.json": "f6a030cc030a08969b53d31b6784f25d4e350734f3fbbc921af77db902f30f91",
+    "CLK_10s_cluster1_691941b8d10b4cd8102806dff4273d9f11b06a7f938927ea45d3fae4c247ae19.json": "42bcf451f021f87610032f1a36fc3c06c0cb64cc21f14800b2bf74de3e9e5e62",
+    "CLK_10s_cluster1_c750ad81160806d8085dbccffe33e7585a73f7571fce4bd2f0c8744971440dd8.json": "428f98e188c7f6c8bb6d90ba09ca2747bceca77fdaea0c669bd6532f147f7ade",
+    "CLK_10s_cluster1_e8e893b31e7cceda546886d9c075334ccbcfcdb0ed049704701aec5d4f57fa21.json": "414a3185bb4ce1cf28908e64af4ea904359d27f2d9deaab32d91646673b3e027",
+    "CLK_60s_all_0625f602c55dd6f2ecd95e7713a73f999b9df4a5049484063ffd906c99d3d285.json": "14c32fdfa9405346f0ece40ae45398774abcd92d4857725dbc861a39ddd85643",
+    "CLK_60s_all_8cdd33aecadb0087228d369c54c62b94d5d5ada5bb2e5bde4f7ef7f0ca8b56bd.json": "f3fcf173a161f7ee44db4ccfd294da7b8811fa5dfe8f3ffc5563a797630d6388",
+    "CLK_60s_all_8f53e6330ac49fcdb0ac082aa773de9b8f6e157f77acfd8ba71aa5026f679cfa.json": "e90ac9f26b858937c9be87b539e23313d0a46a86f5a3d3ac217f34cd07572788",
+    "CLK_60s_cluster0_0625f602c55dd6f2ecd95e7713a73f999b9df4a5049484063ffd906c99d3d285.json": "aa974745d8d7aafd36668faae850f7850937d1eb74f801ed2a25c571961b0cd7",
+    "CLK_60s_cluster0_435343e27a39421f39dc35cff3d4fff4420a01d63cba2368c763d037259c4c38.json": "ebf708201fb5982a66608e545b6c764176492b2cc414b361b433e5ca8f90b8e1",
+    "CLK_60s_cluster0_8f53e6330ac49fcdb0ac082aa773de9b8f6e157f77acfd8ba71aa5026f679cfa.json": "fe5ab5c76d2bb74781bf1884c81a54cf2ecc4adc63bcde996e4b82001b24649e",
+    "CLK_60s_cluster1_0625f602c55dd6f2ecd95e7713a73f999b9df4a5049484063ffd906c99d3d285.json": "6ba8cf39dd6d4f0e268b93fe2ff5997da716ea8071b105f71af29637584ad7b4",
+    "CLK_60s_cluster1_8f53e6330ac49fcdb0ac082aa773de9b8f6e157f77acfd8ba71aa5026f679cfa.json": "979fd7189d90ccb08ced54023a80bf8349e207679c904aabacdbc507efa52a14",
+    "CLK_60s_cluster1_9632503cef61ea0ec914c06004a13a34f3c00183210b80cb8ee449f9f9c28214.json": "8222cfee2fae8e5bd61d5b4f6c9ba2514d27ae51a7b094b8caf6e72a0c85252c",
+    "CLK_60s_cluster1_cfc73ef553ec6fd38b19b8e34b4ce716cb45e29323369ad4acff4aff5353670b.json": "80351e35acc096d5e2d2602755619cc44ecdb7510e683e36b327a34a784faa33",
+    "CLK_60s_cluster1_d3a38efaacb71f47ba867fc872454db17112c73b5d686e544302ee9a2b2fc653.json": "0632c08a4ee6c4495241c72732d01370cdf0958dfb26455eb24b254baf135b3b",
+    "CONCORDE_10s_all_0a29eb395c8d840c30d78f4773bc45f2184ede703e13611c59ebf812fb9ce14a.json": "4bea0cb73035f156943253eac74fe74c97a6893c980a28fadbdb3bf4a5aeba0c",
+    "CONCORDE_10s_all_2720e7bf9f31d48c2df43791d14dfb118abe406ba3b7042b1ab480b637fc48c9.json": "9a5a385f32fb13f091b9cff5e1e60420e46d098b6fe181ccf42b1f03aefaa2c2",
+    "CONCORDE_10s_all_661fdf3651b389a78a22d3cf84d9a401678dd46424bd88614a07364d5fc244e6.json": "305655c45d4c1412b00d20fa8907258dc9e5596467952e83a6b7ec8f41d51bbe",
+    "CONCORDE_10s_all_c81a13401f5e74f9a27a335a614bc611aee81ca28cd59d72980b5ba02ac1e841.json": "99b7e5e0c2bab5269b34aeb34f71f3832ece9e83d5ed2aa81a1a4f6ed2cdc201",
+    "CONCORDE_10s_cluster0_2720e7bf9f31d48c2df43791d14dfb118abe406ba3b7042b1ab480b637fc48c9.json": "fb2b3ca1b72d16fa6c093d6713e9a9943c2a876b794d3d7b0090f754cdf7d000",
+    "CONCORDE_10s_cluster0_874cb6783ae105532b062096cb7ade57d4c71de3d4207c3c87e6423faedbb9c3.json": "242dfcb0f9cde17ad0c6a63658b5dbae72ca782b0d4ae69b6d3c2429353947eb",
+    "CONCORDE_10s_cluster0_a01ff1997819e1b815e195b355e5e2ce95fc1246bed3eb77f45805be5fa23f1a.json": "815a5e5d6e1ef8a64d71664f85a241d3f20d44de9af3009b7436610911bd00a7",
+    "CONCORDE_10s_cluster0_c74dcd14b514163ce0d27bb3465cba3a62583249d548cd7ef3f809a55252f38e.json": "bd2c03194f1325f652b9d71cbbf5fcdecabb1df18617fe774fdcafef74d58936",
+    "CONCORDE_10s_cluster0_c81a13401f5e74f9a27a335a614bc611aee81ca28cd59d72980b5ba02ac1e841.json": "f0a8ab495557b84c92eec50c04975552a3c6f9b5ef363ab11a1cfdee181ede45",
+    "CONCORDE_10s_cluster1_2720e7bf9f31d48c2df43791d14dfb118abe406ba3b7042b1ab480b637fc48c9.json": "ad26f5a6f6320366d63fba90527f45e31daa6b943f22c5f9c1761b8ab08a3a40",
+    "CONCORDE_10s_cluster1_7c91cbe859d4da822a9ad71724a248401dd28381af5a7993df503be523cb5348.json": "f3f82e44161750fe8e80a49c6b00255ccb51d61ee508c41865833a44632838b0",
+    "CONCORDE_10s_cluster1_874cb6783ae105532b062096cb7ade57d4c71de3d4207c3c87e6423faedbb9c3.json": "5b50f94e51b85cf55c9a1a4711abba4e8c10652a87c5bf39b8b6289f06ec5163",
+    "CONCORDE_10s_cluster1_c81a13401f5e74f9a27a335a614bc611aee81ca28cd59d72980b5ba02ac1e841.json": "8fc67f83ffab5061a57d7692c0760c388ad9ff9a88dacb776d4d8b1b06d7dd00",
+    "CONCORDE_60s_all_7b30fb94e522367d57966c83a1b99a784c9d81de70c68a5792e7f9951cc40e31.json": "58f4fb97cadfa1c3a29e15051f6972f3e3fc68825f160647a326fa102fa4a485",
+    "CONCORDE_60s_all_874cb6783ae105532b062096cb7ade57d4c71de3d4207c3c87e6423faedbb9c3.json": "fd95b9163e367c3835cb7de3e76d0b59285f450c91025714de6b93871cad7121",
+    "CONCORDE_60s_all_c81a13401f5e74f9a27a335a614bc611aee81ca28cd59d72980b5ba02ac1e841.json": "7a426eaaab7dbb0013f59b807d17ef03695aa1388a6d7ff24586f2af9880a0b4",
+    "CONCORDE_60s_cluster0_69e3af8e96980e4c4b129dc4a2325910cc666fcd6a177405933f90fc090d1b58.json": "6406cb955fa66bc19b4ef7dc415fa60a87783f045592b5668432d319f5a4251e",
+    "CONCORDE_60s_cluster0_874cb6783ae105532b062096cb7ade57d4c71de3d4207c3c87e6423faedbb9c3.json": "618ebcb63804df858cdbb5b0cd2ccfa5bd8dbe12537852d5142609c6546ccf41",
+    "CONCORDE_60s_cluster0_c81a13401f5e74f9a27a335a614bc611aee81ca28cd59d72980b5ba02ac1e841.json": "a891bedee6b0eb99a64db67985cd622e99db5c0a446f5083b11bcc74b2a9b1db",
+    "CONCORDE_60s_cluster1_271685de5d514734a3368ad22a5a4d6b91e5fcd25c72d41b9eac3b9624a507d1.json": "e38718683b9cec2fa1f3e3cb0a8a175b76998592f81f88c263d57ef255e85d24",
+    "CONCORDE_60s_cluster1_3c5388097f7f1934f53b9fd3834539cddb2b265217ab719e024e5675ae5296ee.json": "2321b36b279cf62a6e4d8d19fa21e4ce4f26d7e5c9a460dcbada184a7509d565",
+    "CONCORDE_60s_cluster1_874cb6783ae105532b062096cb7ade57d4c71de3d4207c3c87e6423faedbb9c3.json": "9f269266cfe1db3fdfcc376003e6b1e1d613c22026ffe49596c5e2aecbb33d1d",
+    "CONCORDE_60s_cluster1_c81a13401f5e74f9a27a335a614bc611aee81ca28cd59d72980b5ba02ac1e841.json": "6a0faee74c42f3b0eacc7b5c4719a6f8586f6d48b83de4cebbfc312eaea49420",
+    "EAX_10s_all_2c4b5a221709f099864baaa1a2e33b3cb6eb4954414fcf29c01ce0274b4cf737.json": "202d67552d9d2ca7092189315942cb29d9832a7f20f47a870af9d418048eb230",
+    "EAX_10s_all_30c4b7db58bb4a882d715da1d01f43940f1bfbe49cf492911a0fb8c213d82a84.json": "c2a6514520db83c46631abf643f20d65ead9d06b5f4c3c3ce0335dc04ef2cc13",
+    "EAX_10s_all_a79f20d9c46afdf3565a9c1d685a1f7c243f51f43858619c812939a47c873f7b.json": "131381c59ec902825dc4602a381f6f0e3b27562acce78cbe390f0fbc709d8e02",
+    "EAX_10s_all_bd688329e7f7af9ad9d480abdceda47f0c7f6a27a6fd0b49b0635a8d88ae40a6.json": "527dc53e4582840f02c3909e27162d374adbe58175f667bca89426e9d270f1c7",
+    "EAX_10s_cluster0_28ea9872d7cd4c62721c0bc163de80b80fd1527ca48d8b59fb2b1d721cabe13c.json": "277fc07dcd7d20047c8c930a0b84343e8c93095ae6b40a9fa0b1a11e74da4dc6",
+    "EAX_10s_cluster0_a79f20d9c46afdf3565a9c1d685a1f7c243f51f43858619c812939a47c873f7b.json": "5927d1a5f6e8b9b08a3850f192101d2193db242eb30fac5f112d7fdf064d39d5",
+    "EAX_10s_cluster0_bd688329e7f7af9ad9d480abdceda47f0c7f6a27a6fd0b49b0635a8d88ae40a6.json": "a354c2d0a207a47cf502ef3a3350c3e4ebaeb7fb19e67e8dbbb502ccc02f0d48",
+    "EAX_10s_cluster1_a79f20d9c46afdf3565a9c1d685a1f7c243f51f43858619c812939a47c873f7b.json": "a6b96d20bab29657f70836686459799e7f9298fee3cdfb5bcccde8588569b238",
+    "EAX_10s_cluster1_bd688329e7f7af9ad9d480abdceda47f0c7f6a27a6fd0b49b0635a8d88ae40a6.json": "d82414569045eb030483693c06a3aa062480066307c548842a3eccabbdd4d8ec",
+    "EAX_60s_all_59a059f28d786edf927cd38ca7c6d273669e6a325d4d6cb7258cf516c18d6ae9.json": "e4361433520bd79d2adbd7d5bb19d3aafe3014b7fe5c2fb43be4445333ac76aa",
+    "EAX_60s_all_a79f20d9c46afdf3565a9c1d685a1f7c243f51f43858619c812939a47c873f7b.json": "d2fd7063a927baa4dfa76dee61e151eda542fd9090abb681db94892885201c3c",
+    "EAX_60s_all_f0d4685a7817348447a0fd2acc3935281eb7a97da77fd9fbbab62ff5ce9f5870.json": "cef060dfdd8ef0072b325816b7dac61cde77f52f042c6f2b9ea5765a720bb97c",
+    "EAX_60s_cluster0_12c381acb9dde1c2202eb375e0fda2f98c7118d966ea9af4f8dcb3dd81dcea8c.json": "c709e7bfa61ed8921b57a96f77d29a704424d42440d441d4b0260cc89371bad7",
+    "EAX_60s_cluster0_3f52c3abe05581a19b5416eee2448e62b9f7580cc48a641035fef3000ed14d4f.json": "a5bc2c23654464310e80ddec28e5f756bc83a808c3d1cb748ffc579e564bf53e",
+    "EAX_60s_cluster0_a79f20d9c46afdf3565a9c1d685a1f7c243f51f43858619c812939a47c873f7b.json": "ebd9384db853b8badad35f962642f8b1690bdb244f14ad9d94a83b45c4f3e580",
+    "EAX_60s_cluster0_f0d4685a7817348447a0fd2acc3935281eb7a97da77fd9fbbab62ff5ce9f5870.json": "fdb5cece2acee0a641ba9aa270fdb7ff87feb91662678747a1659b3c1a793c8c",
+    "EAX_60s_cluster1_59a059f28d786edf927cd38ca7c6d273669e6a325d4d6cb7258cf516c18d6ae9.json": "a902143e0690b03bc708d368ad9c8f9dae3dcd4d725e8ecb260829cdf1ff0dac",
+    "EAX_60s_cluster1_a79f20d9c46afdf3565a9c1d685a1f7c243f51f43858619c812939a47c873f7b.json": "8ce95ed14506fc7e16d706a4a8b57e8a5e99a78fd42629766d6cc36a6c4c3f6f",
+    "EAX_60s_cluster1_d415463143d2a04bc811eae42e939b5f78f37adafc4672156741fe02ea29544c.json": "4ad33f6fb5df94a2c84a4c071a838111dcebe8fff3518b1a731e00eec51ee81f",
+    "EAX_60s_cluster1_f0d4685a7817348447a0fd2acc3935281eb7a97da77fd9fbbab62ff5ce9f5870.json": "404757394bee0bd790744970565c0bce7059634a9b41a717142b3bb079928f46",
+    "LKH_10s_all_27264dd547b7228c63ff27fec31f0ead1cae884ef07591c47f52f4dc1cc5b089.json": "efbd064d80fb0295d0d73dcc6de257e2179aa394b59fe15a63307b6b52996178",
+    "LKH_10s_all_7b773035bff478948570854a0c6d2beb0edadb5ca96d2bd9c157fbbe2224e354.json": "d86dde196a67bd4c8cc5d41eda705d82572dbece6893fe685d6563fbd7ac5a92",
+    "LKH_10s_all_9cb63398e39535e19aa2e402dfeaaf7ea5b88b57776495064deda9f64d8f0b75.json": "223fa2a8d8b6b39efee38a2193ed8193f9c2be5da15b47e460292ac32dbd1ff1",
+    "LKH_10s_cluster0_27264dd547b7228c63ff27fec31f0ead1cae884ef07591c47f52f4dc1cc5b089.json": "2e6293434f2882cca0362d41e8ce3e8a66107685024298026b1994fa7f66d2c6",
+    "LKH_10s_cluster0_7b773035bff478948570854a0c6d2beb0edadb5ca96d2bd9c157fbbe2224e354.json": "020c204845286999050ca6b1be07b3f62ac0a9ca3a5903fd43575d7b1bc20b4d",
+    "LKH_10s_cluster0_9cb63398e39535e19aa2e402dfeaaf7ea5b88b57776495064deda9f64d8f0b75.json": "f11c9e8edb63ecb88227f8ecb64aaf639e849b0a02adc53effe167f7c9c1b18c",
+    "LKH_10s_cluster1_27264dd547b7228c63ff27fec31f0ead1cae884ef07591c47f52f4dc1cc5b089.json": "3d441e4bde864e4df4f02026485389861ab986f0aa04d114a224533641748cc4",
+    "LKH_10s_cluster1_7b773035bff478948570854a0c6d2beb0edadb5ca96d2bd9c157fbbe2224e354.json": "0a286a11777ad2e429aa96e3a9acae8836ac272070a77a05d6e209e94740ac47",
+    "LKH_60s_all_26710514b228389a13c02ecdacb08f3157589db28de090d2fee3e7948f1ef9cb.json": "34b88221808794a97adc30bc93e787ce0a0d2ae5013e171931f171d27b37b64d",
+    "LKH_60s_all_27264dd547b7228c63ff27fec31f0ead1cae884ef07591c47f52f4dc1cc5b089.json": "23e2e58a6369afd095617e10bbae61ba1ec9f06c4ce16974d31bdf1e44a800b6",
+    "LKH_60s_cluster0_20ab5e524575d6337293ad8e7c17eca7295795fe92e46b30ed437d22bd0b1fb7.json": "16acb603d4ccec50e28387fe871ec4a7352d5af061bb798c3ae14fcbee0d4635",
+    "LKH_60s_cluster0_27264dd547b7228c63ff27fec31f0ead1cae884ef07591c47f52f4dc1cc5b089.json": "ca1dbccb63c9156e2778007e24b595e151b94c701e263b417897f5534e57e46f",
+    "LKH_60s_cluster0_9cb63398e39535e19aa2e402dfeaaf7ea5b88b57776495064deda9f64d8f0b75.json": "7203ec363bee2f729f29b9e9d94f4a8feaa6e9b4c34862faf82773a8e7f7de8f",
+    "LKH_60s_cluster0_b4aa56f0ad2011716b33a7d8064877edc6d4835006b3348783181ca68474dead.json": "ff18f147d5fb08085986efb2acab144c64da06173486b54dd120e503760695f9",
+    "LKH_60s_cluster1_27264dd547b7228c63ff27fec31f0ead1cae884ef07591c47f52f4dc1cc5b089.json": "176681dc10f953cbd84e29bbe9dd8b32ec737fb93f2c2a333ed1379e611648a7",
+    "LKH_60s_cluster1_6b6ab85e07a5d7265ea8885c655158ca1069c8ec693def650128451ef298c93c.json": "3d271a640fc8772771fc77ed8a1bc8567977f9c8700f883467cfb6e116f6075d",
+    "MAOS_10s_all_075a83699649fc9891ab44e2d8747e81300564c509f7461b5447c007c9251c14.json": "57c6d081e2404f8f4b7e6d7af8db13e00f218ab4d9249a4165c35f54975c76a0",
+    "MAOS_10s_all_129a70d33762ce35ff5e0ac0128b7d965f63d64943ada00a437ab59dd4a6cf18.json": "592d446758d85c0d859c6ae3c011d7612b61f3a7ec6a25f9d80c6ea67adbade7",
+    "MAOS_10s_all_665da19584d969eb6ce13d748dc73291d20902ead9510975956d385ebeb0106b.json": "24ad01ab975f8e29aac635ccc7fc388c9dc23a533aae2a20f078fdbf20a3a7bf",
+    "MAOS_10s_all_6a447943c6913b287d6233b498644c37822121220c24cfee281a3de568b6c0c1.json": "8d0a65f37bbf894dbd1888eafadb4de1e2eb7bf7601211bc16c169cd0f6b854d",
+    "MAOS_10s_all_c53846034b21f32d675d494f9e19c337a4535d48648332933f757f5ea6cee88b.json": "190b1eedccc63bacaa26b0d531bcf8df1e7d81d2c530a707a7ed419740b32231",
+    "MAOS_10s_cluster0_075a83699649fc9891ab44e2d8747e81300564c509f7461b5447c007c9251c14.json": "8918f3dd7862688b76a700dab74ec82865c782b57dc45fb79e5b03735679ade5",
+    "MAOS_10s_cluster0_6a447943c6913b287d6233b498644c37822121220c24cfee281a3de568b6c0c1.json": "76b13f7037609a211cd686d7ba0bfaa38cc23f3784c9d86ee747a134f06541ea",
+    "MAOS_10s_cluster0_9ac7071a29bd4e62ac314c6a853c4e58b2a18aad34cd313ce8ac7210c9b8a87e.json": "49a47bbd76dc388ae15f914b568eb21a4409af020d9dcc4ab6ad94635efcc420",
+    "MAOS_10s_cluster0_d0a8a7c0d16edae71cbc107099da8299ad8e215227db9d798b4d70d31463ed65.json": "b9a969720dfce199e08a7094fd8b507c2495ccb90cc5f2fa0ec039c55fefb800",
+    "MAOS_10s_cluster0_e2fa69f745e0b27c5d2a9e27b077968ef62cb7e917713ed9501d334c5426ea8d.json": "d9f10f9e6899be94ae1cef73968e7476652c96bc244e0274b3fa6e6894b02baa",
+    "MAOS_10s_cluster1_075a83699649fc9891ab44e2d8747e81300564c509f7461b5447c007c9251c14.json": "698b67d384f00cb4e7f644b6723d5e0d3db3f5c1b5fd0912b54573910f234d66",
+    "MAOS_10s_cluster1_129a70d33762ce35ff5e0ac0128b7d965f63d64943ada00a437ab59dd4a6cf18.json": "97eeb37a4fc745eb8a1022f6b978afc69f4ce00bb2ae3e75425a71ea3f24492f",
+    "MAOS_10s_cluster1_2c7cc303930cf8c985ce68b2963f7add73801432ae88e8c6fa727e7a49d5a975.json": "8132ee9b1d8085621494afb97efb8923210c59e2b87888cddbef802df0f5dab2",
+    "MAOS_10s_cluster1_6a447943c6913b287d6233b498644c37822121220c24cfee281a3de568b6c0c1.json": "c843d81de1989f2a3154651e954b9eb1329482dd6e842a52dec132ec5ec2608e",
+    "MAOS_10s_cluster1_ab27efade41d8c7a912350b534686bd2648cbfde484d0bcf0af3b04c9b190751.json": "68106b2b1bbba9de6b7a7d6b81c3ba656636de4dd0b39ed772342a1c2e9012d5",
+    "MAOS_60s_all_075a83699649fc9891ab44e2d8747e81300564c509f7461b5447c007c9251c14.json": "bea07c8a788a6485caea3fcef5429d310adb2a3142d039b7b077a2edf6dda4a6",
+    "MAOS_60s_all_4b7ed843d3ff8bacd4d9eb0356bee4d627172ea6a2eabff5511c69f210cfa819.json": "5dface430c42c19507e7f70316ae802e60e3c85b6aaf7746c78a7662c4944324",
+    "MAOS_60s_all_8e76f72708a7f6f9274850629c268ec1e58a07e9d1536347a33e1d4b2a316789.json": "0e0d19bd4fa9306930c4364eb9e5421e33290e8b9af22b8d83ec06f2928fab70",
+    "MAOS_60s_all_ff34a991bf5943313c693518ca83d13ff92fc5df51218a1e41aa0c82731356ba.json": "ea45476b6b0ad3aa9f753d26dce633dfa2acce9291f6dee78af8ba5549bb5ad8",
+    "MAOS_60s_cluster0_075a83699649fc9891ab44e2d8747e81300564c509f7461b5447c007c9251c14.json": "01553c1a7eca147ffcb71914c90c1ef43e6b5b6b6b9e3e687c2dcaadbd49a850",
+    "MAOS_60s_cluster0_49850bdebb38f51e188d99a408c55c61c7aa23822fb7df5787eb1fe6c74d3575.json": "7cdd55e9a5621458010158096d7fb306e6aeaf56a85da09d57542d9153bb8506",
+    "MAOS_60s_cluster0_8e76f72708a7f6f9274850629c268ec1e58a07e9d1536347a33e1d4b2a316789.json": "ff46ce2e542b7ff4fb44236f73c769f359bbb0ce82761afca6ae88f2a70dbdc8",
+    "MAOS_60s_cluster0_bc418d32276eede6d821c1c34daba70c43eaee4a4083a09bdb909a2f5c7eaeef.json": "5a68fcaea7ccaf9998144e4561c1fab5ba420cf9c5ab45f4845192f0c77d7253",
+    "MAOS_60s_cluster0_fab25cdc9688778850fe8865f6d1650760f63b86ff1757ae3d7a2d8afbaaa870.json": "3486bf7e9259ad6672262b214ab48607e921b4c204f666e3c5ae6ce430c01bc6",
+    "MAOS_60s_cluster1_075a83699649fc9891ab44e2d8747e81300564c509f7461b5447c007c9251c14.json": "38b7950bcbf9bb896e460e1a955db1c285789ed8dd8fea6024446425bd5dd37b",
+    "MAOS_60s_cluster1_4b7ed843d3ff8bacd4d9eb0356bee4d627172ea6a2eabff5511c69f210cfa819.json": "265f0ea7eb67404dc8b9217fcc1107e84c75f1102303c7af99980f90c399933c",
+    "MAOS_60s_cluster1_715a3f722cd3b9b3e72a58cc86ec84f48ad65a25ce6a82ea79f014c1451377ae.json": "7a7cbda3a377709189eb7249e5e6a349f8e8e5abc976dff90a0f6f16d0584aa4",
+    "MAOS_60s_cluster1_8e76f72708a7f6f9274850629c268ec1e58a07e9d1536347a33e1d4b2a316789.json": "17c15ba7f5ad0556d41d8a7e9ada1b434b26176ad18d6c470851af615216adb3"
+  },
+  "confirmation_execution": {
+    "cache_hits": 31668,
+    "cache_reuse_source": {
+      "registry_sha256": "7598a7cec57f38bd4c59a83bffb2c637ae8c1c7e8ec12899852ac8a8eecbb702",
+      "run_sha256": "98e704462f554cce103b8406587a87fb38ace05694d1860cabbc627ad1a858cb",
+      "solvers": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS"
+      ],
+      "workspace": "${EXPERIMENT_ROOT}/step4_workspace_concorde_fixed_v2"
+    },
+    "cpu_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "inherited_cache_hits": 31668,
+    "mode": "parallel",
+    "script_sha256": "de933f44918089551d915b1bd5e836d3995377374808c9c22f9c2b13f8fa8848",
+    "serial_cache_hits": 1317,
+    "unique_trials": 40908
+  },
+  "confirmation_instance_ids": [
+    "1000---1000-10-11.tsp---1000-564.tsp",
+    "1000---1000-10-17.tsp---1000-461.tsp",
+    "1000---1000-10-19.tsp---1000-833.tsp",
+    "1000---1000-10-24.tsp---1000-710.tsp",
+    "1000---1000-10-25.tsp---1000-513.tsp",
+    "1000---1000-10-28.tsp---1000-163.tsp",
+    "1000---1000-10-29.tsp---1000-681.tsp",
+    "1000---1000-10-38.tsp---1000-911.tsp",
+    "1000---1000-10-7.tsp---1000-418.tsp",
+    "1000---1000-2-16.tsp---1000-666.tsp",
+    "1000---1000-2-25.tsp---1000-959.tsp",
+    "1000---1000-2-38.tsp---1000-744.tsp",
+    "1000---1000-2-46.tsp---1000-87.tsp",
+    "1000---1000-2-49.tsp---1000-947.tsp",
+    "1000---1000-2-5.tsp---1000-77.tsp",
+    "1000---1000-2-6.tsp---1000-720.tsp",
+    "1000---1000-5-2.tsp---1000-609.tsp",
+    "1000---1000-5-22.tsp---1000-134.tsp",
+    "1000---1000-5-31.tsp---1000-79.tsp",
+    "1000---1000-5-35.tsp---1000-790.tsp",
+    "1000---1000-5-37.tsp---1000-319.tsp",
+    "1000---1000-5-4.tsp---1000-807.tsp",
+    "1000---1000-5-40.tsp---1000-550.tsp",
+    "1000---1000-5-45.tsp---1000-523.tsp",
+    "1000-10-10",
+    "1000-10-26",
+    "1000-101",
+    "1000-115",
+    "1000-123",
+    "1000-125",
+    "1000-126",
+    "1000-137",
+    "1000-139",
+    "1000-157",
+    "1000-167",
+    "1000-193",
+    "1000-194",
+    "1000-199",
+    "1000-2-22",
+    "1000-2-41",
+    "1000-208",
+    "1000-209",
+    "1000-218",
+    "1000-226",
+    "1000-23",
+    "1000-235",
+    "1000-243",
+    "1000-246",
+    "1000-247",
+    "1000-25",
+    "1000-271",
+    "1000-275",
+    "1000-276",
+    "1000-287",
+    "1000-29",
+    "1000-305",
+    "1000-309",
+    "1000-31",
+    "1000-323",
+    "1000-342",
+    "1000-345",
+    "1000-353",
+    "1000-356",
+    "1000-358",
+    "1000-361",
+    "1000-365",
+    "1000-369",
+    "1000-380",
+    "1000-387",
+    "1000-391",
+    "1000-40",
+    "1000-407",
+    "1000-413",
+    "1000-417",
+    "1000-421",
+    "1000-423",
+    "1000-427",
+    "1000-429",
+    "1000-431",
+    "1000-44",
+    "1000-440",
+    "1000-446",
+    "1000-447",
+    "1000-450",
+    "1000-47",
+    "1000-471",
+    "1000-48",
+    "1000-480",
+    "1000-484",
+    "1000-491",
+    "1000-498",
+    "1000-5-23",
+    "1000-5-29",
+    "1000-5-3",
+    "1000-5-34",
+    "1000-5-50",
+    "1000-5-8",
+    "1000-5-9",
+    "1000-500",
+    "1000-504",
+    "1000-515",
+    "1000-516",
+    "1000-523",
+    "1000-525",
+    "1000-53",
+    "1000-544",
+    "1000-557",
+    "1000-560",
+    "1000-562",
+    "1000-564",
+    "1000-565",
+    "1000-566",
+    "1000-569",
+    "1000-571",
+    "1000-583",
+    "1000-585",
+    "1000-588",
+    "1000-59",
+    "1000-596",
+    "1000-598",
+    "1000-6",
+    "1000-60",
+    "1000-604",
+    "1000-62",
+    "1000-625",
+    "1000-63",
+    "1000-634",
+    "1000-635",
+    "1000-637",
+    "1000-646",
+    "1000-65",
+    "1000-659",
+    "1000-661",
+    "1000-662",
+    "1000-668",
+    "1000-67",
+    "1000-674",
+    "1000-675",
+    "1000-683",
+    "1000-696",
+    "1000-70",
+    "1000-706",
+    "1000-707",
+    "1000-722",
+    "1000-731",
+    "1000-734",
+    "1000-740",
+    "1000-751",
+    "1000-753",
+    "1000-756",
+    "1000-76",
+    "1000-77",
+    "1000-781",
+    "1000-784",
+    "1000-792",
+    "1000-796",
+    "1000-825",
+    "1000-826",
+    "1000-83",
+    "1000-836",
+    "1000-837",
+    "1000-841",
+    "1000-846",
+    "1000-853",
+    "1000-856",
+    "1000-857",
+    "1000-859",
+    "1000-86",
+    "1000-860",
+    "1000-863",
+    "1000-866",
+    "1000-871",
+    "1000-879",
+    "1000-888",
+    "1000-891",
+    "1000-896",
+    "1000-9",
+    "1000-907",
+    "1000-912",
+    "1000-917",
+    "1000-924",
+    "1000-925",
+    "1000-93",
+    "1000-931",
+    "1000-938",
+    "1000-947",
+    "1000-951",
+    "1000-954",
+    "1000-963",
+    "1000-971",
+    "1000-981",
+    "1000-988",
+    "1000-990",
+    "1000-999",
+    "101",
+    "111",
+    "251",
+    "361",
+    "371",
+    "481",
+    "500---500-10-14.tsp---500-27.tsp",
+    "500---500-10-19.tsp---500-71.tsp",
+    "500---500-10-23.tsp---500-55.tsp",
+    "500---500-10-32.tsp---500-26.tsp",
+    "500---500-10-4.tsp---500-124.tsp",
+    "500---500-10-40.tsp---500-111.tsp",
+    "500---500-10-48.tsp---500-88.tsp",
+    "500---500-2-1.tsp---500-102.tsp",
+    "500---500-2-23.tsp---500-11.tsp",
+    "500---500-2-34.tsp---500-63.tsp",
+    "500---500-2-42.tsp---500-14.tsp",
+    "500---500-2-5.tsp---500-138.tsp",
+    "500---500-5-13.tsp---500-143.tsp",
+    "500---500-5-20.tsp---500-26.tsp",
+    "500---500-5-27.tsp---500-129.tsp",
+    "500---500-5-28.tsp---500-96.tsp",
+    "500---500-5-29.tsp---500-4.tsp",
+    "500---500-5-32.tsp---500-99.tsp",
+    "500---500-5-34.tsp---500-67.tsp",
+    "500---500-5-36.tsp---500-131.tsp",
+    "500---500-5-37.tsp---500-54.tsp",
+    "500---500-5-40.tsp---500-24.tsp",
+    "500---500-5-46.tsp---500-127.tsp",
+    "500---500-5-48.tsp---500-88.tsp",
+    "500-10-16",
+    "500-10-2",
+    "500-10-34",
+    "500-10-45",
+    "500-10-46",
+    "500-10-47",
+    "500-10-8",
+    "500-10-9",
+    "500-104",
+    "500-115",
+    "500-12",
+    "500-129",
+    "500-136",
+    "500-17",
+    "500-2-28",
+    "500-2-36",
+    "500-2-37",
+    "500-2-40",
+    "500-2-43",
+    "500-2-47",
+    "500-2-48",
+    "500-23",
+    "500-3",
+    "500-31",
+    "500-32",
+    "500-43",
+    "500-5-19",
+    "500-5-2",
+    "500-5-30",
+    "500-5-31",
+    "500-5-34",
+    "500-5-47",
+    "500-5-48",
+    "500-5-49",
+    "500-51",
+    "500-53",
+    "500-59",
+    "500-62",
+    "500-64",
+    "500-78",
+    "500-8",
+    "500-88",
+    "500-92",
+    "500-93",
+    "500-94",
+    "500-95",
+    "500-98",
+    "521",
+    "571",
+    "601",
+    "721",
+    "781",
+    "801",
+    "81",
+    "861",
+    "981"
+  ],
+  "confirmation_solver_seeds": [
+    1000003,
+    1000033,
+    1000037
+  ],
+  "fallback_rule": "shared-stage configurations or base only, selected on all 280 confirmation IDs",
+  "outer_validation_outcomes_used": false,
+  "protocol_sha256": "84c757fdf7b7cb80d02ddd03138ddb7bc4c2b50dd6424e6089f7298f83ec2308",
+  "public_outcomes_used": false,
+  "registry_sha256": "0dfa13d8a798ee397ad3653c94ac198f46ec8742acec21b81f761a85eb60b1d7",
+  "run_sha256": "7c66dc4e453d01b18641e61a940199057b9d8d1aca3543343c6dcde3a2d6087f",
+  "schema_version": "srs_frozen_configurations_v1",
+  "selection_rule": "failure count, conditional mean reference gap, base/shared preference, configuration hash",
+  "sha256": "fa1b6df1b9255bf05ed6ba66f492aa2bba339942f81bb2524c250470fa3ab26f",
+  "solvers": {
+    "CLK": {
+      "10": {
+        "base": {
+          "I": 4,
+          "K": 3,
+          "q": 2
+        },
+        "clusters": {
+          "0": {
+            "ranking": [
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "I": 4,
+                  "K": 3,
+                  "q": 2
+                },
+                "configuration_sha256": "0625f602c55dd6f2ecd95e7713a73f999b9df4a5049484063ffd906c99d3d285",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7820179093972826,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7820179093972826,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "base",
+                  "cluster0_optimizer0",
+                  "cluster0_optimizer2"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "I": 4,
+                  "K": 0,
+                  "q": 2
+                },
+                "configuration_sha256": "e8e893b31e7cceda546886d9c075334ccbcfcdb0ed049704701aec5d4f57fa21",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.794621490848261,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.794621490848261,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "shared_fallback"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "I": 1,
+                  "K": 3,
+                  "q": 3
+                },
+                "configuration_sha256": "435343e27a39421f39dc35cff3d4fff4420a01d63cba2368c763d037259c4c38",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.801490057017458,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.801490057017458,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "cluster0_optimizer1"
+                ]
+              }
+            ],
+            "selected": {
+              "cohort": "cluster0",
+              "configuration": {
+                "I": 4,
+                "K": 3,
+                "q": 2
+              },
+              "configuration_sha256": "0625f602c55dd6f2ecd95e7713a73f999b9df4a5049484063ffd906c99d3d285",
+              "instance_count": 49,
+              "metrics": {
+                "conditional_mean_gap_pct": 0.7820179093972826,
+                "failure_count": 0,
+                "failure_rate": 0.0,
+                "mean_gap_pct": 0.7820179093972826,
+                "n_instance_seed_keys": 147
+              },
+              "origins": [
+                "base",
+                "cluster0_optimizer0",
+                "cluster0_optimizer2"
+              ]
+            }
+          },
+          "1": {
+            "ranking": [
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "I": 4,
+                  "K": 0,
+                  "q": 2
+                },
+                "configuration_sha256": "e8e893b31e7cceda546886d9c075334ccbcfcdb0ed049704701aec5d4f57fa21",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.11288504344728727,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.11288504344728727,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "shared_fallback"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "I": 2,
+                  "K": 0,
+                  "q": 2
+                },
+                "configuration_sha256": "c750ad81160806d8085dbccffe33e7585a73f7571fce4bd2f0c8744971440dd8",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.11328187935993894,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.11328187935993894,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "cluster1_optimizer0"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "I": 1,
+                  "K": 3,
+                  "q": 2
+                },
+                "configuration_sha256": "691941b8d10b4cd8102806dff4273d9f11b06a7f938927ea45d3fae4c247ae19",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.1208020269323511,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.1208020269323511,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "cluster1_optimizer2"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "I": 4,
+                  "K": 3,
+                  "q": 2
+                },
+                "configuration_sha256": "0625f602c55dd6f2ecd95e7713a73f999b9df4a5049484063ffd906c99d3d285",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.12186645213376651,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.12186645213376651,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "base",
+                  "cluster1_optimizer1"
+                ]
+              }
+            ],
+            "selected": {
+              "cohort": "cluster1",
+              "configuration": {
+                "I": 4,
+                "K": 0,
+                "q": 2
+              },
+              "configuration_sha256": "e8e893b31e7cceda546886d9c075334ccbcfcdb0ed049704701aec5d4f57fa21",
+              "instance_count": 231,
+              "metrics": {
+                "conditional_mean_gap_pct": 0.11288504344728727,
+                "failure_count": 0,
+                "failure_rate": 0.0,
+                "mean_gap_pct": 0.11288504344728727,
+                "n_instance_seed_keys": 693
+              },
+              "origins": [
+                "shared_fallback"
+              ]
+            }
+          }
+        },
+        "fallback": {
+          "cohort": "all",
+          "configuration": {
+            "I": 4,
+            "K": 0,
+            "q": 2
+          },
+          "configuration_sha256": "e8e893b31e7cceda546886d9c075334ccbcfcdb0ed049704701aec5d4f57fa21",
+          "instance_count": 280,
+          "metrics": {
+            "conditional_mean_gap_pct": 0.23218892174245764,
+            "failure_count": 0,
+            "failure_rate": 0.0,
+            "mean_gap_pct": 0.23218892174245764,
+            "n_instance_seed_keys": 840
+          },
+          "origins": [
+            "shared_optimizer2",
+            "global_optimizer2"
+          ]
+        },
+        "global": {
+          "cohort": "all",
+          "configuration": {
+            "I": 4,
+            "K": 0,
+            "q": 2
+          },
+          "configuration_sha256": "e8e893b31e7cceda546886d9c075334ccbcfcdb0ed049704701aec5d4f57fa21",
+          "instance_count": 280,
+          "metrics": {
+            "conditional_mean_gap_pct": 0.23218892174245764,
+            "failure_count": 0,
+            "failure_rate": 0.0,
+            "mean_gap_pct": 0.23218892174245764,
+            "n_instance_seed_keys": 840
+          },
+          "origins": [
+            "shared_optimizer2",
+            "global_optimizer2"
+          ]
+        },
+        "global_ranking": [
+          {
+            "cohort": "all",
+            "configuration": {
+              "I": 4,
+              "K": 0,
+              "q": 2
+            },
+            "configuration_sha256": "e8e893b31e7cceda546886d9c075334ccbcfcdb0ed049704701aec5d4f57fa21",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.23218892174245764,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.23218892174245764,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer2",
+              "global_optimizer2"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "I": 1,
+              "K": 0,
+              "q": 2
+            },
+            "configuration_sha256": "8f53e6330ac49fcdb0ac082aa773de9b8f6e157f77acfd8ba71aa5026f679cfa",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.23503119203227496,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.23503119203227496,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer1",
+              "global_optimizer1"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "I": 4,
+              "K": 3,
+              "q": 2
+            },
+            "configuration_sha256": "0625f602c55dd6f2ecd95e7713a73f999b9df4a5049484063ffd906c99d3d285",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.23739295715488182,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.23739295715488182,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "base",
+              "shared_optimizer0",
+              "global_optimizer0"
+            ]
+          }
+        ]
+      },
+      "60": {
+        "base": {
+          "I": 4,
+          "K": 3,
+          "q": 2
+        },
+        "clusters": {
+          "0": {
+            "ranking": [
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "I": 4,
+                  "K": 3,
+                  "q": 2
+                },
+                "configuration_sha256": "0625f602c55dd6f2ecd95e7713a73f999b9df4a5049484063ffd906c99d3d285",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7820179093972826,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7820179093972826,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "base",
+                  "cluster0_optimizer0"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "I": 1,
+                  "K": 0,
+                  "q": 2
+                },
+                "configuration_sha256": "8f53e6330ac49fcdb0ac082aa773de9b8f6e157f77acfd8ba71aa5026f679cfa",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7971948941576362,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7971948941576362,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "shared_fallback",
+                  "cluster0_optimizer2"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "I": 1,
+                  "K": 3,
+                  "q": 3
+                },
+                "configuration_sha256": "435343e27a39421f39dc35cff3d4fff4420a01d63cba2368c763d037259c4c38",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.801490057017458,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.801490057017458,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "cluster0_optimizer1"
+                ]
+              }
+            ],
+            "selected": {
+              "cohort": "cluster0",
+              "configuration": {
+                "I": 4,
+                "K": 3,
+                "q": 2
+              },
+              "configuration_sha256": "0625f602c55dd6f2ecd95e7713a73f999b9df4a5049484063ffd906c99d3d285",
+              "instance_count": 49,
+              "metrics": {
+                "conditional_mean_gap_pct": 0.7820179093972826,
+                "failure_count": 0,
+                "failure_rate": 0.0,
+                "mean_gap_pct": 0.7820179093972826,
+                "n_instance_seed_keys": 147
+              },
+              "origins": [
+                "base",
+                "cluster0_optimizer0"
+              ]
+            }
+          },
+          "1": {
+            "ranking": [
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "I": 1,
+                  "K": 0,
+                  "q": 2
+                },
+                "configuration_sha256": "8f53e6330ac49fcdb0ac082aa773de9b8f6e157f77acfd8ba71aa5026f679cfa",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.11578434612689531,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.11578434612689531,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "shared_fallback"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "I": 4,
+                  "K": 0,
+                  "q": 5
+                },
+                "configuration_sha256": "d3a38efaacb71f47ba867fc872454db17112c73b5d686e544302ee9a2b2fc653",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.11907052153781884,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.11907052153781884,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "cluster1_optimizer0"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "I": 4,
+                  "K": 3,
+                  "q": 2
+                },
+                "configuration_sha256": "0625f602c55dd6f2ecd95e7713a73f999b9df4a5049484063ffd906c99d3d285",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.12186645213376651,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.12186645213376651,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "base"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "I": 2,
+                  "K": 3,
+                  "q": 2
+                },
+                "configuration_sha256": "cfc73ef553ec6fd38b19b8e34b4ce716cb45e29323369ad4acff4aff5353670b",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.12552905935780997,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.12552905935780997,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "cluster1_optimizer1"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "I": 1,
+                  "K": 3,
+                  "q": 5
+                },
+                "configuration_sha256": "9632503cef61ea0ec914c06004a13a34f3c00183210b80cb8ee449f9f9c28214",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.12883585447184812,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.12883585447184812,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "cluster1_optimizer2"
+                ]
+              }
+            ],
+            "selected": {
+              "cohort": "cluster1",
+              "configuration": {
+                "I": 1,
+                "K": 0,
+                "q": 2
+              },
+              "configuration_sha256": "8f53e6330ac49fcdb0ac082aa773de9b8f6e157f77acfd8ba71aa5026f679cfa",
+              "instance_count": 231,
+              "metrics": {
+                "conditional_mean_gap_pct": 0.11578434612689531,
+                "failure_count": 0,
+                "failure_rate": 0.0,
+                "mean_gap_pct": 0.11578434612689531,
+                "n_instance_seed_keys": 693
+              },
+              "origins": [
+                "shared_fallback"
+              ]
+            }
+          }
+        },
+        "fallback": {
+          "cohort": "all",
+          "configuration": {
+            "I": 1,
+            "K": 0,
+            "q": 2
+          },
+          "configuration_sha256": "8f53e6330ac49fcdb0ac082aa773de9b8f6e157f77acfd8ba71aa5026f679cfa",
+          "instance_count": 280,
+          "metrics": {
+            "conditional_mean_gap_pct": 0.23503119203227496,
+            "failure_count": 0,
+            "failure_rate": 0.0,
+            "mean_gap_pct": 0.23503119203227496,
+            "n_instance_seed_keys": 840
+          },
+          "origins": [
+            "shared_optimizer1",
+            "global_optimizer1"
+          ]
+        },
+        "global": {
+          "cohort": "all",
+          "configuration": {
+            "I": 1,
+            "K": 0,
+            "q": 2
+          },
+          "configuration_sha256": "8f53e6330ac49fcdb0ac082aa773de9b8f6e157f77acfd8ba71aa5026f679cfa",
+          "instance_count": 280,
+          "metrics": {
+            "conditional_mean_gap_pct": 0.23503119203227496,
+            "failure_count": 0,
+            "failure_rate": 0.0,
+            "mean_gap_pct": 0.23503119203227496,
+            "n_instance_seed_keys": 840
+          },
+          "origins": [
+            "shared_optimizer1",
+            "global_optimizer1"
+          ]
+        },
+        "global_ranking": [
+          {
+            "cohort": "all",
+            "configuration": {
+              "I": 1,
+              "K": 0,
+              "q": 2
+            },
+            "configuration_sha256": "8f53e6330ac49fcdb0ac082aa773de9b8f6e157f77acfd8ba71aa5026f679cfa",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.23503119203227496,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.23503119203227496,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer1",
+              "global_optimizer1"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "I": 4,
+              "K": 3,
+              "q": 2
+            },
+            "configuration_sha256": "0625f602c55dd6f2ecd95e7713a73f999b9df4a5049484063ffd906c99d3d285",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.23739295715488182,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.23739295715488182,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "base",
+              "shared_optimizer0",
+              "global_optimizer0"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "I": 1,
+              "K": 0,
+              "q": 5
+            },
+            "configuration_sha256": "8cdd33aecadb0087228d369c54c62b94d5d5ada5bb2e5bde4f7ef7f0ca8b56bd",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.2424299323331245,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.2424299323331245,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer2",
+              "global_optimizer2"
+            ]
+          }
+        ]
+      }
+    },
+    "CONCORDE": {
+      "10": {
+        "base": {
+          "C": 16,
+          "U": false,
+          "dfs": false,
+          "m": false
+        },
+        "clusters": {
+          "0": {
+            "ranking": [
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "C": 8,
+                  "U": true,
+                  "dfs": true,
+                  "m": true
+                },
+                "configuration_sha256": "2720e7bf9f31d48c2df43791d14dfb118abe406ba3b7042b1ab480b637fc48c9",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.746098982918289,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.746098982918289,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "shared_fallback"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "C": 8,
+                  "U": true,
+                  "dfs": false,
+                  "m": true
+                },
+                "configuration_sha256": "a01ff1997819e1b815e195b355e5e2ce95fc1246bed3eb77f45805be5fa23f1a",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.746618994478404,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.746618994478404,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "cluster0_optimizer0"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "C": 8,
+                  "U": true,
+                  "dfs": false,
+                  "m": false
+                },
+                "configuration_sha256": "874cb6783ae105532b062096cb7ade57d4c71de3d4207c3c87e6423faedbb9c3",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7467014057622983,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7467014057622983,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "cluster0_optimizer1"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "C": 12,
+                  "U": false,
+                  "dfs": false,
+                  "m": false
+                },
+                "configuration_sha256": "c74dcd14b514163ce0d27bb3465cba3a62583249d548cd7ef3f809a55252f38e",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7467852091687833,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7467852091687833,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "cluster0_optimizer2"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "C": 16,
+                  "U": false,
+                  "dfs": false,
+                  "m": false
+                },
+                "configuration_sha256": "c81a13401f5e74f9a27a335a614bc611aee81ca28cd59d72980b5ba02ac1e841",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7509506239482164,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7509506239482164,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "base"
+                ]
+              }
+            ],
+            "selected": {
+              "cohort": "cluster0",
+              "configuration": {
+                "C": 8,
+                "U": true,
+                "dfs": true,
+                "m": true
+              },
+              "configuration_sha256": "2720e7bf9f31d48c2df43791d14dfb118abe406ba3b7042b1ab480b637fc48c9",
+              "instance_count": 49,
+              "metrics": {
+                "conditional_mean_gap_pct": 0.746098982918289,
+                "failure_count": 0,
+                "failure_rate": 0.0,
+                "mean_gap_pct": 0.746098982918289,
+                "n_instance_seed_keys": 147
+              },
+              "origins": [
+                "shared_fallback"
+              ]
+            }
+          },
+          "1": {
+            "ranking": [
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "C": 8,
+                  "U": true,
+                  "dfs": true,
+                  "m": true
+                },
+                "configuration_sha256": "2720e7bf9f31d48c2df43791d14dfb118abe406ba3b7042b1ab480b637fc48c9",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.0230024562147882,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.0230024562147882,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "shared_fallback",
+                  "cluster1_optimizer0"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "C": 8,
+                  "U": false,
+                  "dfs": true,
+                  "m": false
+                },
+                "configuration_sha256": "7c91cbe859d4da822a9ad71724a248401dd28381af5a7993df503be523cb5348",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.023068867053809155,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.023068867053809155,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "cluster1_optimizer2"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "C": 8,
+                  "U": true,
+                  "dfs": false,
+                  "m": false
+                },
+                "configuration_sha256": "874cb6783ae105532b062096cb7ade57d4c71de3d4207c3c87e6423faedbb9c3",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.029619452055137444,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.029619452055137444,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "cluster1_optimizer1"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "C": 16,
+                  "U": false,
+                  "dfs": false,
+                  "m": false
+                },
+                "configuration_sha256": "c81a13401f5e74f9a27a335a614bc611aee81ca28cd59d72980b5ba02ac1e841",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.05719254087901464,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.05719254087901464,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "base"
+                ]
+              }
+            ],
+            "selected": {
+              "cohort": "cluster1",
+              "configuration": {
+                "C": 8,
+                "U": true,
+                "dfs": true,
+                "m": true
+              },
+              "configuration_sha256": "2720e7bf9f31d48c2df43791d14dfb118abe406ba3b7042b1ab480b637fc48c9",
+              "instance_count": 231,
+              "metrics": {
+                "conditional_mean_gap_pct": 0.0230024562147882,
+                "failure_count": 0,
+                "failure_rate": 0.0,
+                "mean_gap_pct": 0.0230024562147882,
+                "n_instance_seed_keys": 693
+              },
+              "origins": [
+                "shared_fallback",
+                "cluster1_optimizer0"
+              ]
+            }
+          }
+        },
+        "fallback": {
+          "cohort": "all",
+          "configuration": {
+            "C": 8,
+            "U": true,
+            "dfs": true,
+            "m": true
+          },
+          "configuration_sha256": "2720e7bf9f31d48c2df43791d14dfb118abe406ba3b7042b1ab480b637fc48c9",
+          "instance_count": 280,
+          "metrics": {
+            "conditional_mean_gap_pct": 0.14954434838790084,
+            "failure_count": 0,
+            "failure_rate": 0.0,
+            "mean_gap_pct": 0.14954434838790084,
+            "n_instance_seed_keys": 840
+          },
+          "origins": [
+            "shared_optimizer0",
+            "global_optimizer0"
+          ]
+        },
+        "global": {
+          "cohort": "all",
+          "configuration": {
+            "C": 8,
+            "U": true,
+            "dfs": true,
+            "m": true
+          },
+          "configuration_sha256": "2720e7bf9f31d48c2df43791d14dfb118abe406ba3b7042b1ab480b637fc48c9",
+          "instance_count": 280,
+          "metrics": {
+            "conditional_mean_gap_pct": 0.14954434838790084,
+            "failure_count": 0,
+            "failure_rate": 0.0,
+            "mean_gap_pct": 0.14954434838790084,
+            "n_instance_seed_keys": 840
+          },
+          "origins": [
+            "shared_optimizer0",
+            "global_optimizer0"
+          ]
+        },
+        "global_ranking": [
+          {
+            "cohort": "all",
+            "configuration": {
+              "C": 8,
+              "U": true,
+              "dfs": true,
+              "m": true
+            },
+            "configuration_sha256": "2720e7bf9f31d48c2df43791d14dfb118abe406ba3b7042b1ab480b637fc48c9",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.14954434838790084,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.14954434838790084,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer0",
+              "global_optimizer0"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "C": 12,
+              "U": true,
+              "dfs": true,
+              "m": true
+            },
+            "configuration_sha256": "0a29eb395c8d840c30d78f4773bc45f2184ede703e13611c59ebf812fb9ce14a",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.15064139126137271,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.15064139126137271,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer1",
+              "global_optimizer1"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "C": 8,
+              "U": false,
+              "dfs": false,
+              "m": true
+            },
+            "configuration_sha256": "661fdf3651b389a78a22d3cf84d9a401678dd46424bd88614a07364d5fc244e6",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.1551566701964124,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.1551566701964124,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer2",
+              "global_optimizer2"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "C": 16,
+              "U": false,
+              "dfs": false,
+              "m": false
+            },
+            "configuration_sha256": "c81a13401f5e74f9a27a335a614bc611aee81ca28cd59d72980b5ba02ac1e841",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.17860020541612495,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.17860020541612495,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "base"
+            ]
+          }
+        ]
+      },
+      "60": {
+        "base": {
+          "C": 16,
+          "U": false,
+          "dfs": false,
+          "m": false
+        },
+        "clusters": {
+          "0": {
+            "ranking": [
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "C": 12,
+                  "U": true,
+                  "dfs": true,
+                  "m": false
+                },
+                "configuration_sha256": "69e3af8e96980e4c4b129dc4a2325910cc666fcd6a177405933f90fc090d1b58",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7398316243217392,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7398316243217392,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "cluster0_optimizer2"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "C": 8,
+                  "U": true,
+                  "dfs": false,
+                  "m": false
+                },
+                "configuration_sha256": "874cb6783ae105532b062096cb7ade57d4c71de3d4207c3c87e6423faedbb9c3",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7400623032186397,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7400623032186397,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "shared_fallback"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "C": 16,
+                  "U": false,
+                  "dfs": false,
+                  "m": false
+                },
+                "configuration_sha256": "c81a13401f5e74f9a27a335a614bc611aee81ca28cd59d72980b5ba02ac1e841",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7436103744093828,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7436103744093828,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "base",
+                  "cluster0_optimizer0",
+                  "cluster0_optimizer1"
+                ]
+              }
+            ],
+            "selected": {
+              "cohort": "cluster0",
+              "configuration": {
+                "C": 12,
+                "U": true,
+                "dfs": true,
+                "m": false
+              },
+              "configuration_sha256": "69e3af8e96980e4c4b129dc4a2325910cc666fcd6a177405933f90fc090d1b58",
+              "instance_count": 49,
+              "metrics": {
+                "conditional_mean_gap_pct": 0.7398316243217392,
+                "failure_count": 0,
+                "failure_rate": 0.0,
+                "mean_gap_pct": 0.7398316243217392,
+                "n_instance_seed_keys": 147
+              },
+              "origins": [
+                "cluster0_optimizer2"
+              ]
+            }
+          },
+          "1": {
+            "ranking": [
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "C": 8,
+                  "U": true,
+                  "dfs": false,
+                  "m": false
+                },
+                "configuration_sha256": "874cb6783ae105532b062096cb7ade57d4c71de3d4207c3c87e6423faedbb9c3",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.0029160527110567045,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.0029160527110567045,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "shared_fallback"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "C": 8,
+                  "U": false,
+                  "dfs": false,
+                  "m": false
+                },
+                "configuration_sha256": "271685de5d514734a3368ad22a5a4d6b91e5fcd25c72d41b9eac3b9624a507d1",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.0029160527110567045,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.0029160527110567045,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "cluster1_optimizer0"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "C": 16,
+                  "U": false,
+                  "dfs": false,
+                  "m": false
+                },
+                "configuration_sha256": "c81a13401f5e74f9a27a335a614bc611aee81ca28cd59d72980b5ba02ac1e841",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.0034543167733523308,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.0034543167733523308,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "base",
+                  "cluster1_optimizer1"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "C": 12,
+                  "U": false,
+                  "dfs": true,
+                  "m": true
+                },
+                "configuration_sha256": "3c5388097f7f1934f53b9fd3834539cddb2b265217ab719e024e5675ae5296ee",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.0042258294260458466,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.0042258294260458466,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "cluster1_optimizer2"
+                ]
+              }
+            ],
+            "selected": {
+              "cohort": "cluster1",
+              "configuration": {
+                "C": 8,
+                "U": true,
+                "dfs": false,
+                "m": false
+              },
+              "configuration_sha256": "874cb6783ae105532b062096cb7ade57d4c71de3d4207c3c87e6423faedbb9c3",
+              "instance_count": 231,
+              "metrics": {
+                "conditional_mean_gap_pct": 0.0029160527110567045,
+                "failure_count": 0,
+                "failure_rate": 0.0,
+                "mean_gap_pct": 0.0029160527110567045,
+                "n_instance_seed_keys": 693
+              },
+              "origins": [
+                "shared_fallback"
+              ]
+            }
+          }
+        },
+        "fallback": {
+          "cohort": "all",
+          "configuration": {
+            "C": 8,
+            "U": true,
+            "dfs": false,
+            "m": false
+          },
+          "configuration_sha256": "874cb6783ae105532b062096cb7ade57d4c71de3d4207c3c87e6423faedbb9c3",
+          "instance_count": 280,
+          "metrics": {
+            "conditional_mean_gap_pct": 0.13191664654988375,
+            "failure_count": 0,
+            "failure_rate": 0.0,
+            "mean_gap_pct": 0.13191664654988375,
+            "n_instance_seed_keys": 840
+          },
+          "origins": [
+            "shared_optimizer0",
+            "global_optimizer0"
+          ]
+        },
+        "global": {
+          "cohort": "all",
+          "configuration": {
+            "C": 8,
+            "U": true,
+            "dfs": false,
+            "m": false
+          },
+          "configuration_sha256": "874cb6783ae105532b062096cb7ade57d4c71de3d4207c3c87e6423faedbb9c3",
+          "instance_count": 280,
+          "metrics": {
+            "conditional_mean_gap_pct": 0.13191664654988375,
+            "failure_count": 0,
+            "failure_rate": 0.0,
+            "mean_gap_pct": 0.13191664654988375,
+            "n_instance_seed_keys": 840
+          },
+          "origins": [
+            "shared_optimizer0",
+            "global_optimizer0"
+          ]
+        },
+        "global_ranking": [
+          {
+            "cohort": "all",
+            "configuration": {
+              "C": 8,
+              "U": true,
+              "dfs": false,
+              "m": false
+            },
+            "configuration_sha256": "874cb6783ae105532b062096cb7ade57d4c71de3d4207c3c87e6423faedbb9c3",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.13191664654988375,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.13191664654988375,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer0",
+              "global_optimizer0"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "C": 12,
+              "U": false,
+              "dfs": true,
+              "m": false
+            },
+            "configuration_sha256": "7b30fb94e522367d57966c83a1b99a784c9d81de70c68a5792e7f9951cc40e31",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.1329568435327922,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.1329568435327922,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer1",
+              "shared_optimizer2",
+              "global_optimizer1",
+              "global_optimizer2"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "C": 16,
+              "U": false,
+              "dfs": false,
+              "m": false
+            },
+            "configuration_sha256": "c81a13401f5e74f9a27a335a614bc611aee81ca28cd59d72980b5ba02ac1e841",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.13298162685965767,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.13298162685965767,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "base"
+            ]
+          }
+        ]
+      }
+    },
+    "EAX": {
+      "10": {
+        "base": {
+          "children": 100,
+          "depth": 20,
+          "population": 200
+        },
+        "clusters": {
+          "0": {
+            "ranking": [
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "children": 20,
+                  "depth": 10,
+                  "population": 100
+                },
+                "configuration_sha256": "bd688329e7f7af9ad9d480abdceda47f0c7f6a27a6fd0b49b0635a8d88ae40a6",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7935600531843802,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7935600531843802,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "shared_fallback",
+                  "cluster0_optimizer1",
+                  "cluster0_optimizer2"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "children": 5,
+                  "depth": 10,
+                  "population": 100
+                },
+                "configuration_sha256": "28ea9872d7cd4c62721c0bc163de80b80fd1527ca48d8b59fb2b1d721cabe13c",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.8391556663931898,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.8391556663931898,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "cluster0_optimizer0"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "children": 100,
+                  "depth": 20,
+                  "population": 200
+                },
+                "configuration_sha256": "a79f20d9c46afdf3565a9c1d685a1f7c243f51f43858619c812939a47c873f7b",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 3.5506833915540605,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 3.5506833915540605,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "base"
+                ]
+              }
+            ],
+            "selected": {
+              "cohort": "cluster0",
+              "configuration": {
+                "children": 20,
+                "depth": 10,
+                "population": 100
+              },
+              "configuration_sha256": "bd688329e7f7af9ad9d480abdceda47f0c7f6a27a6fd0b49b0635a8d88ae40a6",
+              "instance_count": 49,
+              "metrics": {
+                "conditional_mean_gap_pct": 0.7935600531843802,
+                "failure_count": 0,
+                "failure_rate": 0.0,
+                "mean_gap_pct": 0.7935600531843802,
+                "n_instance_seed_keys": 147
+              },
+              "origins": [
+                "shared_fallback",
+                "cluster0_optimizer1",
+                "cluster0_optimizer2"
+              ]
+            }
+          },
+          "1": {
+            "ranking": [
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "children": 20,
+                  "depth": 10,
+                  "population": 100
+                },
+                "configuration_sha256": "bd688329e7f7af9ad9d480abdceda47f0c7f6a27a6fd0b49b0635a8d88ae40a6",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.11134074306398234,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.11134074306398234,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "shared_fallback",
+                  "cluster1_optimizer0",
+                  "cluster1_optimizer1",
+                  "cluster1_optimizer2"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "children": 100,
+                  "depth": 20,
+                  "population": 200
+                },
+                "configuration_sha256": "a79f20d9c46afdf3565a9c1d685a1f7c243f51f43858619c812939a47c873f7b",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 6.993118690578729,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 6.993118690578729,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "base"
+                ]
+              }
+            ],
+            "selected": {
+              "cohort": "cluster1",
+              "configuration": {
+                "children": 20,
+                "depth": 10,
+                "population": 100
+              },
+              "configuration_sha256": "bd688329e7f7af9ad9d480abdceda47f0c7f6a27a6fd0b49b0635a8d88ae40a6",
+              "instance_count": 231,
+              "metrics": {
+                "conditional_mean_gap_pct": 0.11134074306398234,
+                "failure_count": 0,
+                "failure_rate": 0.0,
+                "mean_gap_pct": 0.11134074306398234,
+                "n_instance_seed_keys": 693
+              },
+              "origins": [
+                "shared_fallback",
+                "cluster1_optimizer0",
+                "cluster1_optimizer1",
+                "cluster1_optimizer2"
+              ]
+            }
+          }
+        },
+        "fallback": {
+          "cohort": "all",
+          "configuration": {
+            "children": 20,
+            "depth": 10,
+            "population": 100
+          },
+          "configuration_sha256": "bd688329e7f7af9ad9d480abdceda47f0c7f6a27a6fd0b49b0635a8d88ae40a6",
+          "instance_count": 280,
+          "metrics": {
+            "conditional_mean_gap_pct": 0.23072912233505197,
+            "failure_count": 0,
+            "failure_rate": 0.0,
+            "mean_gap_pct": 0.23072912233505197,
+            "n_instance_seed_keys": 840
+          },
+          "origins": [
+            "shared_optimizer1",
+            "global_optimizer1"
+          ]
+        },
+        "global": {
+          "cohort": "all",
+          "configuration": {
+            "children": 20,
+            "depth": 10,
+            "population": 100
+          },
+          "configuration_sha256": "bd688329e7f7af9ad9d480abdceda47f0c7f6a27a6fd0b49b0635a8d88ae40a6",
+          "instance_count": 280,
+          "metrics": {
+            "conditional_mean_gap_pct": 0.23072912233505197,
+            "failure_count": 0,
+            "failure_rate": 0.0,
+            "mean_gap_pct": 0.23072912233505197,
+            "n_instance_seed_keys": 840
+          },
+          "origins": [
+            "shared_optimizer1",
+            "global_optimizer1"
+          ]
+        },
+        "global_ranking": [
+          {
+            "cohort": "all",
+            "configuration": {
+              "children": 20,
+              "depth": 10,
+              "population": 100
+            },
+            "configuration_sha256": "bd688329e7f7af9ad9d480abdceda47f0c7f6a27a6fd0b49b0635a8d88ae40a6",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.23072912233505197,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.23072912233505197,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer1",
+              "global_optimizer1"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "children": 10,
+              "depth": 10,
+              "population": 100
+            },
+            "configuration_sha256": "30c4b7db58bb4a882d715da1d01f43940f1bfbe49cf492911a0fb8c213d82a84",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.25283793065090676,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.25283793065090676,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer2",
+              "global_optimizer2"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "children": 50,
+              "depth": 5,
+              "population": 100
+            },
+            "configuration_sha256": "2c4b5a221709f099864baaa1a2e33b3cb6eb4954414fcf29c01ce0274b4cf737",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.5008098112084604,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.5008098112084604,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer0",
+              "global_optimizer0"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "children": 100,
+              "depth": 20,
+              "population": 200
+            },
+            "configuration_sha256": "a79f20d9c46afdf3565a9c1d685a1f7c243f51f43858619c812939a47c873f7b",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 6.390692513249412,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 6.390692513249412,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "base"
+            ]
+          }
+        ]
+      },
+      "60": {
+        "base": {
+          "children": 100,
+          "depth": 20,
+          "population": 200
+        },
+        "clusters": {
+          "0": {
+            "ranking": [
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "children": 100,
+                  "depth": 10,
+                  "population": 200
+                },
+                "configuration_sha256": "f0d4685a7817348447a0fd2acc3935281eb7a97da77fd9fbbab62ff5ce9f5870",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7469779405001545,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7469779405001545,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "shared_fallback"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "children": 50,
+                  "depth": 10,
+                  "population": 200
+                },
+                "configuration_sha256": "12c381acb9dde1c2202eb375e0fda2f98c7118d966ea9af4f8dcb3dd81dcea8c",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7506065142859124,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7506065142859124,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "cluster0_optimizer0"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "children": 50,
+                  "depth": 10,
+                  "population": 100
+                },
+                "configuration_sha256": "3f52c3abe05581a19b5416eee2448e62b9f7580cc48a641035fef3000ed14d4f",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7694794695075834,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7694794695075834,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "cluster0_optimizer2"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "children": 100,
+                  "depth": 20,
+                  "population": 200
+                },
+                "configuration_sha256": "a79f20d9c46afdf3565a9c1d685a1f7c243f51f43858619c812939a47c873f7b",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7746436374604527,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7746436374604527,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "base",
+                  "cluster0_optimizer1"
+                ]
+              }
+            ],
+            "selected": {
+              "cohort": "cluster0",
+              "configuration": {
+                "children": 100,
+                "depth": 10,
+                "population": 200
+              },
+              "configuration_sha256": "f0d4685a7817348447a0fd2acc3935281eb7a97da77fd9fbbab62ff5ce9f5870",
+              "instance_count": 49,
+              "metrics": {
+                "conditional_mean_gap_pct": 0.7469779405001545,
+                "failure_count": 0,
+                "failure_rate": 0.0,
+                "mean_gap_pct": 0.7469779405001545,
+                "n_instance_seed_keys": 147
+              },
+              "origins": [
+                "shared_fallback"
+              ]
+            }
+          },
+          "1": {
+            "ranking": [
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "children": 100,
+                  "depth": 10,
+                  "population": 200
+                },
+                "configuration_sha256": "f0d4685a7817348447a0fd2acc3935281eb7a97da77fd9fbbab62ff5ce9f5870",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.02551524103052686,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.02551524103052686,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "shared_fallback",
+                  "cluster1_optimizer0"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "children": 50,
+                  "depth": 20,
+                  "population": 200
+                },
+                "configuration_sha256": "59a059f28d786edf927cd38ca7c6d273669e6a325d4d6cb7258cf516c18d6ae9",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.02592538829730567,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.02592538829730567,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "cluster1_optimizer2"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "children": 20,
+                  "depth": 10,
+                  "population": 200
+                },
+                "configuration_sha256": "d415463143d2a04bc811eae42e939b5f78f37adafc4672156741fe02ea29544c",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.040266804949805605,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.040266804949805605,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "cluster1_optimizer1"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "children": 100,
+                  "depth": 20,
+                  "population": 200
+                },
+                "configuration_sha256": "a79f20d9c46afdf3565a9c1d685a1f7c243f51f43858619c812939a47c873f7b",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.25067736359247367,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.25067736359247367,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "base"
+                ]
+              }
+            ],
+            "selected": {
+              "cohort": "cluster1",
+              "configuration": {
+                "children": 100,
+                "depth": 10,
+                "population": 200
+              },
+              "configuration_sha256": "f0d4685a7817348447a0fd2acc3935281eb7a97da77fd9fbbab62ff5ce9f5870",
+              "instance_count": 231,
+              "metrics": {
+                "conditional_mean_gap_pct": 0.02551524103052686,
+                "failure_count": 0,
+                "failure_rate": 0.0,
+                "mean_gap_pct": 0.02551524103052686,
+                "n_instance_seed_keys": 693
+              },
+              "origins": [
+                "shared_fallback",
+                "cluster1_optimizer0"
+              ]
+            }
+          }
+        },
+        "fallback": {
+          "cohort": "all",
+          "configuration": {
+            "children": 100,
+            "depth": 10,
+            "population": 200
+          },
+          "configuration_sha256": "f0d4685a7817348447a0fd2acc3935281eb7a97da77fd9fbbab62ff5ce9f5870",
+          "instance_count": 280,
+          "metrics": {
+            "conditional_mean_gap_pct": 0.15177121343771172,
+            "failure_count": 0,
+            "failure_rate": 0.0,
+            "mean_gap_pct": 0.15177121343771172,
+            "n_instance_seed_keys": 840
+          },
+          "origins": [
+            "shared_optimizer0",
+            "shared_optimizer1",
+            "global_optimizer0",
+            "global_optimizer1"
+          ]
+        },
+        "global": {
+          "cohort": "all",
+          "configuration": {
+            "children": 100,
+            "depth": 10,
+            "population": 200
+          },
+          "configuration_sha256": "f0d4685a7817348447a0fd2acc3935281eb7a97da77fd9fbbab62ff5ce9f5870",
+          "instance_count": 280,
+          "metrics": {
+            "conditional_mean_gap_pct": 0.15177121343771172,
+            "failure_count": 0,
+            "failure_rate": 0.0,
+            "mean_gap_pct": 0.15177121343771172,
+            "n_instance_seed_keys": 840
+          },
+          "origins": [
+            "shared_optimizer0",
+            "shared_optimizer1",
+            "global_optimizer0",
+            "global_optimizer1"
+          ]
+        },
+        "global_ranking": [
+          {
+            "cohort": "all",
+            "configuration": {
+              "children": 100,
+              "depth": 10,
+              "population": 200
+            },
+            "configuration_sha256": "f0d4685a7817348447a0fd2acc3935281eb7a97da77fd9fbbab62ff5ce9f5870",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.15177121343771172,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.15177121343771172,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer0",
+              "shared_optimizer1",
+              "global_optimizer0",
+              "global_optimizer1"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "children": 50,
+              "depth": 20,
+              "population": 200
+            },
+            "configuration_sha256": "59a059f28d786edf927cd38ca7c6d273669e6a325d4d6cb7258cf516c18d6ae9",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.15225840736839438,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.15225840736839438,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer2",
+              "global_optimizer2"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "children": 100,
+              "depth": 20,
+              "population": 200
+            },
+            "configuration_sha256": "a79f20d9c46afdf3565a9c1d685a1f7c243f51f43858619c812939a47c873f7b",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.34237146151937,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.34237146151937,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "base"
+            ]
+          }
+        ]
+      }
+    },
+    "LKH": {
+      "10": {
+        "base": {
+          "GAIN23": "YES",
+          "MAX_CANDIDATES": 5,
+          "MOVE_TYPE": 5,
+          "PATCH_PROFILE": "none"
+        },
+        "clusters": {
+          "0": {
+            "ranking": [
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "GAIN23": "NO",
+                  "MAX_CANDIDATES": 5,
+                  "MOVE_TYPE": 3,
+                  "PATCH_PROFILE": "light"
+                },
+                "configuration_sha256": "9cb63398e39535e19aa2e402dfeaaf7ea5b88b57776495064deda9f64d8f0b75",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7436488705204884,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7436488705204884,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "cluster0_optimizer0",
+                  "cluster0_optimizer2"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "GAIN23": "YES",
+                  "MAX_CANDIDATES": 5,
+                  "MOVE_TYPE": 3,
+                  "PATCH_PROFILE": "none"
+                },
+                "configuration_sha256": "7b773035bff478948570854a0c6d2beb0edadb5ca96d2bd9c157fbbe2224e354",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7466784017599751,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7466784017599751,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "shared_fallback"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "GAIN23": "YES",
+                  "MAX_CANDIDATES": 5,
+                  "MOVE_TYPE": 5,
+                  "PATCH_PROFILE": "none"
+                },
+                "configuration_sha256": "27264dd547b7228c63ff27fec31f0ead1cae884ef07591c47f52f4dc1cc5b089",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7625999522547428,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7625999522547428,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "base",
+                  "cluster0_optimizer1"
+                ]
+              }
+            ],
+            "selected": {
+              "cohort": "cluster0",
+              "configuration": {
+                "GAIN23": "NO",
+                "MAX_CANDIDATES": 5,
+                "MOVE_TYPE": 3,
+                "PATCH_PROFILE": "light"
+              },
+              "configuration_sha256": "9cb63398e39535e19aa2e402dfeaaf7ea5b88b57776495064deda9f64d8f0b75",
+              "instance_count": 49,
+              "metrics": {
+                "conditional_mean_gap_pct": 0.7436488705204884,
+                "failure_count": 0,
+                "failure_rate": 0.0,
+                "mean_gap_pct": 0.7436488705204884,
+                "n_instance_seed_keys": 147
+              },
+              "origins": [
+                "cluster0_optimizer0",
+                "cluster0_optimizer2"
+              ]
+            }
+          },
+          "1": {
+            "ranking": [
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "GAIN23": "YES",
+                  "MAX_CANDIDATES": 5,
+                  "MOVE_TYPE": 3,
+                  "PATCH_PROFILE": "none"
+                },
+                "configuration_sha256": "7b773035bff478948570854a0c6d2beb0edadb5ca96d2bd9c157fbbe2224e354",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.0019302157925187417,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.0019302157925187417,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "shared_fallback",
+                  "cluster1_optimizer0"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "GAIN23": "YES",
+                  "MAX_CANDIDATES": 5,
+                  "MOVE_TYPE": 5,
+                  "PATCH_PROFILE": "none"
+                },
+                "configuration_sha256": "27264dd547b7228c63ff27fec31f0ead1cae884ef07591c47f52f4dc1cc5b089",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.0027257485037963406,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.0027257485037963406,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "base",
+                  "cluster1_optimizer1",
+                  "cluster1_optimizer2"
+                ]
+              }
+            ],
+            "selected": {
+              "cohort": "cluster1",
+              "configuration": {
+                "GAIN23": "YES",
+                "MAX_CANDIDATES": 5,
+                "MOVE_TYPE": 3,
+                "PATCH_PROFILE": "none"
+              },
+              "configuration_sha256": "7b773035bff478948570854a0c6d2beb0edadb5ca96d2bd9c157fbbe2224e354",
+              "instance_count": 231,
+              "metrics": {
+                "conditional_mean_gap_pct": 0.0019302157925187417,
+                "failure_count": 0,
+                "failure_rate": 0.0,
+                "mean_gap_pct": 0.0019302157925187417,
+                "n_instance_seed_keys": 693
+              },
+              "origins": [
+                "shared_fallback",
+                "cluster1_optimizer0"
+              ]
+            }
+          }
+        },
+        "fallback": {
+          "cohort": "all",
+          "configuration": {
+            "GAIN23": "YES",
+            "MAX_CANDIDATES": 5,
+            "MOVE_TYPE": 3,
+            "PATCH_PROFILE": "none"
+          },
+          "configuration_sha256": "7b773035bff478948570854a0c6d2beb0edadb5ca96d2bd9c157fbbe2224e354",
+          "instance_count": 280,
+          "metrics": {
+            "conditional_mean_gap_pct": 0.1322611483368236,
+            "failure_count": 0,
+            "failure_rate": 0.0,
+            "mean_gap_pct": 0.1322611483368236,
+            "n_instance_seed_keys": 840
+          },
+          "origins": [
+            "shared_optimizer2",
+            "global_optimizer2"
+          ]
+        },
+        "global": {
+          "cohort": "all",
+          "configuration": {
+            "GAIN23": "YES",
+            "MAX_CANDIDATES": 5,
+            "MOVE_TYPE": 3,
+            "PATCH_PROFILE": "none"
+          },
+          "configuration_sha256": "7b773035bff478948570854a0c6d2beb0edadb5ca96d2bd9c157fbbe2224e354",
+          "instance_count": 280,
+          "metrics": {
+            "conditional_mean_gap_pct": 0.1322611483368236,
+            "failure_count": 0,
+            "failure_rate": 0.0,
+            "mean_gap_pct": 0.1322611483368236,
+            "n_instance_seed_keys": 840
+          },
+          "origins": [
+            "shared_optimizer2",
+            "global_optimizer2"
+          ]
+        },
+        "global_ranking": [
+          {
+            "cohort": "all",
+            "configuration": {
+              "GAIN23": "YES",
+              "MAX_CANDIDATES": 5,
+              "MOVE_TYPE": 3,
+              "PATCH_PROFILE": "none"
+            },
+            "configuration_sha256": "7b773035bff478948570854a0c6d2beb0edadb5ca96d2bd9c157fbbe2224e354",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.1322611483368236,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.1322611483368236,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer2",
+              "global_optimizer2"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "GAIN23": "NO",
+              "MAX_CANDIDATES": 5,
+              "MOVE_TYPE": 3,
+              "PATCH_PROFILE": "light"
+            },
+            "configuration_sha256": "9cb63398e39535e19aa2e402dfeaaf7ea5b88b57776495064deda9f64d8f0b75",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.13271800200538877,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.13271800200538877,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer1",
+              "global_optimizer1"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "GAIN23": "YES",
+              "MAX_CANDIDATES": 5,
+              "MOVE_TYPE": 5,
+              "PATCH_PROFILE": "none"
+            },
+            "configuration_sha256": "27264dd547b7228c63ff27fec31f0ead1cae884ef07591c47f52f4dc1cc5b089",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.13570373416021198,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.13570373416021198,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "base",
+              "shared_optimizer0",
+              "global_optimizer0"
+            ]
+          }
+        ]
+      },
+      "60": {
+        "base": {
+          "GAIN23": "YES",
+          "MAX_CANDIDATES": 5,
+          "MOVE_TYPE": 5,
+          "PATCH_PROFILE": "none"
+        },
+        "clusters": {
+          "0": {
+            "ranking": [
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "GAIN23": "NO",
+                  "MAX_CANDIDATES": 10,
+                  "MOVE_TYPE": 3,
+                  "PATCH_PROFILE": "none"
+                },
+                "configuration_sha256": "b4aa56f0ad2011716b33a7d8064877edc6d4835006b3348783181ca68474dead",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7414776485073529,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7414776485073529,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "cluster0_optimizer0"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "GAIN23": "NO",
+                  "MAX_CANDIDATES": 5,
+                  "MOVE_TYPE": 3,
+                  "PATCH_PROFILE": "light"
+                },
+                "configuration_sha256": "9cb63398e39535e19aa2e402dfeaaf7ea5b88b57776495064deda9f64d8f0b75",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7432924894666836,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7432924894666836,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "cluster0_optimizer2"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "GAIN23": "YES",
+                  "MAX_CANDIDATES": 5,
+                  "MOVE_TYPE": 5,
+                  "PATCH_PROFILE": "none"
+                },
+                "configuration_sha256": "27264dd547b7228c63ff27fec31f0ead1cae884ef07591c47f52f4dc1cc5b089",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.744836332163547,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.744836332163547,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "base",
+                  "shared_fallback"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "GAIN23": "YES",
+                  "MAX_CANDIDATES": 5,
+                  "MOVE_TYPE": 5,
+                  "PATCH_PROFILE": "strong"
+                },
+                "configuration_sha256": "20ab5e524575d6337293ad8e7c17eca7295795fe92e46b30ed437d22bd0b1fb7",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.745514196081992,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.745514196081992,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "cluster0_optimizer1"
+                ]
+              }
+            ],
+            "selected": {
+              "cohort": "cluster0",
+              "configuration": {
+                "GAIN23": "NO",
+                "MAX_CANDIDATES": 10,
+                "MOVE_TYPE": 3,
+                "PATCH_PROFILE": "none"
+              },
+              "configuration_sha256": "b4aa56f0ad2011716b33a7d8064877edc6d4835006b3348783181ca68474dead",
+              "instance_count": 49,
+              "metrics": {
+                "conditional_mean_gap_pct": 0.7414776485073529,
+                "failure_count": 0,
+                "failure_rate": 0.0,
+                "mean_gap_pct": 0.7414776485073529,
+                "n_instance_seed_keys": 147
+              },
+              "origins": [
+                "cluster0_optimizer0"
+              ]
+            }
+          },
+          "1": {
+            "ranking": [
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "GAIN23": "YES",
+                  "MAX_CANDIDATES": 5,
+                  "MOVE_TYPE": 5,
+                  "PATCH_PROFILE": "none"
+                },
+                "configuration_sha256": "27264dd547b7228c63ff27fec31f0ead1cae884ef07591c47f52f4dc1cc5b089",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.0014540177385787198,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.0014540177385787198,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "base",
+                  "shared_fallback",
+                  "cluster1_optimizer1",
+                  "cluster1_optimizer2"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "GAIN23": "NO",
+                  "MAX_CANDIDATES": 5,
+                  "MOVE_TYPE": 5,
+                  "PATCH_PROFILE": "light"
+                },
+                "configuration_sha256": "6b6ab85e07a5d7265ea8885c655158ca1069c8ec693def650128451ef298c93c",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.0017810048648512458,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.0017810048648512458,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "cluster1_optimizer0"
+                ]
+              }
+            ],
+            "selected": {
+              "cohort": "cluster1",
+              "configuration": {
+                "GAIN23": "YES",
+                "MAX_CANDIDATES": 5,
+                "MOVE_TYPE": 5,
+                "PATCH_PROFILE": "none"
+              },
+              "configuration_sha256": "27264dd547b7228c63ff27fec31f0ead1cae884ef07591c47f52f4dc1cc5b089",
+              "instance_count": 231,
+              "metrics": {
+                "conditional_mean_gap_pct": 0.0014540177385787198,
+                "failure_count": 0,
+                "failure_rate": 0.0,
+                "mean_gap_pct": 0.0014540177385787198,
+                "n_instance_seed_keys": 693
+              },
+              "origins": [
+                "base",
+                "shared_fallback",
+                "cluster1_optimizer1",
+                "cluster1_optimizer2"
+              ]
+            }
+          }
+        },
+        "fallback": {
+          "cohort": "all",
+          "configuration": {
+            "GAIN23": "YES",
+            "MAX_CANDIDATES": 5,
+            "MOVE_TYPE": 5,
+            "PATCH_PROFILE": "none"
+          },
+          "configuration_sha256": "27264dd547b7228c63ff27fec31f0ead1cae884ef07591c47f52f4dc1cc5b089",
+          "instance_count": 280,
+          "metrics": {
+            "conditional_mean_gap_pct": 0.1315459227629482,
+            "failure_count": 0,
+            "failure_rate": 0.0,
+            "mean_gap_pct": 0.1315459227629482,
+            "n_instance_seed_keys": 840
+          },
+          "origins": [
+            "base",
+            "shared_optimizer0",
+            "shared_optimizer2",
+            "global_optimizer0",
+            "global_optimizer2"
+          ]
+        },
+        "global": {
+          "cohort": "all",
+          "configuration": {
+            "GAIN23": "YES",
+            "MAX_CANDIDATES": 5,
+            "MOVE_TYPE": 5,
+            "PATCH_PROFILE": "none"
+          },
+          "configuration_sha256": "27264dd547b7228c63ff27fec31f0ead1cae884ef07591c47f52f4dc1cc5b089",
+          "instance_count": 280,
+          "metrics": {
+            "conditional_mean_gap_pct": 0.1315459227629482,
+            "failure_count": 0,
+            "failure_rate": 0.0,
+            "mean_gap_pct": 0.1315459227629482,
+            "n_instance_seed_keys": 840
+          },
+          "origins": [
+            "base",
+            "shared_optimizer0",
+            "shared_optimizer2",
+            "global_optimizer0",
+            "global_optimizer2"
+          ]
+        },
+        "global_ranking": [
+          {
+            "cohort": "all",
+            "configuration": {
+              "GAIN23": "YES",
+              "MAX_CANDIDATES": 5,
+              "MOVE_TYPE": 5,
+              "PATCH_PROFILE": "none"
+            },
+            "configuration_sha256": "27264dd547b7228c63ff27fec31f0ead1cae884ef07591c47f52f4dc1cc5b089",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.1315459227629482,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.1315459227629482,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "base",
+              "shared_optimizer0",
+              "shared_optimizer2",
+              "global_optimizer0",
+              "global_optimizer2"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "GAIN23": "YES",
+              "MAX_CANDIDATES": 5,
+              "MOVE_TYPE": 3,
+              "PATCH_PROFILE": "light"
+            },
+            "configuration_sha256": "26710514b228389a13c02ecdacb08f3157589db28de090d2fee3e7948f1ef9cb",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.13157674405767672,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.13157674405767672,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer1",
+              "global_optimizer1"
+            ]
+          }
+        ]
+      }
+    },
+    "MAOS": {
+      "10": {
+        "base": {
+          "Cd": 1.0,
+          "Knni": 20,
+          "N": 100,
+          "Nmtm": 20
+        },
+        "clusters": {
+          "0": {
+            "ranking": [
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "Cd": 1.0034962795471,
+                  "Knni": 20,
+                  "N": 200,
+                  "Nmtm": 40
+                },
+                "configuration_sha256": "6a447943c6913b287d6233b498644c37822121220c24cfee281a3de568b6c0c1",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7660546483231493,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7660546483231493,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "shared_fallback"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "Cd": 0.5163300480158,
+                  "Knni": 40,
+                  "N": 200,
+                  "Nmtm": 5
+                },
+                "configuration_sha256": "e2fa69f745e0b27c5d2a9e27b077968ef62cb7e917713ed9501d334c5426ea8d",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7717902575988961,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7717902575988961,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "cluster0_optimizer2"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "Cd": 0.6160769412371,
+                  "Knni": 20,
+                  "N": 200,
+                  "Nmtm": 20
+                },
+                "configuration_sha256": "9ac7071a29bd4e62ac314c6a853c4e58b2a18aad34cd313ce8ac7210c9b8a87e",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7827232040925538,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7827232040925538,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "cluster0_optimizer1"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "Cd": 1.300069706464,
+                  "Knni": 10,
+                  "N": 200,
+                  "Nmtm": 5
+                },
+                "configuration_sha256": "d0a8a7c0d16edae71cbc107099da8299ad8e215227db9d798b4d70d31463ed65",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7877970531876736,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7877970531876736,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "cluster0_optimizer0"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "Cd": 1.0,
+                  "Knni": 20,
+                  "N": 100,
+                  "Nmtm": 20
+                },
+                "configuration_sha256": "075a83699649fc9891ab44e2d8747e81300564c509f7461b5447c007c9251c14",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7972951217427913,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7972951217427913,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "base"
+                ]
+              }
+            ],
+            "selected": {
+              "cohort": "cluster0",
+              "configuration": {
+                "Cd": 1.0034962795471,
+                "Knni": 20,
+                "N": 200,
+                "Nmtm": 40
+              },
+              "configuration_sha256": "6a447943c6913b287d6233b498644c37822121220c24cfee281a3de568b6c0c1",
+              "instance_count": 49,
+              "metrics": {
+                "conditional_mean_gap_pct": 0.7660546483231493,
+                "failure_count": 0,
+                "failure_rate": 0.0,
+                "mean_gap_pct": 0.7660546483231493,
+                "n_instance_seed_keys": 147
+              },
+              "origins": [
+                "shared_fallback"
+              ]
+            }
+          },
+          "1": {
+            "ranking": [
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "Cd": 1.055382723973,
+                  "Knni": 20,
+                  "N": 200,
+                  "Nmtm": 40
+                },
+                "configuration_sha256": "ab27efade41d8c7a912350b534686bd2648cbfde484d0bcf0af3b04c9b190751",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.0028485234212809935,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.0028485234212809935,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "cluster1_optimizer2"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "Cd": 1.0034962795471,
+                  "Knni": 20,
+                  "N": 200,
+                  "Nmtm": 40
+                },
+                "configuration_sha256": "6a447943c6913b287d6233b498644c37822121220c24cfee281a3de568b6c0c1",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.0031091027108620657,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.0031091027108620657,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "shared_fallback"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "Cd": 0.9848609348955,
+                  "Knni": 40,
+                  "N": 200,
+                  "Nmtm": 20
+                },
+                "configuration_sha256": "129a70d33762ce35ff5e0ac0128b7d965f63d64943ada00a437ab59dd4a6cf18",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.003631759229703514,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.003631759229703514,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "cluster1_optimizer0"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "Cd": 1.9591596223107,
+                  "Knni": 10,
+                  "N": 200,
+                  "Nmtm": 20
+                },
+                "configuration_sha256": "2c7cc303930cf8c985ce68b2963f7add73801432ae88e8c6fa727e7a49d5a975",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.004066404787623663,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.004066404787623663,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "cluster1_optimizer1"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "Cd": 1.0,
+                  "Knni": 20,
+                  "N": 100,
+                  "Nmtm": 20
+                },
+                "configuration_sha256": "075a83699649fc9891ab44e2d8747e81300564c509f7461b5447c007c9251c14",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.013743555111590266,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.013743555111590266,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "base"
+                ]
+              }
+            ],
+            "selected": {
+              "cohort": "cluster1",
+              "configuration": {
+                "Cd": 1.055382723973,
+                "Knni": 20,
+                "N": 200,
+                "Nmtm": 40
+              },
+              "configuration_sha256": "ab27efade41d8c7a912350b534686bd2648cbfde484d0bcf0af3b04c9b190751",
+              "instance_count": 231,
+              "metrics": {
+                "conditional_mean_gap_pct": 0.0028485234212809935,
+                "failure_count": 0,
+                "failure_rate": 0.0,
+                "mean_gap_pct": 0.0028485234212809935,
+                "n_instance_seed_keys": 693
+              },
+              "origins": [
+                "cluster1_optimizer2"
+              ]
+            }
+          }
+        },
+        "fallback": {
+          "cohort": "all",
+          "configuration": {
+            "Cd": 1.0034962795471,
+            "Knni": 20,
+            "N": 200,
+            "Nmtm": 40
+          },
+          "configuration_sha256": "6a447943c6913b287d6233b498644c37822121220c24cfee281a3de568b6c0c1",
+          "instance_count": 280,
+          "metrics": {
+            "conditional_mean_gap_pct": 0.13662457319301233,
+            "failure_count": 0,
+            "failure_rate": 0.0,
+            "mean_gap_pct": 0.13662457319301233,
+            "n_instance_seed_keys": 840
+          },
+          "origins": [
+            "shared_optimizer2",
+            "global_optimizer2"
+          ]
+        },
+        "global": {
+          "cohort": "all",
+          "configuration": {
+            "Cd": 1.0034962795471,
+            "Knni": 20,
+            "N": 200,
+            "Nmtm": 40
+          },
+          "configuration_sha256": "6a447943c6913b287d6233b498644c37822121220c24cfee281a3de568b6c0c1",
+          "instance_count": 280,
+          "metrics": {
+            "conditional_mean_gap_pct": 0.13662457319301233,
+            "failure_count": 0,
+            "failure_rate": 0.0,
+            "mean_gap_pct": 0.13662457319301233,
+            "n_instance_seed_keys": 840
+          },
+          "origins": [
+            "shared_optimizer2",
+            "global_optimizer2"
+          ]
+        },
+        "global_ranking": [
+          {
+            "cohort": "all",
+            "configuration": {
+              "Cd": 1.0034962795471,
+              "Knni": 20,
+              "N": 200,
+              "Nmtm": 40
+            },
+            "configuration_sha256": "6a447943c6913b287d6233b498644c37822121220c24cfee281a3de568b6c0c1",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.13662457319301233,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.13662457319301233,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer2",
+              "global_optimizer2"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "Cd": 1.4587504234658,
+              "Knni": 20,
+              "N": 200,
+              "Nmtm": 40
+            },
+            "configuration_sha256": "665da19584d969eb6ce13d748dc73291d20902ead9510975956d385ebeb0106b",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.1379579002881464,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.1379579002881464,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "global_optimizer0"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "Cd": 0.9848609348955,
+              "Knni": 40,
+              "N": 200,
+              "Nmtm": 20
+            },
+            "configuration_sha256": "129a70d33762ce35ff5e0ac0128b7d965f63d64943ada00a437ab59dd4a6cf18",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.1382152406046549,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.1382152406046549,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer0"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "Cd": 1.2580245749659,
+              "Knni": 10,
+              "N": 200,
+              "Nmtm": 20
+            },
+            "configuration_sha256": "c53846034b21f32d675d494f9e19c337a4535d48648332933f757f5ea6cee88b",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.1392538383696867,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.1392538383696867,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer1",
+              "global_optimizer1"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "Cd": 1.0,
+              "Knni": 20,
+              "N": 100,
+              "Nmtm": 20
+            },
+            "configuration_sha256": "075a83699649fc9891ab44e2d8747e81300564c509f7461b5447c007c9251c14",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.15086507927205042,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.15086507927205042,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "base"
+            ]
+          }
+        ]
+      },
+      "60": {
+        "base": {
+          "Cd": 1.0,
+          "Knni": 20,
+          "N": 100,
+          "Nmtm": 20
+        },
+        "clusters": {
+          "0": {
+            "ranking": [
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "Cd": 1.2348406821293,
+                  "Knni": 40,
+                  "N": 200,
+                  "Nmtm": 40
+                },
+                "configuration_sha256": "8e76f72708a7f6f9274850629c268ec1e58a07e9d1536347a33e1d4b2a316789",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7623751653317357,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7623751653317357,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "shared_fallback"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "Cd": 1.8866090343829,
+                  "Knni": 20,
+                  "N": 200,
+                  "Nmtm": 10
+                },
+                "configuration_sha256": "bc418d32276eede6d821c1c34daba70c43eaee4a4083a09bdb909a2f5c7eaeef",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7721527552645648,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7721527552645648,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "cluster0_optimizer0"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "Cd": 0.8303658993597,
+                  "Knni": 20,
+                  "N": 200,
+                  "Nmtm": 20
+                },
+                "configuration_sha256": "49850bdebb38f51e188d99a408c55c61c7aa23822fb7df5787eb1fe6c74d3575",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7762605812138241,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7762605812138241,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "cluster0_optimizer1"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "Cd": 1.7147490756608,
+                  "Knni": 20,
+                  "N": 200,
+                  "Nmtm": 10
+                },
+                "configuration_sha256": "fab25cdc9688778850fe8865f6d1650760f63b86ff1757ae3d7a2d8afbaaa870",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7783289633203225,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7783289633203225,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "cluster0_optimizer2"
+                ]
+              },
+              {
+                "cohort": "cluster0",
+                "configuration": {
+                  "Cd": 1.0,
+                  "Knni": 20,
+                  "N": 100,
+                  "Nmtm": 20
+                },
+                "configuration_sha256": "075a83699649fc9891ab44e2d8747e81300564c509f7461b5447c007c9251c14",
+                "instance_count": 49,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.7972951217427913,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.7972951217427913,
+                  "n_instance_seed_keys": 147
+                },
+                "origins": [
+                  "base"
+                ]
+              }
+            ],
+            "selected": {
+              "cohort": "cluster0",
+              "configuration": {
+                "Cd": 1.2348406821293,
+                "Knni": 40,
+                "N": 200,
+                "Nmtm": 40
+              },
+              "configuration_sha256": "8e76f72708a7f6f9274850629c268ec1e58a07e9d1536347a33e1d4b2a316789",
+              "instance_count": 49,
+              "metrics": {
+                "conditional_mean_gap_pct": 0.7623751653317357,
+                "failure_count": 0,
+                "failure_rate": 0.0,
+                "mean_gap_pct": 0.7623751653317357,
+                "n_instance_seed_keys": 147
+              },
+              "origins": [
+                "shared_fallback"
+              ]
+            }
+          },
+          "1": {
+            "ranking": [
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "Cd": 1.2018236105668,
+                  "Knni": 20,
+                  "N": 200,
+                  "Nmtm": 40
+                },
+                "configuration_sha256": "715a3f722cd3b9b3e72a58cc86ec84f48ad65a25ce6a82ea79f014c1451377ae",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.002191041192428323,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.002191041192428323,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "cluster1_optimizer1"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "Cd": 1.2348406821293,
+                  "Knni": 40,
+                  "N": 200,
+                  "Nmtm": 40
+                },
+                "configuration_sha256": "8e76f72708a7f6f9274850629c268ec1e58a07e9d1536347a33e1d4b2a316789",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.002215956374791824,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.002215956374791824,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "shared_fallback",
+                  "cluster1_optimizer0"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "Cd": 1.0731293610954,
+                  "Knni": 40,
+                  "N": 200,
+                  "Nmtm": 40
+                },
+                "configuration_sha256": "4b7ed843d3ff8bacd4d9eb0356bee4d627172ea6a2eabff5511c69f210cfa819",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.002677830832705331,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.002677830832705331,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "cluster1_optimizer2"
+                ]
+              },
+              {
+                "cohort": "cluster1",
+                "configuration": {
+                  "Cd": 1.0,
+                  "Knni": 20,
+                  "N": 100,
+                  "Nmtm": 20
+                },
+                "configuration_sha256": "075a83699649fc9891ab44e2d8747e81300564c509f7461b5447c007c9251c14",
+                "instance_count": 231,
+                "metrics": {
+                  "conditional_mean_gap_pct": 0.013743555111590266,
+                  "failure_count": 0,
+                  "failure_rate": 0.0,
+                  "mean_gap_pct": 0.013743555111590266,
+                  "n_instance_seed_keys": 693
+                },
+                "origins": [
+                  "base"
+                ]
+              }
+            ],
+            "selected": {
+              "cohort": "cluster1",
+              "configuration": {
+                "Cd": 1.2018236105668,
+                "Knni": 20,
+                "N": 200,
+                "Nmtm": 40
+              },
+              "configuration_sha256": "715a3f722cd3b9b3e72a58cc86ec84f48ad65a25ce6a82ea79f014c1451377ae",
+              "instance_count": 231,
+              "metrics": {
+                "conditional_mean_gap_pct": 0.002191041192428323,
+                "failure_count": 0,
+                "failure_rate": 0.0,
+                "mean_gap_pct": 0.002191041192428323,
+                "n_instance_seed_keys": 693
+              },
+              "origins": [
+                "cluster1_optimizer1"
+              ]
+            }
+          }
+        },
+        "fallback": {
+          "cohort": "all",
+          "configuration": {
+            "Cd": 1.2348406821293,
+            "Knni": 40,
+            "N": 200,
+            "Nmtm": 40
+          },
+          "configuration_sha256": "8e76f72708a7f6f9274850629c268ec1e58a07e9d1536347a33e1d4b2a316789",
+          "instance_count": 280,
+          "metrics": {
+            "conditional_mean_gap_pct": 0.135243817942257,
+            "failure_count": 0,
+            "failure_rate": 0.0,
+            "mean_gap_pct": 0.135243817942257,
+            "n_instance_seed_keys": 840
+          },
+          "origins": [
+            "shared_optimizer0",
+            "global_optimizer0"
+          ]
+        },
+        "global": {
+          "cohort": "all",
+          "configuration": {
+            "Cd": 1.2348406821293,
+            "Knni": 40,
+            "N": 200,
+            "Nmtm": 40
+          },
+          "configuration_sha256": "8e76f72708a7f6f9274850629c268ec1e58a07e9d1536347a33e1d4b2a316789",
+          "instance_count": 280,
+          "metrics": {
+            "conditional_mean_gap_pct": 0.135243817942257,
+            "failure_count": 0,
+            "failure_rate": 0.0,
+            "mean_gap_pct": 0.135243817942257,
+            "n_instance_seed_keys": 840
+          },
+          "origins": [
+            "shared_optimizer0",
+            "global_optimizer0"
+          ]
+        },
+        "global_ranking": [
+          {
+            "cohort": "all",
+            "configuration": {
+              "Cd": 1.2348406821293,
+              "Knni": 40,
+              "N": 200,
+              "Nmtm": 40
+            },
+            "configuration_sha256": "8e76f72708a7f6f9274850629c268ec1e58a07e9d1536347a33e1d4b2a316789",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.135243817942257,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.135243817942257,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer0",
+              "global_optimizer0"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "Cd": 1.0731293610954,
+              "Knni": 40,
+              "N": 200,
+              "Nmtm": 40
+            },
+            "configuration_sha256": "4b7ed843d3ff8bacd4d9eb0356bee4d627172ea6a2eabff5511c69f210cfa819",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.13548400990653017,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.13548400990653017,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer2",
+              "global_optimizer2"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "Cd": 1.3377090664578,
+              "Knni": 10,
+              "N": 200,
+              "Nmtm": 40
+            },
+            "configuration_sha256": "ff34a991bf5943313c693518ca83d13ff92fc5df51218a1e41aa0c82731356ba",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.1370188245721589,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.1370188245721589,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "shared_optimizer1",
+              "global_optimizer1"
+            ]
+          },
+          {
+            "cohort": "all",
+            "configuration": {
+              "Cd": 1.0,
+              "Knni": 20,
+              "N": 100,
+              "Nmtm": 20
+            },
+            "configuration_sha256": "075a83699649fc9891ab44e2d8747e81300564c509f7461b5447c007c9251c14",
+            "instance_count": 280,
+            "metrics": {
+              "conditional_mean_gap_pct": 0.15086507927205042,
+              "failure_count": 0,
+              "failure_rate": 0.0,
+              "mean_gap_pct": 0.15086507927205042,
+              "n_instance_seed_keys": 840
+            },
+            "origins": [
+              "base"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "source_sha256": "f2a3cfc99eaba8bc1fbc8d74fcefb59a578a6fa5292355938d1bbbde58ca2ef8",
+  "spec_sha256": "8bfabc8758a18ec61a3cb98080dcb70616a1f70b1d2d41a713b2e91a1b02b62b"
+}

@@ -1,0 +1,2 @@
+# Reproducibility manifests checksum the exact bytes of these files.
+/reproducibility/** -text

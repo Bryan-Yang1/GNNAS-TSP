@@ -1,0 +1,5759 @@
+{
+  "configuration_table_sha256": "f2a3cfc99eaba8bc1fbc8d74fcefb59a578a6fa5292355938d1bbbde58ca2ef8",
+  "cutoff_seconds": 60,
+  "gnn": [
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm100",
+      "pred_scores": [
+        -0.23882365226745605,
+        0.08168939501047134,
+        -0.004372484982013702,
+        0.14301958680152893,
+        -0.029713720083236694
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm1000",
+      "pred_scores": [
+        1.509666085243225,
+        -0.08834824711084366,
+        -0.46635112166404724,
+        -0.4483627676963806,
+        -0.4831409156322479
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm103",
+      "pred_scores": [
+        -0.2150288224220276,
+        0.07562347501516342,
+        -0.0079120472073555,
+        0.13498051464557648,
+        -0.03625059127807617
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm106",
+      "pred_scores": [
+        -0.191295325756073,
+        0.06957591325044632,
+        -0.011395849287509918,
+        0.1269424706697464,
+        -0.04270976781845093
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm109",
+      "pred_scores": [
+        -0.16848021745681763,
+        0.0637323334813118,
+        -0.01477128267288208,
+        0.11919979751110077,
+        -0.048964500427246094
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm112",
+      "pred_scores": [
+        -0.1464022994041443,
+        0.05808604508638382,
+        -0.018029384315013885,
+        0.11173033714294434,
+        -0.05500766634941101
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm115",
+      "pred_scores": [
+        -0.13378611207008362,
+        0.054392777383327484,
+        -0.01822657883167267,
+        0.10718812048435211,
+        -0.05691248178482056
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm118",
+      "pred_scores": [
+        -0.11218979954719543,
+        0.04899456351995468,
+        -0.021503083407878876,
+        0.10001091659069061,
+        -0.0629328191280365
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm121",
+      "pred_scores": [
+        -0.09145617485046387,
+        0.04397887736558914,
+        -0.024772532284259796,
+        0.0933215320110321,
+        -0.06885328888893127
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm124",
+      "pred_scores": [
+        -0.07094120979309082,
+        0.03901522606611252,
+        -0.027987487614154816,
+        0.08670073747634888,
+        -0.0746924877166748
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm127",
+      "pred_scores": [
+        -0.05104076862335205,
+        0.0341949388384819,
+        -0.03111327439546585,
+        0.08027495443820953,
+        -0.0803777277469635
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm130",
+      "pred_scores": [
+        -0.03137728571891785,
+        0.029434464871883392,
+        -0.03419066220521927,
+        0.07392615079879761,
+        -0.0859781950712204
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm133",
+      "pred_scores": [
+        -0.012470036745071411,
+        0.024844400584697723,
+        -0.03716694563627243,
+        0.06781487166881561,
+        -0.09139412641525269
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm136",
+      "pred_scores": [
+        0.006267040967941284,
+        0.02029658854007721,
+        -0.040111154317855835,
+        0.06175808608531952,
+        -0.09676007926464081
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm139",
+      "pred_scores": [
+        0.02446010708808899,
+        0.015873737633228302,
+        -0.04297611117362976,
+        0.05587388575077057,
+        -0.10198533535003662
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm145",
+      "pred_scores": [
+        0.05986630916595459,
+        0.007267199456691742,
+        -0.04854287952184677,
+        0.044413939118385315,
+        -0.1121416836977005
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm148",
+      "pred_scores": [
+        0.07459023594856262,
+        0.003560006618499756,
+        -0.04963022097945213,
+        0.039772018790245056,
+        -0.1153242215514183
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm154",
+      "pred_scores": [
+        0.10840591788291931,
+        -0.004655137658119202,
+        -0.05489925667643547,
+        0.028809592127799988,
+        -0.12497558444738388
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm157",
+      "pred_scores": [
+        0.12405514717102051,
+        -0.008398666977882385,
+        -0.057706329971551895,
+        0.023701921105384827,
+        -0.12984108924865723
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm160",
+      "pred_scores": [
+        0.13952958583831787,
+        -0.012098342180252075,
+        -0.060469381511211395,
+        0.018647998571395874,
+        -0.13464021682739258
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm163",
+      "pred_scores": [
+        0.15472817420959473,
+        -0.015733614563941956,
+        -0.06318265199661255,
+        0.013681426644325256,
+        -0.13935914635658264
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm166",
+      "pred_scores": [
+        0.16962796449661255,
+        -0.019296929240226746,
+        -0.06584219634532928,
+        0.008808568120002747,
+        -0.14398586750030518
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm169",
+      "pred_scores": [
+        0.18427741527557373,
+        -0.022803954780101776,
+        -0.06846176087856293,
+        0.0040184552781283855,
+        -0.1485452950000763
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm172",
+      "pred_scores": [
+        0.19866007566452026,
+        -0.026247654110193253,
+        -0.07103565335273743,
+        -0.0006867204792797565,
+        -0.15302598476409912
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm175",
+      "pred_scores": [
+        0.2129424512386322,
+        -0.029664665460586548,
+        -0.07357755303382874,
+        -0.005358636844903231,
+        -0.15745757520198822
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm178",
+      "pred_scores": [
+        0.22032895684242249,
+        -0.03159245103597641,
+        -0.07432453334331512,
+        -0.0077943806536495686,
+        -0.1596687138080597
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm181",
+      "pred_scores": [
+        0.23412001132965088,
+        -0.03489341214299202,
+        -0.0767982006072998,
+        -0.012304991483688354,
+        -0.16396567225456238
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm184",
+      "pred_scores": [
+        0.24923211336135864,
+        -0.03777724504470825,
+        -0.07986076176166534,
+        -0.017025604844093323,
+        -0.16834107041358948
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm187",
+      "pred_scores": [
+        0.26537731289863586,
+        -0.04022641479969025,
+        -0.08345551788806915,
+        -0.021873146295547485,
+        -0.17274992167949677
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm190",
+      "pred_scores": [
+        0.28127747774124146,
+        -0.042635440826416016,
+        -0.0870063528418541,
+        -0.02664858102798462,
+        -0.1771003007888794
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm196",
+      "pred_scores": [
+        0.31237515807151794,
+        -0.04733797907829285,
+        -0.09394574165344238,
+        -0.03598666191101074,
+        -0.18559640645980835
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm199",
+      "pred_scores": [
+        0.3276108503341675,
+        -0.04963742941617966,
+        -0.09735038876533508,
+        -0.040563635528087616,
+        -0.18976163864135742
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm202",
+      "pred_scores": [
+        0.3425801992416382,
+        -0.05189230293035507,
+        -0.10069837421178818,
+        -0.04505769908428192,
+        -0.19385308027267456
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm205",
+      "pred_scores": [
+        0.3574005365371704,
+        -0.054125454276800156,
+        -0.10401514172554016,
+        -0.049508728086948395,
+        -0.1979084461927414
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm208",
+      "pred_scores": [
+        0.36952242255210876,
+        -0.05574370175600052,
+        -0.10632383823394775,
+        -0.053040385246276855,
+        -0.2008943259716034
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm214",
+      "pred_scores": [
+        0.3982466459274292,
+        -0.060071658343076706,
+        -0.11275964230298996,
+        -0.06166677176952362,
+        -0.20876389741897583
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm217",
+      "pred_scores": [
+        0.41235971450805664,
+        -0.06219719722867012,
+        -0.11592616140842438,
+        -0.06590181589126587,
+        -0.21263422071933746
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm220",
+      "pred_scores": [
+        0.4262523055076599,
+        -0.06428475677967072,
+        -0.11904450505971909,
+        -0.07007437944412231,
+        -0.21644209325313568
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm223",
+      "pred_scores": [
+        0.439952552318573,
+        -0.06634079664945602,
+        -0.12212672084569931,
+        -0.07418442517518997,
+        -0.22020137310028076
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm226",
+      "pred_scores": [
+        0.4535452127456665,
+        -0.06838031858205795,
+        -0.12517675757408142,
+        -0.07826320081949234,
+        -0.22392240166664124
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm229",
+      "pred_scores": [
+        0.46690633893013,
+        -0.0703805685043335,
+        -0.12818333506584167,
+        -0.08227252960205078,
+        -0.22758454084396362
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm232",
+      "pred_scores": [
+        0.48013871908187866,
+        -0.07236123830080032,
+        -0.13115476071834564,
+        -0.08624401688575745,
+        -0.2312057614326477
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm235",
+      "pred_scores": [
+        0.48886919021606445,
+        -0.07339709997177124,
+        -0.13285642862319946,
+        -0.088797926902771,
+        -0.23330862820148468
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm238",
+      "pred_scores": [
+        0.5017673969268799,
+        -0.07532741129398346,
+        -0.1357641965150833,
+        -0.09267031401395798,
+        -0.23684939742088318
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm241",
+      "pred_scores": [
+        0.5145390629768372,
+        -0.07723994553089142,
+        -0.13863681256771088,
+        -0.09650710225105286,
+        -0.2403501570224762
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm244",
+      "pred_scores": [
+        0.5271444320678711,
+        -0.07912440598011017,
+        -0.1414802372455597,
+        -0.10029105842113495,
+        -0.2438102513551712
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm247",
+      "pred_scores": [
+        0.5395934581756592,
+        -0.08098424971103668,
+        -0.14428812265396118,
+        -0.10402794182300568,
+        -0.24722692370414734
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm250",
+      "pred_scores": [
+        0.5519152879714966,
+        -0.08282465487718582,
+        -0.14706704020500183,
+        -0.10772864520549774,
+        -0.25060805678367615
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm253",
+      "pred_scores": [
+        0.5640739798545837,
+        -0.08463655412197113,
+        -0.1498134732246399,
+        -0.11137707531452179,
+        -0.2539440989494324
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm256",
+      "pred_scores": [
+        0.5761321187019348,
+        -0.08643431961536407,
+        -0.15253335237503052,
+        -0.11499613523483276,
+        -0.2572498321533203
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm259",
+      "pred_scores": [
+        0.5879921913146973,
+        -0.08819814026355743,
+        -0.15522021055221558,
+        -0.11855432391166687,
+        -0.2605092227458954
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm262",
+      "pred_scores": [
+        0.5997857451438904,
+        -0.0899554193019867,
+        -0.1578778326511383,
+        -0.12209278345108032,
+        -0.2637394368648529
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm265",
+      "pred_scores": [
+        0.611431360244751,
+        -0.09168630838394165,
+        -0.1605105996131897,
+        -0.1255871057510376,
+        -0.2669336199760437
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm268",
+      "pred_scores": [
+        0.6247855424880981,
+        -0.09278005361557007,
+        -0.16336965560913086,
+        -0.1302047222852707,
+        -0.2694118916988373
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm271",
+      "pred_scores": [
+        0.6375651955604553,
+        -0.0943351611495018,
+        -0.16652968525886536,
+        -0.1343926340341568,
+        -0.2727622389793396
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm274",
+      "pred_scores": [
+        0.6502271294593811,
+        -0.09587369114160538,
+        -0.16965943574905396,
+        -0.13854490220546722,
+        -0.2760786712169647
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm277",
+      "pred_scores": [
+        0.6627316474914551,
+        -0.09739026427268982,
+        -0.17275691032409668,
+        -0.1426428109407425,
+        -0.2793577015399933
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm280",
+      "pred_scores": [
+        0.6751396059989929,
+        -0.09889517724514008,
+        -0.1758265197277069,
+        -0.14671190083026886,
+        -0.2826072573661804
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm283",
+      "pred_scores": [
+        0.6873916387557983,
+        -0.10037634521722794,
+        -0.17886358499526978,
+        -0.1507302075624466,
+        -0.285817414522171
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm286",
+      "pred_scores": [
+        0.6995139122009277,
+        -0.10184241831302643,
+        -0.18187028169631958,
+        -0.15470439195632935,
+        -0.28899553418159485
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm289",
+      "pred_scores": [
+        0.7115378379821777,
+        -0.1032935157418251,
+        -0.1848514974117279,
+        -0.15864960849285126,
+        -0.2921445369720459
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm292",
+      "pred_scores": [
+        0.7233971357345581,
+        -0.104723259806633,
+        -0.18779808282852173,
+        -0.16253896057605743,
+        -0.2952553331851959
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm295",
+      "pred_scores": [
+        0.7369353771209717,
+        -0.10549300163984299,
+        -0.19115939736366272,
+        -0.1675262153148651,
+        -0.2978677749633789
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm298",
+      "pred_scores": [
+        0.7486124634742737,
+        -0.1069042757153511,
+        -0.19405686855316162,
+        -0.1713571548461914,
+        -0.30093035101890564
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm301",
+      "pred_scores": [
+        0.7601613402366638,
+        -0.10829582810401917,
+        -0.19692757725715637,
+        -0.17514702677726746,
+        -0.3039610981941223
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm304",
+      "pred_scores": [
+        0.7716043591499329,
+        -0.10967569798231125,
+        -0.1997707486152649,
+        -0.17890094220638275,
+        -0.3069630265235901
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm307",
+      "pred_scores": [
+        0.7829108238220215,
+        -0.11103498935699463,
+        -0.20258605480194092,
+        -0.1826123148202896,
+        -0.30993208289146423
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm310",
+      "pred_scores": [
+        0.7941193580627441,
+        -0.11238425970077515,
+        -0.2053748071193695,
+        -0.18628937005996704,
+        -0.3128751516342163
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm313",
+      "pred_scores": [
+        0.8052211403846741,
+        -0.11371664702892303,
+        -0.20813992619514465,
+        -0.1899336874485016,
+        -0.31578952074050903
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm316",
+      "pred_scores": [
+        0.8162071704864502,
+        -0.11503583937883377,
+        -0.21087735891342163,
+        -0.1935386061668396,
+        -0.31867557764053345
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm319",
+      "pred_scores": [
+        0.8270599246025085,
+        -0.11633706837892532,
+        -0.2135864794254303,
+        -0.1970996856689453,
+        -0.3215295374393463
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm322",
+      "pred_scores": [
+        0.8378660082817078,
+        -0.11763159930706024,
+        -0.21627944707870483,
+        -0.20064671337604523,
+        -0.3243662118911743
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm325",
+      "pred_scores": [
+        0.8485348224639893,
+        -0.11890828609466553,
+        -0.21894443035125732,
+        -0.2041473537683487,
+        -0.3271709382534027
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm328",
+      "pred_scores": [
+        0.8601464629173279,
+        -0.11959955096244812,
+        -0.2217836081981659,
+        -0.20838278532028198,
+        -0.32948464155197144
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm331",
+      "pred_scores": [
+        0.8706455826759338,
+        -0.12085835635662079,
+        -0.22440165281295776,
+        -0.21183136105537415,
+        -0.3322423994541168
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm334",
+      "pred_scores": [
+        0.881088137626648,
+        -0.122108593583107,
+        -0.22700494527816772,
+        -0.21526062488555908,
+        -0.334982693195343
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm337",
+      "pred_scores": [
+        0.8914041519165039,
+        -0.12334246933460236,
+        -0.2295798361301422,
+        -0.21864862740039825,
+        -0.3376924395561218
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm340",
+      "pred_scores": [
+        0.9016445875167847,
+        -0.12456730008125305,
+        -0.23213514685630798,
+        -0.22201211750507355,
+        -0.3403809070587158
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm343",
+      "pred_scores": [
+        0.9117809534072876,
+        -0.125777930021286,
+        -0.23466706275939941,
+        -0.22534231841564178,
+        -0.3430437445640564
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm346",
+      "pred_scores": [
+        0.9218263030052185,
+        -0.1269764006137848,
+        -0.23717641830444336,
+        -0.22864161431789398,
+        -0.3456813097000122
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm349",
+      "pred_scores": [
+        0.9318055510520935,
+        -0.1281662881374359,
+        -0.23966830968856812,
+        -0.23191975057125092,
+        -0.3482995927333832
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm352",
+      "pred_scores": [
+        0.9403338432312012,
+        -0.12904974818229675,
+        -0.24204599857330322,
+        -0.23472273349761963,
+        -0.3506867587566376
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm355",
+      "pred_scores": [
+        0.9443985223770142,
+        -0.128971666097641,
+        -0.2441062033176422,
+        -0.23606553673744202,
+        -0.352385938167572
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm358",
+      "pred_scores": [
+        0.9501103758811951,
+        -0.12839418649673462,
+        -0.24653372168540955,
+        -0.2383653074502945,
+        -0.35371971130371094
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm361",
+      "pred_scores": [
+        0.9541208148002625,
+        -0.1283179670572281,
+        -0.2485647201538086,
+        -0.23969055712223053,
+        -0.3553939163684845
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm364",
+      "pred_scores": [
+        0.9581009149551392,
+        -0.12824127078056335,
+        -0.25057995319366455,
+        -0.24100689589977264,
+        -0.3570548892021179
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm367",
+      "pred_scores": [
+        0.9620314836502075,
+        -0.12816612422466278,
+        -0.252574622631073,
+        -0.24230580031871796,
+        -0.35870009660720825
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm370",
+      "pred_scores": [
+        0.9659465551376343,
+        -0.12809054553508759,
+        -0.25455722212791443,
+        -0.24360084533691406,
+        -0.360334187746048
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm373",
+      "pred_scores": [
+        0.9698177576065063,
+        -0.12801547348499298,
+        -0.2565213143825531,
+        -0.2448807954788208,
+        -0.3619529604911804
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm376",
+      "pred_scores": [
+        0.9736618995666504,
+        -0.12794063985347748,
+        -0.2584703266620636,
+        -0.24615167081356049,
+        -0.36355894804000854
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm379",
+      "pred_scores": [
+        0.9774717092514038,
+        -0.1278654932975769,
+        -0.2604037821292877,
+        -0.24741145968437195,
+        -0.36515161395072937
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm382",
+      "pred_scores": [
+        0.9812537431716919,
+        -0.12779098749160767,
+        -0.26232242584228516,
+        -0.2486623078584671,
+        -0.36673152446746826
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm385",
+      "pred_scores": [
+        0.9850128293037415,
+        -0.12771694362163544,
+        -0.26422661542892456,
+        -0.24990585446357727,
+        -0.36829885840415955
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm388",
+      "pred_scores": [
+        0.9899404048919678,
+        -0.12715934216976166,
+        -0.26638123393058777,
+        -0.25200900435447693,
+        -0.36949074268341064
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm391",
+      "pred_scores": [
+        0.9936400055885315,
+        -0.12708662450313568,
+        -0.2682572305202484,
+        -0.25323283672332764,
+        -0.37103599309921265
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm394",
+      "pred_scores": [
+        0.9973163604736328,
+        -0.12701468169689178,
+        -0.27011916041374207,
+        -0.2544489800930023,
+        -0.37256908416748047
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm397",
+      "pred_scores": [
+        1.0009512901306152,
+        -0.12694236636161804,
+        -0.27196386456489563,
+        -0.2556512653827667,
+        -0.3740873336791992
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm400",
+      "pred_scores": [
+        1.0045661926269531,
+        -0.1268705427646637,
+        -0.2737962603569031,
+        -0.2568473815917969,
+        -0.3755956292152405
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm502",
+      "pred_scores": [
+        1.125929594039917,
+        -0.1203235387802124,
+        -0.31994926929473877,
+        -0.3016549348831177,
+        -0.40397730469703674
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm52",
+      "pred_scores": [
+        -0.6590999364852905,
+        0.1485852599143982,
+        0.024470753967761993,
+        0.3265722393989563,
+        0.05294281244277954
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm55",
+      "pred_scores": [
+        -0.6612241268157959,
+        0.14380770921707153,
+        0.018262214958667755,
+        0.33549511432647705,
+        0.04587996006011963
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm58",
+      "pred_scores": [
+        -0.6237915754318237,
+        0.1412053406238556,
+        0.017659544944763184,
+        0.31519341468811035,
+        0.041216135025024414
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm601",
+      "pred_scores": [
+        1.2238359451293945,
+        -0.11368216574192047,
+        -0.35511693358421326,
+        -0.33868494629859924,
+        -0.42309972643852234
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm61",
+      "pred_scores": [
+        -0.5886324644088745,
+        0.1379225254058838,
+        0.016737930476665497,
+        0.29685842990875244,
+        0.03608274459838867
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm64",
+      "pred_scores": [
+        -0.5533605217933655,
+        0.1346549093723297,
+        0.016020946204662323,
+        0.2785400450229645,
+        0.0311892032623291
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm67",
+      "pred_scores": [
+        -0.5220097899436951,
+        0.1315111517906189,
+        0.01569252461194992,
+        0.2621909976005554,
+        0.026933759450912476
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm70",
+      "pred_scores": [
+        -0.4895970821380615,
+        0.12827205657958984,
+        0.0151200070977211,
+        0.24562384188175201,
+        0.022444918751716614
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm700",
+      "pred_scores": [
+        1.3115322589874268,
+        -0.10594166070222855,
+        -0.38925623893737793,
+        -0.37235695123672485,
+        -0.44156327843666077
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm73",
+      "pred_scores": [
+        -0.45879870653152466,
+        0.1251121461391449,
+        0.014576844871044159,
+        0.2299526184797287,
+        0.018106818199157715
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm76",
+      "pred_scores": [
+        -0.42956793308258057,
+        0.12199904769659042,
+        0.014177687466144562,
+        0.21512706577777863,
+        0.014078766107559204
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm79",
+      "pred_scores": [
+        -0.40121990442276,
+        0.11886022239923477,
+        0.013837188482284546,
+        0.20087619125843048,
+        0.010176926851272583
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm802",
+      "pred_scores": [
+        1.3894444704055786,
+        -0.09890858829021454,
+        -0.4196341633796692,
+        -0.4023544490337372,
+        -0.4578690826892853
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm82",
+      "pred_scores": [
+        -0.37348830699920654,
+        0.11527740210294724,
+        0.012800641357898712,
+        0.18770603835582733,
+        0.005782335996627808
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm88",
+      "pred_scores": [
+        -0.33222174644470215,
+        0.10496825724840164,
+        0.0078001245856285095,
+        0.17531819641590118,
+        -0.004828035831451416
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm901",
+      "pred_scores": [
+        1.4536672830581665,
+        -0.09326980262994766,
+        -0.44460025429725647,
+        -0.42693883180618286,
+        -0.4713694751262665
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm91",
+      "pred_scores": [
+        -0.3082963228225708,
+        0.09905741363763809,
+        0.0047710612416267395,
+        0.1671142876148224,
+        -0.011148303747177124
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm94",
+      "pred_scores": [
+        -0.2851845622062683,
+        0.09333892911672592,
+        0.0018385499715805054,
+        0.1590704470872879,
+        -0.017290502786636353
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm97",
+      "pred_scores": [
+        -0.2628823518753052,
+        0.08778829127550125,
+        -0.00096873939037323,
+        0.1512540578842163,
+        -0.023212522268295288
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "bcl380",
+      "pred_scores": [
+        0.7187203168869019,
+        -0.06124355271458626,
+        -0.22534111142158508,
+        -0.17816166579723358,
+        -0.29808276891708374
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "d198",
+      "pred_scores": [
+        0.04818418622016907,
+        0.03268186002969742,
+        -0.10488268733024597,
+        0.06791479885578156,
+        -0.15736240148544312
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "dkg813",
+      "pred_scores": [
+        1.495867371559143,
+        -0.07257625460624695,
+        -0.47599056363105774,
+        -0.4504730701446533,
+        -0.47429829835891724
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "lim963",
+      "pred_scores": [
+        1.6000179052352905,
+        -0.05562036484479904,
+        -0.5222397446632385,
+        -0.495419979095459,
+        -0.4996015727519989
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "p654",
+      "pred_scores": [
+        1.4213379621505737,
+        -0.09864497929811478,
+        -0.42881670594215393,
+        -0.41404053568840027,
+        -0.45789963006973267
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pbd984",
+      "pred_scores": [
+        1.532359004020691,
+        -0.05991080403327942,
+        -0.495156854391098,
+        -0.4739610254764557,
+        -0.4853171706199646
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pbk411",
+      "pred_scores": [
+        1.0780346393585205,
+        -0.10224997997283936,
+        -0.27535468339920044,
+        -0.3075084090232849,
+        -0.3495725989341736
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pbl395",
+      "pred_scores": [
+        0.9244411587715149,
+        -0.08876943588256836,
+        -0.25195959210395813,
+        -0.2495066076517105,
+        -0.3300860822200775
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pbm436",
+      "pred_scores": [
+        0.876886785030365,
+        -0.06001182645559311,
+        -0.29069942235946655,
+        -0.2314375638961792,
+        -0.3366539478302002
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pbn423",
+      "pred_scores": [
+        1.087733268737793,
+        -0.10411380231380463,
+        -0.29086318612098694,
+        -0.3073602318763733,
+        -0.3626096844673157
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pcb442",
+      "pred_scores": [
+        1.0105016231536865,
+        -0.09467722475528717,
+        -0.2865764796733856,
+        -0.2795926630496979,
+        -0.36018112301826477
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pka379",
+      "pred_scores": [
+        0.8499093055725098,
+        -0.07227688282728195,
+        -0.24490371346473694,
+        -0.22545728087425232,
+        -0.31294187903404236
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pma343",
+      "pred_scores": [
+        0.902603030204773,
+        -0.09534485638141632,
+        -0.23329287767410278,
+        -0.24114640057086945,
+        -0.3140011131763458
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pr107",
+      "pred_scores": [
+        -0.6002324223518372,
+        0.09426883608102798,
+        -0.06358706951141357,
+        0.2633587121963501,
+        -0.029088616371154785
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pr124",
+      "pred_scores": [
+        -0.4962785243988037,
+        0.13199123740196228,
+        -0.07269640266895294,
+        0.2453647404909134,
+        -0.07474756240844727
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pr136",
+      "pred_scores": [
+        -0.37425458431243896,
+        0.10409627109766006,
+        0.021015159785747528,
+        0.16198955476284027,
+        -0.0021563172340393066
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pr144",
+      "pred_scores": [
+        -0.3272010087966919,
+        0.10081865638494492,
+        0.006701141595840454,
+        0.1640034317970276,
+        -0.030227914452552795
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pr152",
+      "pred_scores": [
+        0.3817256689071655,
+        -0.05222685635089874,
+        -0.05290703475475311,
+        -0.06775235384702682,
+        -0.13421784341335297
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pr226",
+      "pred_scores": [
+        0.4825359284877777,
+        -0.04615487530827522,
+        -0.14061182737350464,
+        -0.07239796221256256,
+        -0.1977841556072235
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pr264",
+      "pred_scores": [
+        0.3933659791946411,
+        -0.05799967795610428,
+        -0.2353787124156952,
+        -0.058500200510025024,
+        -0.2770620882511139
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pr299",
+      "pred_scores": [
+        0.366595596075058,
+        -0.03529401123523712,
+        -0.1368250697851181,
+        -0.05970097333192825,
+        -0.230927973985672
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pr439",
+      "pred_scores": [
+        1.1697757244110107,
+        -0.1251419186592102,
+        -0.25576695799827576,
+        -0.3330650329589844,
+        -0.32319408655166626
+      ],
+      "selected_solver": "MAOS",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "rat195",
+      "pred_scores": [
+        0.1394406259059906,
+        -0.0008841156959533691,
+        -0.04603661969304085,
+        0.007561280857771635,
+        -0.11640914529561996
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "rat783",
+      "pred_scores": [
+        1.4793493747711182,
+        -0.06904393434524536,
+        -0.46706345677375793,
+        -0.45242810249328613,
+        -0.47185078263282776
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "rbu737",
+      "pred_scores": [
+        1.4822779893875122,
+        -0.06802286207675934,
+        -0.4715785086154938,
+        -0.4528982639312744,
+        -0.4727437496185303
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "rbx711",
+      "pred_scores": [
+        1.322035789489746,
+        -0.07783277332782745,
+        -0.4081020653247833,
+        -0.3952639698982239,
+        -0.4431864619255066
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "ts225",
+      "pred_scores": [
+        0.28943851590156555,
+        -0.01763487607240677,
+        -0.09077838808298111,
+        -0.04045470058917999,
+        -0.15969431400299072
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "tsp225",
+      "pred_scores": [
+        0.37341248989105225,
+        -0.03876533359289169,
+        -0.09457915276288986,
+        -0.058772385120391846,
+        -0.16932383179664612
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "u159",
+      "pred_scores": [
+        0.09832501411437988,
+        8.82074236869812e-05,
+        -0.029894746840000153,
+        0.021312370896339417,
+        -0.10202330350875854
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "u574",
+      "pred_scores": [
+        1.2325546741485596,
+        -0.09050240367650986,
+        -0.3676179051399231,
+        -0.35738760232925415,
+        -0.41597673296928406
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "xqf131",
+      "pred_scores": [
+        -0.3723335266113281,
+        0.08177440613508224,
+        0.004438817501068115,
+        0.20835207402706146,
+        -0.022595256567001343
+      ],
+      "selected_solver": "CLK",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "xqg237",
+      "pred_scores": [
+        0.22104161977767944,
+        -0.004111878573894501,
+        -0.10707023739814758,
+        -0.01054413616657257,
+        -0.17250727117061615
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "xql662",
+      "pred_scores": [
+        1.3410046100616455,
+        -0.0756353959441185,
+        -0.41116246581077576,
+        -0.4054182171821594,
+        -0.4437643885612488
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    }
+  ],
+  "policy": "C",
+  "prediction_count_per_model": 151,
+  "public_ids_sha256": "8fffffa01578ae9b396d8c2b2dd4adb4bcc0ae11e4653e1d39f765bcc26b8c89",
+  "rf": [
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm100",
+      "pred_scores": [
+        0.6905456286532744,
+        0.7628373870538907,
+        -0.022390765056912957,
+        0.2562534483084872,
+        -0.13890560276098515
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm1000",
+      "pred_scores": [
+        0.5846511102214331,
+        0.8503023954588954,
+        -0.3556683199090595,
+        0.23091705687077166,
+        0.028657941907013425
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm103",
+      "pred_scores": [
+        0.7030658444763744,
+        0.7381825521799744,
+        -0.019174430549481893,
+        0.25971832857003024,
+        -0.14086851186929664
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm106",
+      "pred_scores": [
+        0.6913611971075195,
+        0.7359440958196485,
+        -0.023397284392663743,
+        0.2617833813923967,
+        -0.14977554453863828
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm109",
+      "pred_scores": [
+        0.6994272892410416,
+        0.7165914956194978,
+        -0.023397284392663743,
+        0.2705065688040873,
+        -0.14996645212616525
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm112",
+      "pred_scores": [
+        0.6717435052613987,
+        0.731811856172747,
+        -0.028679466655667205,
+        0.24776180160273023,
+        -0.14233742580897008
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm115",
+      "pred_scores": [
+        0.7237771862057256,
+        0.7308907175595404,
+        -0.0792642309284816,
+        0.2374395750923044,
+        -0.14385993232325883
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm118",
+      "pred_scores": [
+        0.7372507917222687,
+        0.718101726397194,
+        -0.06336283057257215,
+        0.2379915419349823,
+        -0.14145278336442735
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm121",
+      "pred_scores": [
+        0.7346032322958848,
+        0.7140304412244489,
+        -0.07151678821800293,
+        0.24148444961803692,
+        -0.15199776381250393
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm124",
+      "pred_scores": [
+        0.7324398724242027,
+        0.7203276760993773,
+        -0.07189966550618487,
+        0.25236132113922943,
+        -0.11527291725365157
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm127",
+      "pred_scores": [
+        0.7152769980398285,
+        0.737797615183894,
+        -0.08884895434296869,
+        0.22469583727371079,
+        -0.11721770371522436
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm130",
+      "pred_scores": [
+        0.7438405634336269,
+        0.7350875847021228,
+        -0.08035840431953571,
+        0.23764846189857095,
+        -0.11077601188055813
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm133",
+      "pred_scores": [
+        0.7180323011331348,
+        0.7158807386899348,
+        -0.0948907801502784,
+        0.21661827339073322,
+        -0.13239652901485296
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm136",
+      "pred_scores": [
+        0.7221125054029095,
+        0.7311859546636582,
+        -0.08030579676112545,
+        0.23764846189857095,
+        -0.1257181137735705
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm139",
+      "pred_scores": [
+        0.7243941817040943,
+        0.7317063657385601,
+        -0.07932989413823739,
+        0.22271159078497013,
+        -0.12446650617007354
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm145",
+      "pred_scores": [
+        0.7035201738003244,
+        0.7447708729687279,
+        -0.07585550794980099,
+        0.20667828597761984,
+        -0.1446900063026343
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm148",
+      "pred_scores": [
+        0.7144356171264566,
+        0.7502354905862417,
+        -0.10395163861229015,
+        0.21275607534494229,
+        -0.13497032477428247
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm154",
+      "pred_scores": [
+        0.7123608075006799,
+        0.7413568469153365,
+        -0.08355120747749256,
+        0.22756622041943406,
+        -0.1309665910354453
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm157",
+      "pred_scores": [
+        0.7450104690772622,
+        0.7613177058633454,
+        -0.08339443111510265,
+        0.2289649104948805,
+        -0.12448392458455779
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm160",
+      "pred_scores": [
+        0.7322514962621574,
+        0.7722560312574147,
+        -0.07769523880177309,
+        0.2233185360308454,
+        -0.13044535341980282
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm163",
+      "pred_scores": [
+        0.7554180817983875,
+        0.78347467136218,
+        -0.07497330762123984,
+        0.2059965934170749,
+        -0.13392575225355446
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm166",
+      "pred_scores": [
+        0.7515076126499264,
+        0.789503815672469,
+        -0.11360927929543387,
+        0.14586896496478635,
+        -0.14838411400397536
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm169",
+      "pred_scores": [
+        0.7395973041119581,
+        0.7892646957771146,
+        -0.11295776008676041,
+        0.15581186096855407,
+        -0.1284650205351012
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm172",
+      "pred_scores": [
+        0.7373448161743488,
+        0.7884637209342155,
+        -0.11500061829044263,
+        0.15640591917920516,
+        -0.12525281925057283
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm175",
+      "pred_scores": [
+        0.7610194988906014,
+        0.796009114996147,
+        -0.10543933696937498,
+        0.12139841186626084,
+        -0.11925908588700605
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm178",
+      "pred_scores": [
+        0.7696317864274491,
+        0.8048501879415146,
+        -0.09983118716664689,
+        0.1433379359803928,
+        -0.11014111591802023
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm181",
+      "pred_scores": [
+        0.7560891116837926,
+        0.8024627878384026,
+        -0.10025544707254544,
+        0.14638449364801986,
+        -0.12220306161617553
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm184",
+      "pred_scores": [
+        0.7624563661211095,
+        0.8029449306618347,
+        -0.11572653314322252,
+        0.14752473755160359,
+        -0.11533871738032872
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm187",
+      "pred_scores": [
+        0.7628672761258958,
+        0.8014650164417157,
+        -0.10322635790422356,
+        0.15171715312679002,
+        -0.12009456130793476
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm190",
+      "pred_scores": [
+        0.7716587518192807,
+        0.7903135918781224,
+        -0.09816161285554167,
+        0.1563676633601784,
+        -0.11631692228758751
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm196",
+      "pred_scores": [
+        0.753637396270581,
+        0.7746135402735164,
+        -0.12271350835678595,
+        0.12522215857748342,
+        -0.13904191998943635
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm199",
+      "pred_scores": [
+        0.7494717207836993,
+        0.7729810467719905,
+        -0.11335260359931056,
+        0.12412228349227881,
+        -0.14114739787486538
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm202",
+      "pred_scores": [
+        0.7394076837061783,
+        0.7705409750517859,
+        -0.11652995555383147,
+        0.12505838300720132,
+        -0.12943909583159327
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm205",
+      "pred_scores": [
+        0.7507696849026053,
+        0.7630374946550155,
+        -0.1199912855389162,
+        0.1216040381123617,
+        -0.1372189897504365
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm208",
+      "pred_scores": [
+        0.7300710332568218,
+        0.7758383703365632,
+        -0.1045361478031567,
+        0.1703165654832581,
+        -0.13311120127305232
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm214",
+      "pred_scores": [
+        0.739994147429928,
+        0.7824517617054348,
+        -0.1014376337231091,
+        0.13337298288886337,
+        -0.153749340539209
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm217",
+      "pred_scores": [
+        0.7633580722488845,
+        0.7635341490281933,
+        -0.12003123151046215,
+        0.11834347627919421,
+        -0.13912226633708638
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm220",
+      "pred_scores": [
+        0.7567034372896428,
+        0.7667027754558438,
+        -0.12637503029788844,
+        0.11423294807433462,
+        -0.1442541680461215
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm223",
+      "pred_scores": [
+        0.7518598199298457,
+        0.7858518376368043,
+        -0.1252006007185018,
+        0.11366981804348918,
+        -0.12494247004504581
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm226",
+      "pred_scores": [
+        0.7703728082720249,
+        0.7959604316177097,
+        -0.11905194923498875,
+        0.1125754434843468,
+        -0.12235715602121996
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm229",
+      "pred_scores": [
+        0.7057917341580158,
+        0.7092316879067649,
+        -0.12493456146423228,
+        0.06646310130353653,
+        -0.08621135365982152
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm232",
+      "pred_scores": [
+        0.7220160975142442,
+        0.6985352961192052,
+        -0.14747089375812447,
+        0.10185945014053854,
+        -0.1009400795167017
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm235",
+      "pred_scores": [
+        0.7190924077907936,
+        0.6752864726270896,
+        -0.142030331372384,
+        0.10929553698640584,
+        -0.11214968590568998
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm238",
+      "pred_scores": [
+        0.7102431655924741,
+        0.6999698503108043,
+        -0.14163044739570477,
+        0.10933621307451916,
+        -0.11471391945072654
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm241",
+      "pred_scores": [
+        0.7022589754066093,
+        0.7152137126932859,
+        -0.13948411036338665,
+        0.09568224207816431,
+        -0.10892154929578232
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm244",
+      "pred_scores": [
+        0.7088366241192546,
+        0.6985832644495169,
+        -0.14968057903469198,
+        0.08577679095177708,
+        -0.09153466567082692
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm247",
+      "pred_scores": [
+        0.7279569979854662,
+        0.71116790357854,
+        -0.14647352050580859,
+        0.08190331823091442,
+        -0.1004748684555617
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm250",
+      "pred_scores": [
+        0.7375451971153933,
+        0.7178597037711325,
+        -0.14047947625205812,
+        0.08441579864880179,
+        -0.09572893884885705
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm253",
+      "pred_scores": [
+        0.734557980305008,
+        0.7178587435794183,
+        -0.13000200439077167,
+        0.08612853130249638,
+        -0.1030621718079686
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm256",
+      "pred_scores": [
+        0.7322127463329836,
+        0.7091044839696139,
+        -0.13836111236538864,
+        0.07958498537911841,
+        -0.09833138501004296
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm259",
+      "pred_scores": [
+        0.7586138976812763,
+        0.7178525989063689,
+        -0.12647450314303874,
+        0.05601738249696093,
+        -0.11809464643321983
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm262",
+      "pred_scores": [
+        0.7356782638679209,
+        0.6939296053972416,
+        -0.1275712684884997,
+        0.08503010463446317,
+        -0.10748381628753606
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm265",
+      "pred_scores": [
+        0.735563093190418,
+        0.6924283370915293,
+        -0.1303363442515663,
+        0.08021580090798246,
+        -0.09581786774395133
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm268",
+      "pred_scores": [
+        0.7345980070757058,
+        0.7294046178945611,
+        -0.14476867337326924,
+        0.09081209202248881,
+        -0.0951783759783639
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm271",
+      "pred_scores": [
+        0.7102168634594003,
+        0.7442402348352288,
+        -0.1545985009431542,
+        0.09498303997167269,
+        -0.10310197185701153
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm274",
+      "pred_scores": [
+        0.7593281820956858,
+        0.7727926002655743,
+        -0.1449449146909862,
+        0.06807785375410198,
+        -0.12307215045369094
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm277",
+      "pred_scores": [
+        0.7233265674174347,
+        0.7743828849720438,
+        -0.13943286560920654,
+        0.07586697351780357,
+        -0.10630359434118088
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm280",
+      "pred_scores": [
+        0.7249932340841014,
+        0.7369170726999621,
+        -0.1386546467703029,
+        0.08389407471753886,
+        -0.11269506428917464
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm283",
+      "pred_scores": [
+        0.7411612014494728,
+        0.7315591315215583,
+        -0.1422027517901292,
+        0.0907382382912652,
+        -0.10778128137110002
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm286",
+      "pred_scores": [
+        0.7749047253380769,
+        0.7579926217097536,
+        -0.1377819940664954,
+        0.06499893700840999,
+        -0.12866404334798592
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm289",
+      "pred_scores": [
+        0.7822793410836959,
+        0.7480773205097273,
+        -0.14167617132337101,
+        0.06791527008774804,
+        -0.11701361365984982
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm292",
+      "pred_scores": [
+        0.7865564196923678,
+        0.7444627421184045,
+        -0.15040430101379157,
+        0.06543939820123507,
+        -0.09853134585207439
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm295",
+      "pred_scores": [
+        0.7821687083970574,
+        0.7735102817941839,
+        -0.1564930349264331,
+        0.06703170917508594,
+        -0.06582507096514838
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm298",
+      "pred_scores": [
+        0.7719482971179189,
+        0.7779596721047892,
+        -0.16197317374863912,
+        0.06834937153206545,
+        -0.07993415403882664
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm301",
+      "pred_scores": [
+        0.8094299381624217,
+        0.77889865730906,
+        -0.18621916365707866,
+        0.05475255870509719,
+        -0.06952436555120832
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm304",
+      "pred_scores": [
+        0.8059684152852052,
+        0.7784486551407925,
+        -0.18035789360403257,
+        0.07032724078465777,
+        -0.06874884418942702
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm307",
+      "pred_scores": [
+        0.8047517744650994,
+        0.7834163343693306,
+        -0.18035789360403257,
+        0.07071590170958644,
+        -0.06440994108516147
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm310",
+      "pred_scores": [
+        0.7931816667167051,
+        0.7868486460148832,
+        -0.1807001983073323,
+        0.08215374821476089,
+        -0.05994252944029847
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm313",
+      "pred_scores": [
+        0.8033628502921746,
+        0.8174843582505974,
+        -0.17572778560251578,
+        0.05827957087283452,
+        -0.09103942307626439
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm316",
+      "pred_scores": [
+        0.8164192839743716,
+        0.7990702192313247,
+        -0.17035108584074163,
+        0.06674482173749482,
+        -0.07021464904094965
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm319",
+      "pred_scores": [
+        0.8051237438784676,
+        0.7869779260975789,
+        -0.15634729348821663,
+        0.06674482173749482,
+        -0.07287158091808588
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm322",
+      "pred_scores": [
+        0.7918903137510236,
+        0.7746772722952163,
+        -0.17053169845708033,
+        0.0852276777017277,
+        -0.07639046432323847
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm325",
+      "pred_scores": [
+        0.7966402803725638,
+        0.8234535291240621,
+        -0.17589763934804825,
+        0.060413894227310944,
+        -0.07383671708304618
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm328",
+      "pred_scores": [
+        0.8171970809286393,
+        0.8469399070359326,
+        -0.1803268886803572,
+        0.06079823612212708,
+        -0.06884657019441921
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm331",
+      "pred_scores": [
+        0.8181924298987345,
+        0.8000645759235048,
+        -0.1721497124369943,
+        0.07083538526303877,
+        -0.06415679160245932
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm334",
+      "pred_scores": [
+        0.7928726899294744,
+        0.8109270836423893,
+        -0.14370758806955194,
+        0.07342736963535346,
+        -0.1001320890221862
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm337",
+      "pred_scores": [
+        0.7944247384111204,
+        0.7753492902960908,
+        -0.13796100385930885,
+        0.09093484554781303,
+        -0.08113317247761596
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm340",
+      "pred_scores": [
+        0.8012768158993996,
+        0.7691782723462764,
+        -0.14978845638267663,
+        0.06621871451537585,
+        -0.0778324534442693
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm343",
+      "pred_scores": [
+        0.8073005671890324,
+        0.7621104803860058,
+        -0.14175694133405112,
+        0.05887829875284274,
+        -0.08704440604362222
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm346",
+      "pred_scores": [
+        0.8126448936106508,
+        0.7431105000340394,
+        -0.1363846925793315,
+        0.052881790314115815,
+        -0.1005846198169547
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm349",
+      "pred_scores": [
+        0.796836913355634,
+        0.7438312610286653,
+        -0.11106988088306352,
+        0.08450249647936996,
+        -0.11675158794376812
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm352",
+      "pred_scores": [
+        0.7979315506607223,
+        0.7773672563701393,
+        -0.11193060866339949,
+        0.07932012247331613,
+        -0.12370194199296565
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm355",
+      "pred_scores": [
+        0.7813890248966849,
+        0.7782641972467302,
+        -0.10483208492787248,
+        0.06607666568482147,
+        -0.12679170829666386
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm358",
+      "pred_scores": [
+        0.7866636708575747,
+        0.767754559690605,
+        -0.11372105405360124,
+        0.05055969846990157,
+        -0.11614225342801783
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm361",
+      "pred_scores": [
+        0.7886612264607482,
+        0.7703284666685764,
+        -0.11175031869747881,
+        0.048826662627323936,
+        -0.11714274827460908
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm364",
+      "pred_scores": [
+        0.7926630959792355,
+        0.7743112138446722,
+        -0.10221086666335184,
+        0.06856706552720784,
+        -0.1262549757140164
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm367",
+      "pred_scores": [
+        0.787200210301421,
+        0.7614412218428341,
+        -0.11142765438722665,
+        0.06684551237880279,
+        -0.1140061277435287
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm370",
+      "pred_scores": [
+        0.7989217805979446,
+        0.7446231514476732,
+        -0.10984177312861367,
+        0.08364921009684408,
+        -0.11765887790739996
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm373",
+      "pred_scores": [
+        0.794060638972463,
+        0.7568816161372584,
+        -0.11268048889130204,
+        0.08110023121456966,
+        -0.11546847747915781
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm376",
+      "pred_scores": [
+        0.7931501737692155,
+        0.7546742069621626,
+        -0.1229250788055705,
+        0.08499418625875944,
+        -0.14454227443263154
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm379",
+      "pred_scores": [
+        0.790784629467137,
+        0.745397856972347,
+        -0.12446813378139714,
+        0.09029270335341323,
+        -0.13692687683165708
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm382",
+      "pred_scores": [
+        0.7811804927262872,
+        0.7385126134273736,
+        -0.12218324829259183,
+        0.1046521956203482,
+        -0.14105529926081178
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm385",
+      "pred_scores": [
+        0.7821682839466343,
+        0.7375679914670515,
+        -0.11819535105544988,
+        0.1046521956203482,
+        -0.1408501587496169
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm388",
+      "pred_scores": [
+        0.7879250511990944,
+        0.7338832575805707,
+        -0.12518565499900447,
+        0.08171620721448786,
+        -0.12557852587957855
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm391",
+      "pred_scores": [
+        0.7812583936718066,
+        0.7335060022862046,
+        -0.11821634002047138,
+        0.10391599622776715,
+        -0.11313830476859886
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm394",
+      "pred_scores": [
+        0.7901390178450417,
+        0.7277781477077215,
+        -0.12572568036410478,
+        0.09459556060386831,
+        -0.1139683864083068
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm397",
+      "pred_scores": [
+        0.7822152326861604,
+        0.7317997260068538,
+        -0.11347587086764527,
+        0.11319668257242357,
+        -0.0932303229159085
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm400",
+      "pred_scores": [
+        0.7833742119563537,
+        0.7389925751894253,
+        -0.1168826493899577,
+        0.11153001590575688,
+        -0.11547766021748065
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm502",
+      "pred_scores": [
+        0.723779573017551,
+        0.7149039937900239,
+        -0.18122598963511263,
+        0.19112059864055067,
+        -0.12300137074568347
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm52",
+      "pred_scores": [
+        0.6178941462756011,
+        0.773912146098508,
+        0.10569560126621234,
+        0.40643690344761946,
+        0.07932367599796133
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm55",
+      "pred_scores": [
+        0.5956067011699453,
+        0.7928627434299075,
+        0.13935353362794253,
+        0.4048902026115645,
+        0.08523543217007967
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm58",
+      "pred_scores": [
+        0.6077627940641128,
+        0.7618003415416663,
+        0.03936977153614716,
+        0.39328217901045326,
+        0.07364400922019415
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm601",
+      "pred_scores": [
+        0.6804095466322988,
+        0.7827700349132,
+        -0.13293026512950443,
+        0.229219175157901,
+        -0.061045430006076686
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm61",
+      "pred_scores": [
+        0.6247059380733396,
+        0.7329261612456377,
+        0.040173604572342814,
+        0.3847030534646525,
+        0.073731878561751
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm64",
+      "pred_scores": [
+        0.6257205213288246,
+        0.7621988611302013,
+        0.023575938424423893,
+        0.33582812892071656,
+        0.0848015841668445
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm67",
+      "pred_scores": [
+        0.6429318708959175,
+        0.7408899253593788,
+        0.01575571675307221,
+        0.3343334331777916,
+        0.03143736599624033
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm70",
+      "pred_scores": [
+        0.644874133401777,
+        0.743913410968218,
+        0.021869667085708765,
+        0.3074346390319804,
+        -0.0080599779983685
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm700",
+      "pred_scores": [
+        0.7028695833661693,
+        0.7844142471396716,
+        -0.16902643097035808,
+        0.20504255174374586,
+        -0.046880721857572735
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm73",
+      "pred_scores": [
+        0.6222661141114165,
+        0.7593505170602178,
+        0.04644865250474073,
+        0.2733992812147084,
+        -0.0543543774327606
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm76",
+      "pred_scores": [
+        0.6196941825856911,
+        0.7663817698615579,
+        0.043256287546198174,
+        0.283151150420153,
+        -0.06925207931138858
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm79",
+      "pred_scores": [
+        0.6091272274640169,
+        0.765698148791798,
+        0.025347996037217633,
+        0.27355153335607807,
+        -0.14195443061329052
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm802",
+      "pred_scores": [
+        0.6676037856486995,
+        0.8290044534785618,
+        -0.3054234835020696,
+        0.20564486781315294,
+        -0.010872200738821784
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm82",
+      "pred_scores": [
+        0.6339881817642166,
+        0.7644678437103507,
+        0.05416703072263355,
+        0.26031844009485844,
+        -0.12440377478330059
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm88",
+      "pred_scores": [
+        0.6444109649910648,
+        0.7609247099920493,
+        0.03625919902589835,
+        0.2651163475597057,
+        -0.12674427079634407
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm901",
+      "pred_scores": [
+        0.6248899598999598,
+        0.8469320364521276,
+        -0.38269669600969897,
+        0.21756540253288761,
+        0.01852014367956243
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm91",
+      "pred_scores": [
+        0.6807096652399744,
+        0.7647318677966574,
+        -0.03887983991876398,
+        0.26667209411711573,
+        -0.17023199334493605
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm94",
+      "pred_scores": [
+        0.6561376415775174,
+        0.7650248334113542,
+        -0.013805103803616964,
+        0.28467340225696486,
+        -0.1414959346370147
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "Tnm97",
+      "pred_scores": [
+        0.6576825689280169,
+        0.7623653874816887,
+        -0.012341689771319289,
+        0.2575905494953543,
+        -0.13516973964162135
+      ],
+      "selected_solver": "CONCORDE",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "bcl380",
+      "pred_scores": [
+        0.9174296898251383,
+        0.6883924013354525,
+        -0.31043068065591084,
+        -0.1326726601049883,
+        0.23690821537030946
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "d198",
+      "pred_scores": [
+        0.6802754368554857,
+        0.6821854424789016,
+        0.13232483623785082,
+        0.14875137155728874,
+        0.3098729743542703
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "dkg813",
+      "pred_scores": [
+        0.8034983995766061,
+        0.5793883673536229,
+        -0.4586770185580417,
+        -0.20594819821546945,
+        0.4423457069178889
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "lim963",
+      "pred_scores": [
+        0.7299123313955012,
+        0.9015601038181018,
+        -0.38486315557706446,
+        -0.2603082747172148,
+        0.5897477972215739
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "p654",
+      "pred_scores": [
+        0.8028034378280033,
+        0.6192100731382653,
+        -0.15542182614026753,
+        0.02809491455731859,
+        0.3499319361407202
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pbd984",
+      "pred_scores": [
+        0.77111596283936,
+        0.7643678362577978,
+        -0.39624095398211767,
+        -0.325668924856319,
+        0.5412416149002551
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pbk411",
+      "pred_scores": [
+        0.8633359924049633,
+        0.6141290440140904,
+        -0.3544953885937356,
+        -0.1307354567788875,
+        0.30020938930035873
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pbl395",
+      "pred_scores": [
+        0.8380676886950927,
+        0.7247014898016595,
+        -0.34134943392599787,
+        -0.09784514434595276,
+        0.3021865310104938
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pbm436",
+      "pred_scores": [
+        0.8606769553240963,
+        0.6727801948637228,
+        -0.360734693462436,
+        -0.10277387070529351,
+        0.3011384798460154
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pbn423",
+      "pred_scores": [
+        0.8704563528345648,
+        0.6776732630015976,
+        -0.3029225245245889,
+        -0.06311572407204864,
+        0.3388640752715466
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pcb442",
+      "pred_scores": [
+        0.892501063926754,
+        0.6130609389401478,
+        -0.2864153456651243,
+        -0.038389403218710455,
+        0.38488364861489466
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pka379",
+      "pred_scores": [
+        0.8832389983365662,
+        0.6269729939944604,
+        -0.18315757913107034,
+        0.03209817322554902,
+        0.2787567210567503
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pma343",
+      "pred_scores": [
+        0.860821372902573,
+        0.5498938662924593,
+        -0.33053119272466736,
+        -0.051415088690745375,
+        0.2620597535280694
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pr107",
+      "pred_scores": [
+        0.663085498274812,
+        0.5770991541706212,
+        0.10606276668026259,
+        0.36188956347747436,
+        0.3230610271328778
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pr124",
+      "pred_scores": [
+        0.6387879823686624,
+        0.7817585408765426,
+        0.007938495825168528,
+        0.2142958135786697,
+        0.27961383803428635
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pr136",
+      "pred_scores": [
+        0.6632824495590138,
+        0.6820697745685623,
+        0.09174019707327995,
+        0.2542726682241049,
+        0.2947083718492355
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pr144",
+      "pred_scores": [
+        0.6286687199067774,
+        0.8646196754841154,
+        0.11071782409118865,
+        0.27323568541497273,
+        0.2967153483353996
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pr152",
+      "pred_scores": [
+        0.6840040114445219,
+        0.7955568976255909,
+        0.07305483189402547,
+        0.278677806356891,
+        0.2959712064915357
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pr226",
+      "pred_scores": [
+        0.7407049742710804,
+        0.8222866639420674,
+        -0.08457735361762277,
+        0.14792164161109841,
+        0.254705398515119
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pr264",
+      "pred_scores": [
+        0.6559518075997745,
+        0.6599112802505498,
+        0.1764912084269728,
+        0.16429524871307313,
+        0.30426454760449134
+      ],
+      "selected_solver": "MAOS",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pr299",
+      "pred_scores": [
+        0.7632744303106672,
+        0.6450911190431167,
+        -0.23603150639781711,
+        0.02331675767659441,
+        0.24635386463638365
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "pr439",
+      "pred_scores": [
+        0.884133051788391,
+        0.609202857535151,
+        -0.2793871352535162,
+        -0.03817694559695076,
+        0.2948606881005856
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "rat195",
+      "pred_scores": [
+        0.6852130930489886,
+        0.5705407965693807,
+        -0.03730457386160525,
+        0.1567503136898617,
+        0.3281829508185647
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "rat783",
+      "pred_scores": [
+        0.8027551039852672,
+        0.5706015927666446,
+        -0.3346844129036221,
+        -0.1409375701782462,
+        0.5242511270890339
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "rbu737",
+      "pred_scores": [
+        0.8554610440662964,
+        0.6695729566903953,
+        -0.3267924481135183,
+        -0.18584526230298604,
+        0.3999021461455981
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "rbx711",
+      "pred_scores": [
+        0.9136199217871517,
+        0.7043739789671687,
+        -0.3877284706010121,
+        -0.26119491940260214,
+        0.3488574688325789
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "ts225",
+      "pred_scores": [
+        0.7465002785899572,
+        0.7023252634725584,
+        0.04248719623427664,
+        0.14345533362550544,
+        0.3844858627986778
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "tsp225",
+      "pred_scores": [
+        0.7370074831021372,
+        0.5874981506103159,
+        0.009262505170227735,
+        0.09744462164271038,
+        0.3081142677508126
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "u159",
+      "pred_scores": [
+        0.6951270807451516,
+        0.7173335498436603,
+        0.0602311383901207,
+        0.0974501027165019,
+        0.27155816693743523
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "u574",
+      "pred_scores": [
+        0.8093482111841707,
+        0.5483246354278831,
+        -0.3720312842572276,
+        -0.14976853030308923,
+        0.4155544141646334
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "xqf131",
+      "pred_scores": [
+        0.5947249879688854,
+        0.5354168123410086,
+        -0.02040128158188523,
+        0.07746538599054117,
+        0.30760204472959796
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "xqg237",
+      "pred_scores": [
+        0.8059046385472174,
+        0.6560908698025552,
+        -0.21905921816289659,
+        0.010691505063087421,
+        0.30752170206223123
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    },
+    {
+      "cutoff_seconds": 60,
+      "instance_id": "xql662",
+      "pred_scores": [
+        0.787469275631408,
+        0.7222402649731712,
+        -0.36836855685016334,
+        -0.22099120258977356,
+        0.3492176410649486
+      ],
+      "selected_solver": "LKH",
+      "solver_order": [
+        "CLK",
+        "EAX",
+        "LKH",
+        "MAOS",
+        "CONCORDE"
+      ]
+    }
+  ],
+  "schema_version": "srs_policy_c_public_predictions_v1",
+  "selection_sha256": "df6720bef4d3571c88dd4e5cbca31563e9df82a6f2e58746c4fda1dd2209793a",
+  "solver_order": [
+    "CLK",
+    "EAX",
+    "LKH",
+    "MAOS",
+    "CONCORDE"
+  ],
+  "training_selected_sbs": "LKH"
+}

@@ -1,5 +1,7 @@
 # Results Analysis
 
+For the revised 10 s and 60 s paper tables and plots, follow the [reporting guide](../reproducibility/revised-paper/README.md).
+
 This folder contains notebooks used to summarize experiment outputs and compare selectors against SBS/VBS baselines.
 
 - `summarize_general_selectors.ipynb`: builds summary tables for selector, fixed-solver, SBS, and VBS performance.

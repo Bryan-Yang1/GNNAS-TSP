@@ -1,0 +1,108 @@
+{
+  "LambdaRank_implementation": "Existing ground-truth-position-weighted pairwise surrogate; not standard predicted-position LambdaRank. Loss audit remains Step 5.",
+  "candidates": [
+    {
+      "candidate_id": "cost_MSE",
+      "cost_loss": "MSE",
+      "loss_weight": 1.0,
+      "rank_loss": "ListNet"
+    },
+    {
+      "candidate_id": "cost_MAE",
+      "cost_loss": "MAE",
+      "loss_weight": 1.0,
+      "rank_loss": "ListNet"
+    },
+    {
+      "candidate_id": "cost_Huber",
+      "cost_loss": "Huber",
+      "loss_weight": 1.0,
+      "rank_loss": "ListNet"
+    },
+    {
+      "candidate_id": "rank_ListNet",
+      "cost_loss": "MSE",
+      "loss_weight": 0.0,
+      "rank_loss": "ListNet"
+    },
+    {
+      "candidate_id": "rank_RankNet",
+      "cost_loss": "MSE",
+      "loss_weight": 0.0,
+      "rank_loss": "RankNet"
+    },
+    {
+      "candidate_id": "rank_LambdaRank",
+      "cost_loss": "MSE",
+      "loss_weight": 0.0,
+      "rank_loss": "LambdaRank"
+    },
+    {
+      "candidate_id": "hybrid_MSE_ListNet",
+      "cost_loss": "MSE",
+      "loss_weight": 0.5,
+      "rank_loss": "ListNet"
+    },
+    {
+      "candidate_id": "hybrid_MSE_RankNet",
+      "cost_loss": "MSE",
+      "loss_weight": 0.5,
+      "rank_loss": "RankNet"
+    },
+    {
+      "candidate_id": "hybrid_MSE_LambdaRank",
+      "cost_loss": "MSE",
+      "loss_weight": 0.5,
+      "rank_loss": "LambdaRank"
+    },
+    {
+      "candidate_id": "hybrid_MAE_ListNet",
+      "cost_loss": "MAE",
+      "loss_weight": 0.5,
+      "rank_loss": "ListNet"
+    },
+    {
+      "candidate_id": "hybrid_MAE_RankNet",
+      "cost_loss": "MAE",
+      "loss_weight": 0.5,
+      "rank_loss": "RankNet"
+    },
+    {
+      "candidate_id": "hybrid_MAE_LambdaRank",
+      "cost_loss": "MAE",
+      "loss_weight": 0.5,
+      "rank_loss": "LambdaRank"
+    },
+    {
+      "candidate_id": "hybrid_Huber_ListNet",
+      "cost_loss": "Huber",
+      "loss_weight": 0.5,
+      "rank_loss": "ListNet"
+    },
+    {
+      "candidate_id": "hybrid_Huber_RankNet",
+      "cost_loss": "Huber",
+      "loss_weight": 0.5,
+      "rank_loss": "RankNet"
+    },
+    {
+      "candidate_id": "hybrid_Huber_LambdaRank",
+      "cost_loss": "Huber",
+      "loss_weight": 0.5,
+      "rank_loss": "LambdaRank"
+    }
+  ],
+  "fixed_base_configuration": {
+    "batch_size": 1,
+    "decay_every_epochs": 5,
+    "decay_rate": 1.2,
+    "epochs": 30,
+    "hidden_dim": 128,
+    "lr": 0.001,
+    "mlp_layers": 2,
+    "num_layers": 3,
+    "num_neighbors": -1
+  },
+  "origin": "Inherited base settings, not newly optimized or claimed optimal. Development-only amendments must be versioned before public evaluation.",
+  "selection": "Choose configuration separately for each budget by mean selected-incumbent failure count across seeds 0/1/2, then mean conditional validation gap; candidate_id breaks exact ties. Retain all seeds."
+}

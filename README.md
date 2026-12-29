@@ -1,222 +1,32 @@
-# GNNAS-TSP: Graph Neural Network Based Algorithm Selection for the Traveling Salesman Problem
+# GNNAS-TSP
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+Graph neural network–based algorithm selection for the Traveling Salesman Problem under fixed time budgets. The selector predicts solver performance for a TSP instance and chooses among CLK, EAX, LKH, MAOS, and Concorde.
 
-GNNAS-TSP is a graph neural network based framework for algorithm selection on Traveling Salesman Problem (TSP) instances. Given a TSP instance, the model predicts solver performance and selects among five candidate solvers: CLK, EAX, LKH, MAOS, and CONCORDE. This is the framework we used in our model. Other solvers can also be applied if needed.
+## Start here
 
-This repository contains the training entry point, experiment split files, hyperparameter sensitivity launcher, and result-analysis notebooks used for the Summer Research Scholarship (SRS) project at Duke Kunshan University.
+| What you want to do | Where to go |
+| --- | --- |
+| Read the revised 10 s and 60 s results | [Public evaluation tables](reproducibility/revised-paper/reference_reports/PUBLIC_RESULTS_TABLES.md) |
+| Inspect the paired comparisons and model rankings | [Table 5 CSV](reproducibility/revised-paper/reference_reports/table_5_paired_comparisons.csv) · [Table A.7 CSV](reproducibility/revised-paper/reference_reports/table_A7_validation_rankings.csv) |
+| Regenerate the paper tables and plots | [Reporting guide](reproducibility/revised-paper/README.md) · [Paper figures](reproducibility/revised-paper/manuscript/figures/) |
+| Inspect training, prediction, and solver evaluation code | [Revised experiment code and runbook](reproducibility/experiment-code/README.md) |
+| Run the original experiments | [Original setup and commands](docs/original-experiments.md) · [Data](data/README.md) · [Analysis notebooks](results_analysis/README.md) |
 
-Our research paper will be published here soon!
+## Rebuild the public results
 
----
-
-## Repository Layout
-
-```text
-GNNAS-TSP/
-|
-|-- main.py                         # Training / evaluation entry point
-|-- main.sh                         # Preset shell runner for main.py
-|-- hyperparameter_sensitivity.py   # One-factor sensitivity launcher
-|
-|-- data/
-|   |-- *.json                      # Instance ID split/filter files
-|   `-- README.md                   # Full dataset download instructions
-|
-|-- results_analysis/
-|   |-- summarize_general_selectors.ipynb
-|   |-- analyze_best_selector_vbs_gap_wilcoxon.ipynb
-|   `-- README.md
-|
-|-- environment.yaml                # Conda environment specification
-|-- requirements.txt                # pip dependency list
-|-- .gitignore
-`-- README.md
-```
-
-Generated experiment outputs, model checkpoints, full TSP instances, and solver execution logs are intentionally not tracked by Git.
-
----
-
-## Installation
-
-Create a conda environment:
+From a clone of this repository, run the commands below with Python 3. They summarize the archived predictions, solver outcomes, reference tours, selector timings, and total-budget replay records for 151 public instances at each cutoff.
 
 ```bash
-conda env create -f environment.yaml
-conda activate gnnaser
+cd reproducibility/revised-paper
+python3 revision/analysis/build_public_revision_tables.py --output-dir rebuilt
+python3 scripts/build_final_tables.py --data-root . \
+  --public-statistics rebuilt/public_statistics.json \
+  --validation-evidence reference_reports/validation_evidence.json \
+  --output-dir rebuilt
 ```
 
-Or install with pip:
+The [reporting guide](reproducibility/revised-paper/README.md) includes checksum and output comparisons, figure commands, and a map from manuscript tables to their inputs. Fresh predictions and independent training or solver runs require the separately listed inputs, model weights, and solver artifacts in the [experiment runbook](reproducibility/experiment-code/README.md).
 
-```bash
-pip install -r requirements.txt
-```
+## Acknowledgements and license
 
-For CUDA machines, install the PyTorch build that matches the server before running experiments. For example:
-
-```bash
-pip install torch --index-url https://download.pytorch.org/whl/cu124
-```
-
----
-
-## Data Preparation
-
-The `data/` directory in this repository contains JSON files with instance IDs used for train/test splits and filtering. These files do not contain the full TSP dataset.
-
-Download the full TSP instances and solver execution logs from Google Drive:
-
-https://drive.google.com/drive/folders/1RABzr-qS9OKF5Za1G1IUxUO5WgjK-BPq?usp=sharing
-
-After downloading, place or symlink the full dataset under `data/`:
-
-```text
-data/
-|-- tsp_instances_training/
-|-- tsp_instances_testing/
-|-- tsp_executions/
-|-- filtered_ids_*.json
-`-- ...
-```
-
-Expected solver execution layout:
-
-```text
-data/tsp_executions/
-|-- CLK/
-|-- EAX/
-|-- LKH/
-|-- MAOS/
-`-- CONCORDE/
-```
-
-Each solver directory should contain the `.out` files used to extract cost and runtime labels.
-
----
-
-## Quick Start
-
-Run the default training preset:
-
-```bash
-bash main.sh
-```
-
-The preset uses:
-
-- `TIME_LIMIT=60`
-- `DATA_ROOT=data`
-- `RESULTS_ROOT=outputs`
-- `DEVICE=auto`
-
-You can override these without editing the script:
-
-```bash
-TIME_LIMIT=10 DATA_ROOT=data RESULTS_ROOT=outputs DEVICE=cuda bash main.sh
-```
-
-For a direct Python run:
-
-```bash
-python main.py \
-  --time_limit 10 \
-  --data_root data \
-  --results_root outputs \
-  --device auto \
-  --hidden_dim 128 \
-  --num_layers 3 \
-  --mlp_layers 2 \
-  --learning_rate 0.001 \
-  --decay_rate 1.2 \
-  --max_epochs 30 \
-  --rank_method dense \
-  --cost_loss MSE \
-  --rank_loss ListNet \
-  --loss_weight 0.5
-```
-
-To run on a server where the dataset is stored elsewhere:
-
-```bash
-python main.py \
-  --data_root /path/to/GNNASeR/data \
-  --results_root /path/to/GNNASeR/outputs \
-  --device cuda
-```
-
----
-
-## Hyperparameter Sensitivity
-
-The sensitivity launcher performs one-factor-at-a-time runs for:
-
-- `decay_rate`: `1.0`, `1.2`, `1.5`
-- `max_epochs`: `20`, `30`, `40`
-
-The base configuration keeps:
-
-- `hidden_dim=128`
-- `num_layers=3`
-- `mlp_layers=2`
-- `learning_rate=0.001`
-
-Preview generated commands:
-
-```bash
-python hyperparameter_sensitivity.py
-```
-
-Execute the runs:
-
-```bash
-python hyperparameter_sensitivity.py --execute
-```
-
-Server example:
-
-```bash
-python hyperparameter_sensitivity.py \
-  --execute \
-  --data_root /path/to/GNNASeR/data \
-  --results_root /path/to/GNNASeR/hparam_sensitivity \
-  --device cuda
-```
-
----
-
-## Results Analysis
-
-Analysis notebooks are stored in `results_analysis/`:
-
-- `summarize_general_selectors.ipynb`: builds summary tables for selectors, fixed solvers, SBS, and VBS.
-- `analyze_best_selector_vbs_gap_wilcoxon.ipynb`: computes VBS gaps and Wilcoxon signed-rank tests for best-selector comparisons.
-
-The notebooks expect generated result folders such as `10s_v2/`, `60s_v2/`, or similar experiment outputs. If your result folders are stored elsewhere, update the `RESULTS_ROOT` configuration cell in the notebook.
-
----
-
-## Important Arguments
-
-- `--time_limit`: Solver time cutoff used when extracting labels from solver logs.
-- `--data_root`: Root directory containing `tsp_instances_training/`, `tsp_instances_testing/`, and `tsp_executions/`.
-- `--train_ids_json`, `--test_ids_json`: Optional JSON files limiting the train/test instance IDs.
-- `--num_neighbors`: Graph construction setting; `-1` uses a fully connected graph.
-- `--hidden_dim`, `--num_layers`, `--mlp_layers`: Model architecture settings.
-- `--cost_loss`: Cost regression loss, one of `MSE`, `MAE`, or `Huber`.
-- `--rank_loss`: Ranking loss, one of `RankNet`, `ListNet`, or `LambdaRank`.
-- `--loss_weight`: Weight assigned to the cost loss; `1 - loss_weight` is assigned to the ranking loss.
-- `--device`: `auto`, `cuda`, `mps`, or `cpu`.
-- `--results_root`: Directory where checkpoints, predictions, and loss curves are written.
-
----
-
-## Acknowledgements
-
-This project was developed as part of the Summer Research Scholarship (SRS) at Duke Kunshan University. GNNASeR builds on PyTorch, PyTorch Geometric, NumPy, SciPy, pandas, and Matplotlib.
-
----
-
-## License
-
-This project is released under the MIT License. See [LICENSE](LICENSE) for details.
+This project began as part of the Summer Research Scholarship at Duke Kunshan University. See the [MIT License](LICENSE).
