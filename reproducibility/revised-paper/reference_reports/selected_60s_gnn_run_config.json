@@ -1,0 +1,138 @@
+{
+  "arguments": {
+    "auto_train_ratio": null,
+    "candidate_id": "cost_Huber",
+    "checkpoint": null,
+    "configured_run": "main",
+    "configured_workspace": "${EXPERIMENT_ROOT}/step4_workspace_concorde_fixed_v3",
+    "cost_loss": "Huber",
+    "data_root": "${EXPERIMENT_ROOT}/cleaned_data",
+    "decay_every": 5,
+    "decay_rate": 1.2,
+    "device": "cuda",
+    "execution_dir": "${EXPERIMENT_ROOT}/cleaned_data/tsp_executions",
+    "hidden_dim": 128,
+    "instance_testing_dir": "${EXPERIMENT_ROOT}/cleaned_data/tsp_instances_testing",
+    "instance_training_dir": "${EXPERIMENT_ROOT}/cleaned_data/tsp_instances_training",
+    "learning_rate": 0.001,
+    "loss_weight": 1.0,
+    "max_epochs": 30,
+    "mlp_layers": 2,
+    "mode": "development",
+    "no_tour_penalty_factor": 1.5,
+    "node_limit": 1000,
+    "num_layers": 3,
+    "num_neighbors": -1,
+    "protocol": "${EXPERIMENT_ROOT}/revision/protocol/protocol.json",
+    "rank_loss": "ListNet",
+    "rank_method": "average",
+    "reference_table": null,
+    "results_root": "${EXPERIMENT_ROOT}/outputs/configured",
+    "results_suffix": "",
+    "run_id": "development_cost_Huber_60s_seed0_20261123T004133Z_3656b350",
+    "selection_lock": null,
+    "split_seed": null,
+    "test_ids_json": null,
+    "time_limit": 60.0,
+    "train_ids_json": null,
+    "train_seed": 0,
+    "valid_ids_json": null,
+    "valid_ratio": null,
+    "validate_every": 1
+  },
+  "checkpoint_selection": "selected-no-incumbent count across all instance/solver-seed pairs, then conditional mean raw reference gap; earliest exact tie. Native validation loss uses the first solver seed.",
+  "configured_portfolio": {
+    "configuration_table_sha256": "f2a3cfc99eaba8bc1fbc8d74fcefb59a578a6fa5292355938d1bbbde58ca2ef8",
+    "policy": "C",
+    "protocol_sha256": "84c757fdf7b7cb80d02ddd03138ddb7bc4c2b50dd6424e6089f7298f83ec2308",
+    "registry_sha256": "0dfa13d8a798ee397ad3653c94ac198f46ec8742acec21b81f761a85eb60b1d7",
+    "run": "main",
+    "run_sha256": "7c66dc4e453d01b18641e61a940199057b9d8d1aca3543343c6dcde3a2d6087f",
+    "spec_sha256": "8bfabc8758a18ec61a3cb98080dcb70616a1f70b1d2d41a713b2e91a1b02b62b",
+    "training_solver_seed": 2000003,
+    "validation_solver_seeds": [
+      2000003,
+      2000029,
+      2000039
+    ],
+    "workspace": "${EXPERIMENT_ROOT}/step4_workspace_concorde_fixed_v3"
+  },
+  "data_root": "${EXPERIMENT_ROOT}/cleaned_data",
+  "determinism": "seeded Python/NumPy/Torch/CUDA; deterministic algorithms warn_only; sorted IDs",
+  "device": "cuda",
+  "lambda_rank_implementation": "static true-rank-weighted RankNet surrogate; not prediction-position LambdaRank",
+  "mode": "development",
+  "model_config": {
+    "cost_loss": "Huber",
+    "hidden_dim": 128,
+    "loss_weight": 1.0,
+    "mlp_layers": 2,
+    "no_tour_penalty_factor": 1.5,
+    "node_limit": 1000,
+    "num_layers": 3,
+    "num_neighbors": -1,
+    "rank_loss": "ListNet",
+    "rank_method": "average"
+  },
+  "numpy_version": "2.0.1",
+  "protocol_path": "${EXPERIMENT_ROOT}/revision/protocol/protocol.json",
+  "protocol_sha256": "84c757fdf7b7cb80d02ddd03138ddb7bc4c2b50dd6424e6089f7298f83ec2308",
+  "python_version": "3.10.18 (main, Jun  5 2025, 13:14:17) [GCC 11.2.0]",
+  "pythonhashseed_environment": "0",
+  "runtime_module_sha256": {
+    "evaluation_protocol.py": "abeb0565a278a517cb42a384d035dbeaa0aeeceddf3283eb2b67e7b44b4521a9",
+    "solver_labels.py": "454f2ef5c033d6f816cd592b3e6a27639358c9d1890a4cea389e9a2db8d75249"
+  },
+  "schema_version": "gnn_configured_run_v1",
+  "script_path": "${EXPERIMENT_ROOT}/main.py",
+  "script_sha256": "b89d85bad156a7cf908aa2039c5740dbc13787e387ba8833f58ddd7cf2e36d1f",
+  "solver_order": [
+    "CLK",
+    "EAX",
+    "LKH",
+    "MAOS",
+    "CONCORDE"
+  ],
+  "split_ids_sha256": {
+    "test": "859a9b05e103f07cdfd8141b318bd576c27d2926f6b8f5406489887df3c4dba1",
+    "train": "223b62221dfb5b44b7ac9b43b55bc40b984f5b69dc5072d58180c1dead3de5f9",
+    "validation": "3bdbd1c072c0b78c697942faeff2e5b6106e8dee30a2884357d43e54c9751156"
+  },
+  "torch_version": "2.5.1+cu121",
+  "verified_data": {
+    "train": {
+      "groups_by_solver_seed": {
+        "2000003": {
+          "completion_sha256": "030c6c5149eb63c9b47b25ff3d7faa29cde2799b060bcb65d570e8013c47caa9",
+          "ineligible_label_ids": [],
+          "labels_sha256": "29939676ab0e87a5bb89f6656d68dc545b3a63b576e7488bb47f060c1de9d8ef",
+          "manifest_sha256": "94c37a667cafb658dab21813311207a02e5ea922eab53a927ca2891d361ee8de"
+        }
+      },
+      "instances_verified": 1400
+    },
+    "validation": {
+      "groups_by_solver_seed": {
+        "2000003": {
+          "completion_sha256": "c16df0ef6a9c2c842f9cc03384818e7cc4b74f32f2ed73cf1d998b100229e6d8",
+          "ineligible_label_ids": [],
+          "labels_sha256": "374be224cda716e118634720770cd574f2b9191586dadd97306b8c0b3d31f8ab",
+          "manifest_sha256": "75b78da22400e575de9d8cbf678cc4636ffbf244eeab0cd3e16fb3f545724333"
+        },
+        "2000029": {
+          "completion_sha256": "33d96a80ff9f36d98d363a5a1ad5a626e2be1244e42495ea7c75bf4a9edec177",
+          "ineligible_label_ids": [],
+          "labels_sha256": "072b731bf89df9aec19535f50d4ed676a211a61292b4dec737a5aa14c2f7bba0",
+          "manifest_sha256": "2069790caec1a694df58dfba98edd43a63aca1e7230d78ded359fba591ca8295"
+        },
+        "2000039": {
+          "completion_sha256": "d3024778b7e3a68eb38cdac856f6150fd47132d05c0b7883901040f60a658d5b",
+          "ineligible_label_ids": [],
+          "labels_sha256": "cbc6410ac64c79b57602b224c814a6115353a24e0cc65a4e733dae4b5d07fc03",
+          "manifest_sha256": "ff1e6191319c43b0a0f834b477529bb52af39b4f146ac2a6a91cc209ec99685a"
+        }
+      },
+      "instances_verified": 353
+    }
+  }
+}

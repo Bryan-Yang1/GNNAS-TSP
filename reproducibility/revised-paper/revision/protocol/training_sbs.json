@@ -1,0 +1,166 @@
+{
+  "10": {
+    "all_solvers": [
+      {
+        "metrics": {
+          "conditional_mean_gap_pct": 0.04729062310718699,
+          "failure_count": 0,
+          "failure_rate": 0.0,
+          "gap_summary_population": "all_instances",
+          "mean_gap_pct": 0.04729062310718699,
+          "mean_vbs_regret_pct": 0.047167230396633446,
+          "median_gap_pct": 0.0011840722022047868,
+          "n_instances": 1400,
+          "p90_gap_pct": 0.04469964412389705,
+          "reference_improvement_count": 0
+        },
+        "solver": "CLK"
+      },
+      {
+        "metrics": {
+          "conditional_mean_gap_pct": 2.089068617646884,
+          "failure_count": 1,
+          "failure_rate": 0.0007142857142857143,
+          "gap_summary_population": "successful_selected_incumbents_only",
+          "mean_gap_pct": null,
+          "mean_vbs_regret_pct": 2.0889451367356795,
+          "median_gap_pct": 2.8014499730296945,
+          "n_instances": 1400,
+          "p90_gap_pct": 3.197283532961476,
+          "reference_improvement_count": 0
+        },
+        "solver": "EAX"
+      },
+      {
+        "metrics": {
+          "conditional_mean_gap_pct": 0.04387833688969473,
+          "failure_count": 0,
+          "failure_rate": 0.0,
+          "gap_summary_population": "all_instances",
+          "mean_gap_pct": 0.04387833688969473,
+          "mean_vbs_regret_pct": 0.043754944179141185,
+          "median_gap_pct": 0.0,
+          "n_instances": 1400,
+          "p90_gap_pct": 0.019577738311376124,
+          "reference_improvement_count": 0
+        },
+        "solver": "LKH"
+      },
+      {
+        "metrics": {
+          "conditional_mean_gap_pct": 0.045126403551465286,
+          "failure_count": 0,
+          "failure_rate": 0.0,
+          "gap_summary_population": "all_instances",
+          "mean_gap_pct": 0.045126403551465286,
+          "mean_vbs_regret_pct": 0.04500301084091174,
+          "median_gap_pct": 0.0,
+          "n_instances": 1400,
+          "p90_gap_pct": 0.0,
+          "reference_improvement_count": 0
+        },
+        "solver": "MAOS"
+      },
+      {
+        "metrics": {
+          "conditional_mean_gap_pct": 0.10196113433920904,
+          "failure_count": 0,
+          "failure_rate": 0.0,
+          "gap_summary_population": "all_instances",
+          "mean_gap_pct": 0.10196113433920904,
+          "mean_vbs_regret_pct": 0.1018377416286555,
+          "median_gap_pct": 0.026273297307158557,
+          "n_instances": 1400,
+          "p90_gap_pct": 0.20838290626967282,
+          "reference_improvement_count": 0
+        },
+        "solver": "CONCORDE"
+      }
+    ],
+    "reference_kind": "best_observed_trace",
+    "selection_population": "train_1400_only",
+    "solver": "LKH"
+  },
+  "60": {
+    "all_solvers": [
+      {
+        "metrics": {
+          "conditional_mean_gap_pct": 0.03567036420185243,
+          "failure_count": 0,
+          "failure_rate": 0.0,
+          "gap_summary_population": "all_instances",
+          "mean_gap_pct": 0.03567036420185243,
+          "mean_vbs_regret_pct": 0.03566849101815194,
+          "median_gap_pct": 0.0,
+          "n_instances": 1400,
+          "p90_gap_pct": 0.009315905397697229,
+          "reference_improvement_count": 0
+        },
+        "solver": "CLK"
+      },
+      {
+        "metrics": {
+          "conditional_mean_gap_pct": 0.03320407321385978,
+          "failure_count": 0,
+          "failure_rate": 0.0,
+          "gap_summary_population": "all_instances",
+          "mean_gap_pct": 0.03320407321385978,
+          "mean_vbs_regret_pct": 0.0332022000301593,
+          "median_gap_pct": 0.0,
+          "n_instances": 1400,
+          "p90_gap_pct": 0.0,
+          "reference_improvement_count": 0
+        },
+        "solver": "EAX"
+      },
+      {
+        "metrics": {
+          "conditional_mean_gap_pct": 0.033933376898180774,
+          "failure_count": 0,
+          "failure_rate": 0.0,
+          "gap_summary_population": "all_instances",
+          "mean_gap_pct": 0.033933376898180774,
+          "mean_vbs_regret_pct": 0.033931503714480296,
+          "median_gap_pct": 0.0,
+          "n_instances": 1400,
+          "p90_gap_pct": 0.0,
+          "reference_improvement_count": 0
+        },
+        "solver": "LKH"
+      },
+      {
+        "metrics": {
+          "conditional_mean_gap_pct": 0.04460698309064559,
+          "failure_count": 0,
+          "failure_rate": 0.0,
+          "gap_summary_population": "all_instances",
+          "mean_gap_pct": 0.04460698309064559,
+          "mean_vbs_regret_pct": 0.044605109906945106,
+          "median_gap_pct": 0.0,
+          "n_instances": 1400,
+          "p90_gap_pct": 0.0,
+          "reference_improvement_count": 0
+        },
+        "solver": "MAOS"
+      },
+      {
+        "metrics": {
+          "conditional_mean_gap_pct": 0.03803760662865241,
+          "failure_count": 0,
+          "failure_rate": 0.0,
+          "gap_summary_population": "all_instances",
+          "mean_gap_pct": 0.03803760662865241,
+          "mean_vbs_regret_pct": 0.03803573344495193,
+          "median_gap_pct": 0.0,
+          "n_instances": 1400,
+          "p90_gap_pct": 0.0170893335886643,
+          "reference_improvement_count": 0
+        },
+        "solver": "CONCORDE"
+      }
+    ],
+    "reference_kind": "best_observed_trace",
+    "selection_population": "train_1400_only",
+    "solver": "EAX"
+  }
+}

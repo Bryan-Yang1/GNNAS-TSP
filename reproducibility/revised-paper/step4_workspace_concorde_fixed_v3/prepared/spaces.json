@@ -1,0 +1,179 @@
+{
+  "base_configurations": {
+    "CLK": {
+      "I": 4,
+      "K": 3,
+      "q": 2
+    },
+    "CONCORDE": {
+      "C": 16,
+      "U": false,
+      "dfs": false,
+      "m": false
+    },
+    "EAX": {
+      "children": 100,
+      "depth": 20,
+      "population": 200
+    },
+    "LKH": {
+      "GAIN23": "YES",
+      "MAX_CANDIDATES": 5,
+      "MOVE_TYPE": 5,
+      "PATCH_PROFILE": "none"
+    },
+    "MAOS": {
+      "Cd": 1.0,
+      "Knni": 20,
+      "N": 100,
+      "Nmtm": 20
+    }
+  },
+  "continuous_parameters": [
+    "MAOS.Cd"
+  ],
+  "domains": {
+    "CLK": {
+      "I": [
+        1,
+        2,
+        4
+      ],
+      "K": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "q": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    "CONCORDE": {
+      "C": [
+        8,
+        12,
+        16
+      ],
+      "U": [
+        false,
+        true
+      ],
+      "dfs": [
+        false,
+        true
+      ],
+      "m": [
+        false,
+        true
+      ]
+    },
+    "EAX": {
+      "children": [
+        5,
+        10,
+        20,
+        50,
+        100
+      ],
+      "depth": [
+        5,
+        10,
+        20,
+        40
+      ],
+      "population": [
+        20,
+        50,
+        100,
+        200
+      ]
+    },
+    "LKH": {
+      "GAIN23": [
+        "YES",
+        "NO"
+      ],
+      "MAX_CANDIDATES": [
+        3,
+        5,
+        10
+      ],
+      "MOVE_TYPE": [
+        3,
+        5
+      ],
+      "PATCH_PROFILE": [
+        "none",
+        "light",
+        "strong"
+      ]
+    },
+    "MAOS": {
+      "Cd": [
+        0.5,
+        2.0
+      ],
+      "Knni": [
+        10,
+        20,
+        40
+      ],
+      "N": [
+        20,
+        50,
+        100,
+        200
+      ],
+      "Nmtm": [
+        5,
+        10,
+        20,
+        40
+      ]
+    }
+  },
+  "fixed_controls": {
+    "CLK": {
+      "native_repetition_policy": "one native invocation; no external restarts"
+    },
+    "CONCORDE": {
+      "lp_threads": 1,
+      "reference_tour_or_bound": false
+    },
+    "EAX": {
+      "generations": 100,
+      "trials": 1
+    },
+    "LKH": {
+      "STOP_AT_OPTIMUM": "NO",
+      "candidate_type": "ALPHA",
+      "precision": 100,
+      "runs": 10
+    },
+    "MAOS": {
+      "duplication": 1,
+      "history": false,
+      "recipe": "STD_PRB_3Opt_REAX"
+    }
+  },
+  "instance_normalization": "EAX depth/MAOS Knni/LKH MAX_CANDIDATES clipped to n-1; requested and effective recorded separately",
+  "patch_profiles": {
+    "light": [
+      2,
+      1
+    ],
+    "none": [
+      0,
+      1
+    ],
+    "strong": [
+      3,
+      2
+    ]
+  },
+  "schema_version": "srs_configuration_spaces_v1"
+}

@@ -1,0 +1,17 @@
+# 10s Policy C public evaluation with reference tours
+
+The reference-tour table was frozen after GNN and random-forest predictions were saved and before the matched 10s solver outcomes were collected. The analysis covers the same 151 public instances and the same five Policy C solvers as the evaluation split. The GNN and random forest use training seed 0. The fixed single best solver is LKH, selected on the training split. The virtual best solver uses the lowest feasible cost from the same five runs for each instance and solver seed.
+
+The table contains 59 published optima verified against the frozen geometries and 92 feasible reference tours for TNM instances. For each of those 92 instances, the reference is the cheapest tour from three runs of base LKH with a 300-second cutoff and seeds `4100003`, `4100029`, and `4100039`. Each of the 276 campaign tours passed an independent permutation and rounded `EUC_2D` cost check. The table records the geometry hash, reference origin, and hashes for the campaign plan, candidates, and audit. Campaign costs are feasible upper bounds. The published optimum and best-known-cost evaluation remains available under the original protocol.
+
+Collect the 10s results with solver seeds `2000003`, `2000029`, and `2000039`. Each model selects from its saved geometry-only predictions. Every method uses the same measured outcomes and reference cost for a given instance. The cutoff covers solver time. The reference campaign uses LKH with separate seeds and a longer cutoff. LKH also appears in the 10s portfolio.
+
+Report the percentage gap to the documented reference tour as `100 × (selected cost − reference cost) / reference cost`. Report the pooled results and results by reference origin. A negative campaign gap indicates an improvement on the campaign tour. Any measured cost below a published optimum blocks scoring for investigation. A missing selected incumbent is a failure. With failures, report the conditional gap and leave the unconditional mean undefined. Average the three solver seeds per instance for paired comparisons. Treat the 10s analysis as one endpoint and use a compatible 60s endpoint for the two-budget adjustment.
+
+The main artifacts are `public_reference_tours_v2.json`, `public_reference_costs.csv`, `public_reference_campaign/reference_audit.json`, `selection.json`, and `public_eval_10s_predictions.json`. The collector and scorer both use `--reference-rule reference-tour-v2` and bind the measured outcomes to the same reference and prediction files by SHA-256.
+
+## Concorde repair in the public measurements
+
+The original Concorde executable twice aborted on `Tnm58` with seed `2000039` because QSopt lacked row norms for strong branching. A separate build explicitly computes the norms when an optimal LP still lacks them after the existing refreshes. The isolated replay restored strong branching and exited successfully. The repaired collection requires the same executable to pass the historical development regressions before measuring all 453 public Concorde runs with it. The unchanged solver executables can reuse verified measurements from the original public collection plan.
+
+The resulting comparison evaluates the frozen selectors against the repaired public portfolio. Their training and validation used the original portfolio executable. The scores record both Concorde binary hashes and the regression qualification hash. A joint 10s/60s analysis requires a 60s endpoint using the same repaired Concorde executable and reference rule.

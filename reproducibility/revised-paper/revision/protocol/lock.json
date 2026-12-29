@@ -1,0 +1,18 @@
+{
+  "schema_version": "gnnas_protocol_lock_v1",
+  "sha256": {
+    "PROTOCOL.md": "fb834dee4ff75b8681756eb473572f342fbc166286e4d5f70c01ccc433bfd148",
+    "candidates.json": "0acf86b5c044ed6c151d0625c9693a092e635ac795b63ef61451c25ba751bade",
+    "data_manifest.csv": "2c4550ec86b64fc37014ae3a454a498652a35e146e56107664a7e4519f8c069a",
+    "development_references.csv": "33b03ebd1ef382ebabf9fade69cb72bbb6602233065d0c28b98725201d146010",
+    "final_references_template.csv": "216939b49ae1c3c44af2904476f855252431981f03ebb29f6aeb48bbe98f0f77",
+    "historical_public_membership.csv": "f6c670e6471a3df708a1802ae8b02bf0ddf36d07ccfb4d547e365edf035b0652",
+    "protocol.json": "84c757fdf7b7cb80d02ddd03138ddb7bc4c2b50dd6424e6089f7298f83ec2308",
+    "split_manifest.csv": "142d75a569448246e9dcff6a1ea5dff049d52aee76ab57873dbe2711d9455641",
+    "stratum_allocation.csv": "f72b6a3e331063e45047049c1df0b4cfa401f98d038af625a6c86bd5cc1bb523",
+    "test_ids.json": "859a9b05e103f07cdfd8141b318bd576c27d2926f6b8f5406489887df3c4dba1",
+    "train_ids.json": "223b62221dfb5b44b7ac9b43b55bc40b984f5b69dc5072d58180c1dead3de5f9",
+    "training_sbs.json": "af3ec9ee76811ed8ff0c6b58759d85cc0ceee77502c6a5aff6f5fe113dab2078",
+    "validation_ids.json": "3bdbd1c072c0b78c697942faeff2e5b6106e8dee30a2884357d43e54c9751156"
+  }
+}

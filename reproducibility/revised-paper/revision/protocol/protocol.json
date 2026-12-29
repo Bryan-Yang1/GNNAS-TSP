@@ -1,0 +1,214 @@
+{
+  "created_date": "2026-11-05",
+  "files": {
+    "candidate_registry": "candidates.json",
+    "data_manifest": "data_manifest.csv",
+    "development_references": "development_references.csv",
+    "final_reference_template": "final_references_template.csv",
+    "historical_public_membership": "historical_public_membership.csv",
+    "split_manifest": "split_manifest.csv",
+    "stratum_allocation": "stratum_allocation.csv",
+    "test_ids": "test_ids.json",
+    "train_ids": "train_ids.json",
+    "training_sbs": "training_sbs.json",
+    "validation_ids": "validation_ids.json"
+  },
+  "final_test_gate": {
+    "configuration_provenance": "Current audited historical traces only; configuration provenance audit remains Step 4; new solver settings require new labels/protocol version",
+    "test_not_loaded_in_development": true,
+    "validation_selection_frozen_first": true,
+    "verified_references_required": true
+  },
+  "frozen_file_sha256": {
+    "candidates.json": "0acf86b5c044ed6c151d0625c9693a092e635ac795b63ef61451c25ba751bade",
+    "data_manifest.csv": "2c4550ec86b64fc37014ae3a454a498652a35e146e56107664a7e4519f8c069a",
+    "development_references.csv": "33b03ebd1ef382ebabf9fade69cb72bbb6602233065d0c28b98725201d146010",
+    "final_references_template.csv": "216939b49ae1c3c44af2904476f855252431981f03ebb29f6aeb48bbe98f0f77",
+    "historical_public_membership.csv": "f6c670e6471a3df708a1802ae8b02bf0ddf36d07ccfb4d547e365edf035b0652",
+    "split_manifest.csv": "142d75a569448246e9dcff6a1ea5dff049d52aee76ab57873dbe2711d9455641",
+    "stratum_allocation.csv": "f72b6a3e331063e45047049c1df0b4cfa401f98d038af625a6c86bd5cc1bb523",
+    "test_ids.json": "859a9b05e103f07cdfd8141b318bd576c27d2926f6b8f5406489887df3c4dba1",
+    "train_ids.json": "223b62221dfb5b44b7ac9b43b55bc40b984f5b69dc5072d58180c1dead3de5f9",
+    "training_sbs.json": "af3ec9ee76811ed8ff0c6b58759d85cc0ceee77502c6a5aff6f5fe113dab2078",
+    "validation_ids.json": "3bdbd1c072c0b78c697942faeff2e5b6106e8dee30a2884357d43e54c9751156"
+  },
+  "input_sha256": {
+    "data_audit/copy_manifest.csv": "13ffb9c563a7b6235e3a2747b3d1fee36dd7499b4e060c6bf95f7d3f1a3a2698",
+    "data_audit/instance_manifest.csv": "2efcaffc8d263a831b449661ea02bb4355b4d875dc28200d26635d72309d99ef",
+    "data_audit/summary.json": "851bcf7ccffca76f3efdb2550be6a107e7032544020461271e6b608e1bee34c9",
+    "data_audit/trace_manifest.csv": "300984569f5023fa74f62ec38dced20f2ee3b9ebee5ed7d7d8791e2b3d5691d9",
+    "evaluation_protocol.py": "abeb0565a278a517cb42a384d035dbeaa0aeeceddf3283eb2b67e7b44b4521a9",
+    "freeze_evaluation_protocol.py": "00a5ad02906a9a51ec0f045b02d661a9cfc2a39978dba476f24807c9a8004f12",
+    "historical/700_300_testing.json": "27c96fddbb5a587a08f7c95b13ef267a716ac8014574894fb95d6bb547efaa27",
+    "historical/700_300_training.json": "38881438730ffcb844e4aaf54dbd4cb5e06e118c8ec2412e92f468d6287bc016",
+    "historical/filtered_ids_10s_node_le_1000_70_30_testing.json": "22f8e29f10bb844eed3074a6f1545b88c7891d8733733fe2f947d7572ca77af0",
+    "historical/filtered_ids_10s_node_le_1000_70_30_training.json": "022426ac778c9d010f6eb69abcb58efd5126be6be438e32d69c008332a76c019",
+    "historical/filtered_ids_10s_node_le_1000_anycost_fixed_700_300_testing.json": "1ef04e63269a2a7fff57b2c161cd0db9ef747acb799c0e8bc37817b97221c0ec",
+    "historical/filtered_ids_10s_node_le_1000_anycost_fixed_700_300_training.json": "2cc78c5fb21c2c3ccf361c8e0a0bf91f7a58fb47832c93fa53e4ccf2d58183f9",
+    "historical/filtered_ids_10s_node_le_1000_fixed_300_testing.json": "974f717c3dcdf6a92ae1c70efd043b626ed0057929c83a6c51eb4a268a045925",
+    "historical/filtered_ids_10s_node_le_1000_fixed_700_300_testing.json": "974f717c3dcdf6a92ae1c70efd043b626ed0057929c83a6c51eb4a268a045925",
+    "historical/filtered_ids_10s_node_le_1000_fixed_700_300_training.json": "93ac61ed8b1532a5a8b969b48781ea60cb48a998b1827b3dac2e956ab1f4229c",
+    "historical/filtered_ids_10s_node_le_1000_fixed_700_training.json": "93ac61ed8b1532a5a8b969b48781ea60cb48a998b1827b3dac2e956ab1f4229c",
+    "historical/filtered_ids_10s_node_le_1000_stratified_allscarce_700_300_testing.json": "b87357ef6c3eb2f40a6aa31ef54068b5fda77c999c6f2bbd00a4f236cc1c2a28",
+    "historical/filtered_ids_10s_node_le_1000_stratified_allscarce_700_300_training.json": "2165dc0b8aec7999cc61b22a44694ea1128a29374d55066d02cf8e5a27a54d96",
+    "historical/filtered_ids_10s_node_le_1000_testing.json": "3bb8d1be4caa77442b4991625976a8b3e7d03be7b8661ae1c6034d8f8fe22534",
+    "historical/filtered_ids_2s_node_le_1000_70_30_testing.json": "1632a321513f8c791aa041bdab3b3d2f52a03383a3a1033a77b33ebff840547a",
+    "historical/filtered_ids_2s_node_le_1000_70_30_training.json": "e6f00e98b48e9906d3751d9d9f67cf834879c5f4fd928e22bad55d704adcde16",
+    "historical/filtered_ids_2s_node_le_1000_skewed_large_700_300_testing.json": "27c96fddbb5a587a08f7c95b13ef267a716ac8014574894fb95d6bb547efaa27",
+    "historical/filtered_ids_2s_node_le_1000_skewed_large_700_300_training.json": "38881438730ffcb844e4aaf54dbd4cb5e06e118c8ec2412e92f468d6287bc016",
+    "historical/filtered_ids_2s_node_le_1000_stratified_allscarce_700_300_testing.json": "b87357ef6c3eb2f40a6aa31ef54068b5fda77c999c6f2bbd00a4f236cc1c2a28",
+    "historical/filtered_ids_2s_node_le_1000_stratified_allscarce_700_300_training.json": "2165dc0b8aec7999cc61b22a44694ea1128a29374d55066d02cf8e5a27a54d96",
+    "historical/filtered_ids_2s_node_le_1000_testing.json": "670778111ed15053b0d2a9ecbc730f2bf5614b1b0958e2e38ac00487eeac90a3",
+    "historical/filtered_ids_60s_no_node_limit_fixed_700_300_training.json": "88abdda68615f1b6ae026276444d3b867629d8c53ad9027b693b200e20de8185",
+    "historical/filtered_ids_60s_node_le_1000_anycost_fixed_700_300_testing.json": "1ef04e63269a2a7fff57b2c161cd0db9ef747acb799c0e8bc37817b97221c0ec",
+    "historical/filtered_ids_60s_node_le_1000_anycost_fixed_700_300_training.json": "2cc78c5fb21c2c3ccf361c8e0a0bf91f7a58fb47832c93fa53e4ccf2d58183f9",
+    "historical/filtered_ids_60s_node_le_1000_skewed_large_700_300_testing.json": "27c96fddbb5a587a08f7c95b13ef267a716ac8014574894fb95d6bb547efaa27",
+    "historical/filtered_ids_60s_node_le_1000_skewed_large_700_300_training.json": "38881438730ffcb844e4aaf54dbd4cb5e06e118c8ec2412e92f468d6287bc016",
+    "historical/filtered_ids_60s_node_le_1000_testing.json": "eefc0d3f09b58047cc4aa8a09bbcb6cb66898a51f546d03e47974f7c5ecf5074",
+    "labels/labels_10s.jsonl": "a7c014ea9c4544dae1ed322700a5fe36adf8894e4e764698744f2d07b047f6ac",
+    "labels/labels_60s.jsonl": "66457fd8ee1c4c89c8491d074de4ea74acb067de3289cf2b55d768213bc26c18",
+    "labels/summary.json": "7e1aa1912a14e642e6033e8ef0582e5fac9fd499757ed27d1da590a613fe97dd",
+    "solver_labels.py": "454f2ef5c033d6f816cd592b3e6a27639358c9d1890a4cea389e9a2db8d75249"
+  },
+  "metrics": {
+    "development_reference": "best_observed_trace over all audited full-run events, synthetic IDs only; empirical proxy, not BKS",
+    "diagnostics": [
+      "median_gap_pct",
+      "p90_gap_pct",
+      "incumbent_rate",
+      "same_budget_VBS_regret_pct",
+      "cost_only_tied_rank",
+      "family_and_size_breakdowns"
+    ],
+    "failure": "Selected solver has no recorded incumbent by cutoff; report separately. Unconditional mean gap is undefined if any failure.",
+    "final_reference": "externally supplied verified optimum/BKS with matching distance convention and provenance, complete 151 IDs",
+    "negative_gap": "Do not clamp. Best-known improvements are flagged; undercutting a verified optimum requires review and blocks scoring.",
+    "primary": "100 * (raw_selected_cost - reference_cost) / reference_cost",
+    "selection_key": [
+      "selected_incumbent_failure_count",
+      "conditional_mean_reference_gap_pct"
+    ],
+    "training_penalties": "Never substitute into reported tour gaps or target-hitting times"
+  },
+  "model_selection": {
+    "amendments": "Development-only tuning allowed with a new registry/configuration and complete metadata before final test; no test-informed changes",
+    "base_settings": "Inherited, not retrospectively described as optimized; candidates.json records exact base grid",
+    "checkpoint": "Lowest validation failure count, then conditional mean empirical-reference gap; ties retain earliest epoch",
+    "configuration": "Separately per budget, lowest mean validation failure count over all seeds [0,1,2], then mean conditional gap; exact ties by candidate_id. Never choose best seed."
+  },
+  "node_limit": 1000,
+  "par10": {
+    "hit": "first valid audited timed incumbent reaching target within allowed solver cutoff; incumbent reaching is not proof of optimality",
+    "penalty": "10*T for no target hit; successful end-to-end time includes selection overhead when clock gate is satisfied",
+    "pqr10": "Not part of current protocol: no repeated stochastic-solver runs; three neural training seeds are not solver repetitions",
+    "status": "gated_pending_verified_references_and_timing_validation",
+    "target": "integer tour cost <= verified reference cost; exact tolerance 0, same target for all five solvers"
+  },
+  "population": {
+    "test": {
+      "groups": {
+        "TNM": 118,
+        "TSPLIB": 18,
+        "VLSI": 15
+      },
+      "instances": 151,
+      "size_bins": {
+        "001-100": 16,
+        "101-250": 59,
+        "251-500": 61,
+        "501-750": 8,
+        "751-1000": 7
+      }
+    },
+    "train": {
+      "groups": {
+        "NETGEN": 169,
+        "NETGENM": 240,
+        "RUE": 915,
+        "TSPGEN": 76
+      },
+      "instances": 1400,
+      "size_bins": {
+        "001-100": 4,
+        "101-250": 12,
+        "251-500": 372,
+        "501-750": 20,
+        "751-1000": 992
+      }
+    },
+    "validation": {
+      "groups": {
+        "NETGEN": 43,
+        "NETGENM": 60,
+        "RUE": 231,
+        "TSPGEN": 19
+      },
+      "instances": 353,
+      "size_bins": {
+        "001-100": 1,
+        "101-250": 3,
+        "251-500": 93,
+        "501-750": 5,
+        "751-1000": 251
+      }
+    }
+  },
+  "primary_budgets_seconds": [
+    10,
+    60
+  ],
+  "protocol_id": "gnnas_tsp_source_split_v1",
+  "rank_method": "average",
+  "schema_version": "gnnas_eval_protocol_v1",
+  "solver_order": [
+    "CLK",
+    "EAX",
+    "LKH",
+    "MAOS",
+    "CONCORDE"
+  ],
+  "split_counts": {
+    "test": 151,
+    "train": 1400,
+    "validation": 353
+  },
+  "split_policy": {
+    "exact_geometry_duplicate_groups": 0,
+    "method": "source-separated synthetic development/public retrospective evaluation; family x size largest-remainder validation quotas; sorted strata and IDs then Python Random shuffle",
+    "outcome_filtering": "none after documented raw-audit exclusions; retain ties, easy cases, no-incumbent-by-cutoff cases",
+    "public_history": "Previously exposed to modeling/evaluation. This is retrospective public evaluation, not a fresh blind holdout.",
+    "relatedness_limit": "Exact geometry hashes only; near duplicates and generator seed siblings are not certified absent",
+    "validation_size": 353
+  },
+  "split_seed": 20261105,
+  "statistics": {
+    "interval": "95% paired instance bootstrap CI (10,000 resamples, seed 20261105); state family/size composition",
+    "primary_comparisons": "Validation-selected GNN versus train-selected SBS separately at 10s and 60s; two-sided paired comparisons with Holm correction for the two endpoints",
+    "secondary": "All-loss ablations, family/size results, VBS headroom, tie and selection-frequency diagnostics; do not choose primary winner from test",
+    "test": "Two-sided paired sign-flip permutation test of mean gap difference (100,000 draws, seed 20261105, plus-one p estimate); gap-only inference requires complete successful coverage, otherwise report failure comparison and conditional analysis explicitly",
+    "unit": "151 instances, not 453 independent seed-instance rows; average each instance's three-seed outcome for paired gap analysis, report seed variability separately"
+  },
+  "supplementary_budgets_seconds": [
+    2
+  ],
+  "timing": {
+    "clock_gate": "Use comparable solver/overhead clocks and hardware or rerun. Mixed historical/new clocks may only support a clearly marked approximate replay analysis.",
+    "development": "Historical solver-only cutoff T; measure inference separately in Step 7",
+    "final_practical_endpoint": "Fixed total budget: solver allowance=max(0,T-end_to_end_selection_time). No solver time remaining means no incumbent unless predeclared timed fallback fits.",
+    "overhead_components": [
+      "input handling",
+      "features/graph",
+      "transfer",
+      "model forward",
+      "argmin",
+      "required cluster assignment if any"
+    ],
+    "report": "model-only and end-to-end median/p95 by size; warmup, repetitions, device sync, cold loading, hardware/software"
+  },
+  "training_penalty_factor": 1.5,
+  "training_seeds": [
+    0,
+    1,
+    2
+  ]
+}
